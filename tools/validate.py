@@ -33,6 +33,8 @@ def check(c, files):
             say(w, 'a mark that is not closed')
         if re.search(r'[​‎‏‪-‮⁦-⁩؜]', x):
             say(w, 'a hidden direction mark')
+        if 'אירוע' in x:
+            say(w, 'an in-game event is איוונט, not אירוע')
         if he and not HEB.search(x):
             say(w, 'not in Hebrew')
 
