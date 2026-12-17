@@ -1092,7 +1092,8 @@
   },
   {
    "id": "happy",
-   "title": "Happyville פתוחה",
+   "title": "עיירת החג פתוחה",
+   "sub": "Happyville",
    "blocks": [
     {
      "t": "p",

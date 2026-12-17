@@ -47,7 +47,7 @@ No HTML, no links, no direction characters.
 - `version`, `line`, `fold`, `more` and `cover` may be left out.
 - `cover`: null for Nexon's own picture. For a patch that came inside a maintenance post, `@map:<a map it changed>`.
 
-A section: `{"id": "pq", "title": "עד 40 אותיות", "sub": "The Road Home", "when": ["2026-12-09T19:00Z", "2027-01-05T23:59Z"], "thumb": "file.png", "lead": "", "group": "אירועי החג", "now": true, "chip": ["⚔️", "פארטי קווסט"], "blocks": []}`. All but `id`, `title` and `blocks` may be left out. `group` opens a new heading over this section and the ones after it. `now` puts an event of a patch in the front page's list of what is on now (in a post of the kind `events`, a section with `when` is there by itself); one row for a festival with many parts is enough. `chip` (up to three sections) is a button to it at the top.
+A section: `{"id": "pq", "title": "עד 40 אותיות", "sub": "The Road Home", "when": ["2026-12-09T19:00Z", "2027-01-05T23:59Z"], "thumb": "file.png", "lead": "", "group": "אירועי החג", "now": true, "chip": ["⚔️", "פארטי קווסט"], "blocks": []}`. All but `id`, `title` and `blocks` may be left out. `group` opens a new heading over this section and the ones after it. `now` puts an event of a patch in the front page's list of what is on now (in a post of the kind `events`, a section with `when` is there by itself); one row for a festival with many parts is enough. `chip` (up to three sections) is a button to it at the top. A title starts with a Hebrew word, never with an English name: the English name goes in `sub` ("עיירת החג פתוחה" with `sub` "Happyville", not "Happyville פתוחה").
 
 A picture is the file name in the post, or `@map:<name>`, `@mob:<name>`, `@ui:skills`, `@ui:quest`, `@ui:fix`.
 

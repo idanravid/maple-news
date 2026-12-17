@@ -73,6 +73,8 @@ def check(c, files):
             say(w, 'an id of small letters, once')
         seen.add(e.get('id'))
         s(e.get('title'), w + ' title', 40, True)
+        if isinstance(e.get('title'), str) and re.match(r'\W*[A-Za-z]', e['title']):
+            say(w + ' title', 'starts with a Hebrew word; the English name goes in sub')
         s(e.get('sub'), w + ' sub', 60, none=True)
         s(e.get('lead'), w + ' lead', 70, none=True)
         s(e.get('group'), w + ' group', 30, none=True)
