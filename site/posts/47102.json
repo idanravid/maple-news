@@ -1,14 +1,17 @@
 {
  "cat": "news",
  "date": "2026-10-22",
- "title": "Introducing the Debt System in MapleStory Classic World",
- "line": "",
- "en": true,
- "fold": false,
+ "title": "מערכת חובות נגד סחר בכסף אמיתי",
+ "line": "מי שסחר במזו בכסף אמיתי יחזיר אותו",
+ "short": [
+  "חשבון שהיה מעורב ב-RMT או בסחר לא הוגן מקבל חוב במזו",
+  "עד שמחזירים הכול: בלי מסחר, חנות, מתנות או זריקת פריטים"
+ ],
+ "cover": "https://g.nexonstatic.com/media/qedhelhq/wgc-3058-260325-generic-banners-for-classic-world-webposts-news-post-540x304.jpg",
  "sections": [
   {
-   "id": "s1",
-   "title": "מה כתוב בפוסט",
+   "id": "what",
+   "title": "מה זה",
    "blocks": [
     {
      "t": "imgs",
@@ -21,26 +24,25 @@
     },
     {
      "t": "p",
-     "x": "Hi Classic Maplers,"
+     "x": "שחקנים שקנו או מכרו מזו ופריטים בכסף אמיתי (RMT) קיבלו כבר הרחקה זמנית."
     },
     {
      "t": "p",
-     "x": "We recently shared an update regarding Real Money Trading (RMT), where players buying or selling mesos and in-game items for real money were temporarily banned. As part of our continued efforts to make MapleStory Classic World a fair experience for all Maplers, we are introducing the Debt System. This system collects mesos from accounts involved in RMT or unfair trading, such as trades involving illegitimately obtained mesos or items."
-    },
-    {
-     "t": "p",
-     "x": "While in Debt"
-    },
-    {
-     "t": "p",
-     "x": "When an account has an outstanding debt:"
-    },
+     "x": "עכשיו נוספת **מערכת חובות**: היא גובה מזו מחשבונות שהיו מעורבים ב-RMT או בסחר לא הוגן, כמו עסקאות עם מזו או פריטים שהושגו שלא כחוק."
+    }
+   ],
+   "sub": "Debt System"
+  },
+  {
+   "id": "debt",
+   "title": "כשיש לכם חוב",
+   "blocks": [
     {
      "t": "ul",
      "title": null,
      "items": [
-      "A pop-up appears at every login, notifying you of your current debt and the trading restrictions that apply.",
-      "The 'Repay Illegal Mesos' button will be displayed at the top center of your game screen until the debt is fully paid off."
+      "בכל כניסה למשחק קופצת הודעה עם גובה החוב וההגבלות על מסחר",
+      "הכפתור {{Repay Illegal Mesos}} מופיע באמצע החלק העליון של המסך, עד שהחוב נפרע כולו"
      ]
     },
     {
@@ -48,62 +50,77 @@
      "items": [
       [
        "https://g.nexonstatic.com/media/ivykveao/account-restricted.png",
-       ""
+       "הכפתור {{Repay Illegal Mesos}} בראש המסך"
+      ]
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "אסור כל עוד יש חוב",
+     "rows": [
+      [
+       "hard",
+       "להשתמש ב-{{Store Permit}}"
+      ],
+      [
+       "hard",
+       "להשתמש ב-{{Hired Merchant}}"
+      ],
+      [
+       "hard",
+       "לסחור, גם בפריטים רגילים וגם בפריטי {{Cash}}"
+      ],
+      [
+       "hard",
+       "לשלוח מתנות מה-{{Cash Shop}}"
+      ],
+      [
+       "hard",
+       "לזרוק פריטים על הרצפה"
       ]
      ]
     },
     {
      "t": "p",
-     "x": "The following actions are restricted while the account is in debt:"
+     "x": "חושבים שהחוב נרשם לכם בטעות? פנו ל-{{Player Support}}."
+    }
+   ]
+  },
+  {
+   "id": "repay",
+   "title": "איך מחזירים",
+   "blocks": [
+    {
+     "t": "ol",
+     "title": null,
+     "items": [
+      "לוחצים על {{Repay Illegal Mesos}} בראש המסך. משלמים רק כשנמצאים בעיר",
+      "כותבים כמה מזו להחזיר",
+      "לוחצים {{Confirm}}, ואז {{OK}} כדי לשלם את הסכום, או {{Cancel}} כדי לבטל ולסגור את החלון"
+     ]
     },
     {
      "t": "ul",
-     "title": null,
+     "title": "הסכום",
      "items": [
-      "Using a Store Permit",
-      "Using a Hired Merchant",
-      "Trading (in-game items and Cash items)",
-      "Cash Shop Gifting",
-      "Dropping items on the ground"
+      "מראש כתוב כל החוב, או כל המזו שבתיק ({{Item Inventory}}) אם יש לכם פחות מהחוב",
+      "לפחות `1` מזו",
+      "לא יותר מהמזו שיש לכם כרגע בתיק"
+     ]
+    },
+    {
+     "t": "lines",
+     "title": null,
+     "rows": [
+      [
+       "easy",
+       "כשכל החוב מוחזר, כל ההגבלות נעלמות וגם הכפתור {{Repay Illegal Mesos}}"
+      ]
      ]
     },
     {
      "t": "p",
-     "x": "If you believe the debt applied to your account was made in error, please contact Player Support."
-    },
-    {
-     "t": "p",
-     "x": "How to Repay Debt"
-    },
-    {
-     "t": "ul",
-     "title": null,
-     "items": [
-      "Click the ‘Repay Illegal Mesos’ button at the top center of the screen.",
-      "Debt payments can only be made while in a town.",
-      "Enter the amount of mesos to repay.",
-      "The default amount is your total debt, or all mesos in your Item Inventory if you hold less than your debt.",
-      "The minimum amount is 1 meso.",
-      "You cannot enter more than the mesos currently in your Item Inventory.",
-      "Click 'Confirm', then:",
-      "OK: Repays the amount entered.",
-      "Cancel: Cancels the repayment and closes the window."
-     ]
-    },
-    {
-     "t": "p",
-     "x": "When all debt has been repaid, all the restricted actions are lifted and the ‘Repay Illegal Mesos’ button will be removed."
-    },
-    {
-     "t": "p",
-     "x": "Our team continues to actively monitor and take action against accounts found engaging in Real Money Trading or other abnormal gameplay activities that violate our Terms of Service. We remain committed to keeping MapleStory Classic World fair and enjoyable for all Maplers. Thank you for your understanding and continued support."
-    },
-    {
-     "t": "ul",
-     "title": null,
-     "items": [
-      "The MapleStory Team"
-     ]
+     "x": "Nexon ממשיכים לעקוב ולפעול נגד חשבונות שסוחרים בכסף אמיתי או משחקים בצורה חריגה שמפרה את תנאי השימוש."
     }
    ]
   }
@@ -112,6 +129,5 @@
  "url": "https://www.nexon.com/maplestory/news/general/47102",
  "full": {
   "img/post/03raw1mf-wgc-3058-260325-generic-banners-for-classic-world-webposts-in-post-banner-1100x225.webp": "https://g.nexonstatic.com/media/03raw1mf/wgc-3058-260325-generic-banners-for-classic-world-webposts-in-post-banner-1100x225.jpg"
- },
- "cover": "https://g.nexonstatic.com/media/qedhelhq/wgc-3058-260325-generic-banners-for-classic-world-webposts-news-post-540x304.jpg"
+ }
 }
