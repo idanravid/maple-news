@@ -8,7 +8,7 @@ The page at `judealions.pages.dev/news` shows Nexon's MapleStory Classic World p
    - `{"id", "cat", "stamp", "why": "new" | "changed"}`: write `content/<id>.json`. When it is `changed`, the file exists: read Nexon's post again and change only what Nexon changed.
    - `{"id", "why": "sentences", "sentences": [...]}`: a shop post with a few sentences the rules do not know. Add each to `content/say.json` as `"the sentence exactly": "its Hebrew"`. An empty string hides a sentence with nothing to say to a player.
    - Empty list: there is nothing to do. Stop.
-2. Get the post: `curl -s https://g.nexonstatic.com/maplestory/cms/v1/news/<id>`. `body` is HTML. To read it as lines: `python -c "import sys,json;sys.path.insert(0,'tools');import parse;print('\n'.join(parse.text(json.load(sys.stdin)['body'])))"`, where `[IMG file]` is a picture. Read the whole of it before you write.
+2. Read the post in `work/<id>.txt`, the whole of it: its name, its day, the names of its pictures, then its lines. `#1`, `#2` open a heading, `- ` a list row, `| ` a table's cell, `*words*` strong, `[IMG file]` a picture.
 3. Write the file. `content/50498.json` (a small patch), `content/49578.json` (a big one), `content/48552.json` (an event) and `content/49181.json` (a preview) are the standard: look at the one closest to yours.
 4. Run `python tools/validate.py <id>` until it says `fit to be shown`.
 5. Commit only files under `content/`, on a branch whose name starts with `claude/`, and push it. Nothing else: the code takes it from there. Do not open a pull request.

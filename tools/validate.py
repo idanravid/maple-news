@@ -143,8 +143,9 @@ if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
     i = sys.argv[1]
     root = Path(__file__).resolve().parents[1]
-    body = json.loads(subprocess.run(['curl', '-sf', f'https://g.nexonstatic.com/maplestory/cms/v1/news/{i}'], capture_output=True, check=True).stdout)['body']
-    names = {u.split('/')[-1].split('?')[0] for u in re.findall(r'<img[^>]*src="([^"]*)"', body)}
+    w = root / f'work/{i}.txt'
+    body = None if w.exists() else json.loads(subprocess.run(['curl', '-sf', f'https://g.nexonstatic.com/maplestory/cms/v1/news/{i}'], capture_output=True, check=True).stdout)['body']
+    names = set(w.read_text(encoding='utf-8').split('PICTURES: ', 1)[1].split('\n', 1)[0].split()) if w.exists() else {u.split('/')[-1].split('?')[0] for u in re.findall(r'<img[^>]*src="([^"]*)"', body)}
     try:
         out = check(json.loads((root / f'content/{i}.json').read_text(encoding='utf-8')), names)
     except ValueError as e:

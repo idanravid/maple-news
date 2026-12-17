@@ -304,6 +304,17 @@ for i in sorted(posts, key=lambda k: (posts[k]['date'], k), reverse=True):
                 index['now'].append({'key': key, 'post': i, 'sec': s['id'], 'title': s['title'], 'sub': s.get('sub'), 'when': s['when'], 'pic': pic})
 dump(SITE / 'index.json', index)
 dump(ROOT / 'todo.json', todo)
+# the posts to translate, beside the code: the translator needs no network
+work = {t['id'] for t in todo if 'sentences' not in t}
+for f in (ROOT / 'work').glob('*.txt'):
+    if int(f.stem) not in work:
+        f.unlink()
+for i in work:
+    t = f"{raw[i]['name']}\n{raw[i]['liveDate'][:10]}\nPICTURES: {' '.join(sorted(pics[i]))}\n\n" + '\n'.join(parse.text(raw[i]['body'])) + '\n'
+    f = ROOT / f'work/{i}.txt'
+    if not f.exists() or f.read_text(encoding='utf-8') != t:
+        f.parent.mkdir(exist_ok=True)
+        f.write_text(t, encoding='utf-8', newline='\n')
 # what this run saw: the guild's bot compares it with Nexon's list every few minutes and starts the next run when they differ
 sha = lambda t: hashlib.sha256(t.encode()).hexdigest()[:16]
 dump(SITE / 'seen.json', {'list': sha('\n'.join(f"{x['id']}|{x['name']}|{x['liveDate']}" for x in sorted(rows, key=lambda x: -x['id']))), 'since': SINCE, 'posts': {str(i): sha(raw[i]['body']) for i in sorted(show)}})

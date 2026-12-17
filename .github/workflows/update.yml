@@ -48,7 +48,7 @@ jobs:
         run: |
           git config user.name 'maple-news'
           git config user.email 'actions@users.noreply.github.com'
-          git add -A content data site todo.json
+          mkdir -p work; git add -A content data site work todo.json
           if git diff --cached --quiet; then echo "changed=" >> "$GITHUB_OUTPUT"; else
             git commit -qm "news $(date -u +%FT%H:%MZ)"; git push -q origin HEAD:main; echo "changed=1" >> "$GITHUB_OUTPUT"; fi
       - name: Ask for what is not translated

@@ -1,15 +1,33 @@
 {
+ "cat": "events",
  "date": "2026-11-16",
- "title": "עולם חדש ו-14 ימים של מתנות",
- "line": "Zenith נפתח, ו-The New Journey Begins חוזר",
- "short": [
-  "העולם {{Zenith}} נפתח ב-`18.11`",
-  "{{The New Journey Begins}} חוזר, עם פרס לכל יום"
- ],
+ "title": "November Update: Special Events",
+ "line": "",
+ "en": true,
+ "fold": false,
  "sections": [
   {
-   "id": "zenith",
-   "title": "עולם חדש",
+   "id": "s1",
+   "title": "מה כתוב בפוסט",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "img/post/n4vpv2e1-zenith-1920x622.webp",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "A brand-new world is opening with the November Update! To help you get started, we're also bringing back a Grand Launch favorite, The New Journey Begins."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "New World: Zenith",
    "blocks": [
     {
      "t": "imgs",
@@ -22,153 +40,382 @@
     },
     {
      "t": "p",
-     "x": "{{Windia}} הגיע למקסימום של `40` ערוצים, ולכן נפתח עולם נוסף."
+     "x": "A new world, Zenith, opens on November 18th!"
     },
+    {
+     "t": "p",
+     "x": "Zenith will launch with 10 channels and Party Quests, so you can team up with fellow Maplers!"
+    },
+    {
+     "t": "p",
+     "x": "Since Grand Launch, we've been thrilled to welcome so many Maplers to Windia. As more players joined, we expanded Windia to the maximum of 40 channels! With no further channel expansions available and plenty more updates on the way, we decided to open a new world. Zenith gives everyone even more room to explore, party up, and grow together!"
+    },
+    {
+     "t": "p",
+     "x": "Whether you're starting your very first character or looking for a fresh start in a brand-new world, Zenith is ready for you!"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "The New Journey Begins",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "The New Journey Begins is back! To help you kick off your adventure in Zenith and to celebrate the first update for MapleStory Classic World, Maple Administrator has prepared some rewards to help you get started!"
+    },
+    {
+     "t": "p",
+     "x": "November 18, 2026 (after maintenance) - December 16, 2026 11:59 PM UTC"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Requirements",
+   "blocks": [
     {
      "t": "ul",
      "title": null,
      "items": [
-      "נפתח עם `10` ערוצים ופארטי קווסטים",
-      "מתאים לדמות ראשונה וגם להתחלה חדשה"
+      "Characters Lv. 10 and above.",
+      "Can participate once per world."
      ]
     }
-   ],
-   "sub": "Zenith"
+   ]
   },
   {
-   "id": "journey",
-   "title": "המסע החדש",
+   "id": "s5",
+   "title": "How to Participate",
    "blocks": [
     {
-     "t": "req",
-     "items": [
-      "רמה `10` ומעלה",
-      "פעם אחת בכל עולם"
-     ]
-    },
-    {
      "t": "ul",
-     "title": "איך זה עובד",
+     "title": null,
      "items": [
-      "מקבלים מ-{{Maple Administrator}} את הקווסט {{The New Journey Begins}}",
-      "אוספים {{Maple Leaf}} ממפלצות ברמה `10` ומעלה",
-      "מחליפים `30` עלים בפרס היומי, פעם ביום. היום מתחלף ב-`02:00`",
-      "פספסתם יום? ממשיכים מאותו מקום",
-      "ההתקדמות נפרדת בכל עולם. כולם מתחילים מיום `1`, גם מי שהשתתף בהשקה"
+      "Talk to Maple Administrator and accept the '[Event] The New Journey Begins' quest.",
+      "Defeat monsters Lv. 10 and above for a chance to obtain a Maple Leaf.",
+      "Exchange 30 Maple Leaves with Maple Administrator to receive the daily reward!",
+      "You can complete the daily quest once per day per world. Your reward is based on the number of times you've completed the quest. If you miss a day, your progress will remain the same.",
+      "For example, if you claim the Day 1 reward on Monday and return on Wednesday, you'll receive the Day 2 reward.",
+      "Progress is tracked separately for each world. For example, you can claim the Day 2 reward in Zenith and the Day 1 reward in Windia on the same day.",
+      "Daily quest resets daily at 12:00 AM UTC.",
+      "All Windia players can participate, including new players and those who already completed The New Journey Begins during Grand Launch.",
+      "Progress from the Grand Launch event does not carry over. All players will start from Day 1.",
+      "Rewards can be claimed once per world for each check-in day."
      ]
     },
     {
-     "t": "days",
-     "days": [
+     "t": "p",
+     "x": "The New Journey Begins Rewards"
+    },
+    {
+     "t": "p",
+     "x": "Day 1"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/pbso4yw1/snail-pet.png",
-        "Snail (Pet)"
-       ],
-       [
-        "https://g.nexonstatic.com/media/gtwjo2qj/pet-food.png",
-        "Pet Food x30"
-       ],
-       [
-        "https://g.nexonstatic.com/media/vg0g3p0j/red-potion.png",
-        "Red Potion x30"
-       ],
-       [
-        "https://g.nexonstatic.com/media/nublseab/blue-pot.png",
-        "Blue Potion x30"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/pbso4yw1/snail-pet.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Snail (Pet)"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/5echcmmq/safety-charm.png",
-        "Safety Charm x3"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/gtwjo2qj/pet-food.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Pet Food (x30)"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/nublseab/blue-pot.png",
-        "Blue Potion x20"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/vg0g3p0j/red-potion.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Red Potion (x30)"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/kugbcmib/regular-store-permit.png",
-        "Regular Store Permit"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/nublseab/blue-pot.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Blue Potion (x30)"
+    },
+    {
+     "t": "p",
+     "x": "Day 2"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/pnbfoboj/return-scroll.png",
-        "Return Scroll x5"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/5echcmmq/safety-charm.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Safety Charm (x3)"
+    },
+    {
+     "t": "p",
+     "x": "Day 3"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/2bclchj4/megaphone.png",
-        "Megaphone x3"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/nublseab/blue-pot.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Blue Potion (x20)"
+    },
+    {
+     "t": "p",
+     "x": "Day 4"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/qj1i0o2o/cake.png",
-        "Cake x20"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/kugbcmib/regular-store-permit.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Regular Store Permit"
+    },
+    {
+     "t": "p",
+     "x": "Day 5"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/0yfp0cmg/atmospheric-box.png",
-        "Atmospheric Effect Box x3"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/pnbfoboj/return-scroll.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Return Scroll - Nearest Town (x5)"
+    },
+    {
+     "t": "p",
+     "x": "Day 6"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/nublseab/blue-pot.png",
-        "Blue Potion x20"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/2bclchj4/megaphone.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Megaphone (x3)"
+    },
+    {
+     "t": "p",
+     "x": "Day 7"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/5echcmmq/safety-charm.png",
-        "Safety Charm x3"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/qj1i0o2o/cake.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Cake (x20)"
+    },
+    {
+     "t": "p",
+     "x": "Day 8"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/qj1i0o2o/cake.png",
-        "Cake x20"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/0yfp0cmg/atmospheric-box.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Atmospheric Effect Box (x3)"
+    },
+    {
+     "t": "p",
+     "x": "Day 9"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/kugbcmib/regular-store-permit.png",
-        "Regular Store Permit"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/nublseab/blue-pot.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Blue Potion (x20)"
+    },
+    {
+     "t": "p",
+     "x": "Day 10"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/2bclchj4/megaphone.png",
-        "Megaphone x3"
-       ]
-      ],
+       "https://g.nexonstatic.com/media/5echcmmq/safety-charm.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Safety Charm (x3)"
+    },
+    {
+     "t": "p",
+     "x": "Day 11"
+    },
+    {
+     "t": "imgs",
+     "items": [
       [
-       [
-        "https://g.nexonstatic.com/media/cdidc32p/item-megaphone.png",
-        "Item Megaphone x2"
-       ]
+       "https://g.nexonstatic.com/media/qj1i0o2o/cake.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Cake (x20)"
+    },
+    {
+     "t": "p",
+     "x": "Day 12"
+    },
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/kugbcmib/regular-store-permit.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Regular Store Permit"
+    },
+    {
+     "t": "p",
+     "x": "Day 13"
+    },
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/2bclchj4/megaphone.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Megaphone (x3)"
+    },
+    {
+     "t": "p",
+     "x": "Day 14"
+    },
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/cdidc32p/item-megaphone.png",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Item Megaphone (x2)"
+    },
+    {
+     "t": "p",
+     "x": "Reward tradability and durations will be provided in the Patch Notes releasing soon!"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "More in the November Update",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Want to catch a glimpse of what's to come on November 18? The full Patch Notes will be out soon, but in the meantime, check out the November Update Preview for a first look!"
+    },
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "img/post/vcnozajz-forgotten-hollow-button.webp",
+       ""
       ]
      ]
     }
-   ],
-   "sub": "The New Journey Begins",
-   "when": [
-    "2026-11-18T18:37Z",
-    "2026-12-16T23:59Z"
    ]
   }
  ],
- "cat": "events",
  "id": 48552,
  "url": "https://www.nexon.com/maplestory/news/events/48552",
- "full": null,
+ "full": {
+  "img/post/n4vpv2e1-zenith-1920x622.webp": "https://g.nexonstatic.com/media/n4vpv2e1/zenith-1920x622.jpg",
+  "img/post/vcnozajz-forgotten-hollow-button.webp": "https://g.nexonstatic.com/media/vcnozajz/forgotten-hollow-button.png"
+ },
  "cover": "https://g.nexonstatic.com/media/4qnptvxp/zenith-540x304.jpg"
 }
