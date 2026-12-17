@@ -1,0 +1,205 @@
+{
+ "id": 48552,
+ "stamp": "0e53445b6fa2",
+ "date": "2026-11-18",
+ "title": "עולם חדש נפתח, ואיתו 14 ימים של פרסים",
+ "line": "Zenith נפתח, ו-The New Journey Begins חוזר",
+ "short": [
+  "עולם חדש: {{Zenith}}, עם `10` ערוצים",
+  "כל יום אוספים `30` {Maple Leaf} ומקבלים פרס, עד `14` פרסים",
+  "אפשר להשתתף גם ב-{{Zenith}} וגם ב-{{Windia}}"
+ ],
+ "sections": [
+  {
+   "id": "zenith",
+   "title": "עולם חדש",
+   "sub": "Zenith",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "zenith.gif",
+       "{{Zenith}}"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "העולם {{Zenith}} נפתח ב-`18.11`",
+      "יש בו `10` ערוצים, ופארטי קווסטים כבר מהפתיחה",
+      "מתאים למי שיוצר דמות ראשונה, וגם למי שרוצה להתחיל מחדש"
+     ]
+    },
+    {
+     "t": "dev",
+     "x": "הרבה שחקנים הצטרפו ל-{{Windia}} מאז ההשקה, והרחבנו אותו עד המקסימום, `40` ערוצים. אי אפשר להוסיף לו עוד, ויש עוד הרבה עדכונים בדרך, אז החלטנו לפתוח עולם חדש."
+    }
+   ],
+   "chip": [
+    "🌍",
+    "עולם חדש"
+   ]
+  },
+  {
+   "id": "journey",
+   "title": "פרס לכל יום",
+   "sub": "The New Journey Begins",
+   "when": [
+    "2026-11-18T18:00Z",
+    "2026-12-16T23:59Z"
+   ],
+   "blocks": [
+    {
+     "t": "p",
+     "x": "האירוע מימי ההשקה חוזר, לכבוד {{Zenith}} והעדכון הראשון של המשחק."
+    },
+    {
+     "t": "req",
+     "items": [
+      "רמה `10` ומעלה",
+      "פעם אחת בכל עולם"
+     ]
+    },
+    {
+     "t": "ol",
+     "title": "איך משתתפים",
+     "items": [
+      "מקבלים מ-{{Maple Administrator}} את הקווסט {{[Event] The New Journey Begins}}",
+      "הורגים מפלצות ברמה `10` ומעלה, שיש להן סיכוי להפיל {Maple Leaf}",
+      "מביאים `30` {Maple Leaf} ל-{{Maple Administrator}} ומקבלים את הפרס של היום"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": "איך נספרים הימים",
+     "items": [
+      "את הקווסט היומי עושים פעם ביום בכל עולם. הוא מתאפס כל יום ב-`02:00`",
+      "הפרס נקבע לפי כמה פעמים השלמתם את הקווסט. יום שפספסתם לא מוחק כלום: לקחתם את פרס `1` ביום שני וחזרתם ביום רביעי? תקבלו את פרס `2`",
+      "כל עולם נספר לבד: באותו יום אפשר לקבל את פרס `2` ב-{{Zenith}} ואת פרס `1` ב-{{Windia}}",
+      "כל פרס אפשר לקבל פעם אחת בכל עולם"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": "שחקני {{Windia}}",
+     "items": [
+      "כולם יכולים להשתתף, חדשים וגם מי שכבר סיים את האירוע בהשקה",
+      "ההתקדמות מההשקה לא נשמרת, וכולם מתחילים מיום `1`"
+     ]
+    },
+    {
+     "t": "days",
+     "days": [
+      [
+       [
+        "snail-pet.png",
+        "Snail (Pet)"
+       ],
+       [
+        "pet-food.png",
+        "Pet Food x30"
+       ],
+       [
+        "red-potion.png",
+        "Red Potion x30"
+       ],
+       [
+        "blue-pot.png",
+        "Blue Potion x30"
+       ]
+      ],
+      [
+       [
+        "safety-charm.png",
+        "Safety Charm x3"
+       ]
+      ],
+      [
+       [
+        "blue-pot.png",
+        "Blue Potion x20"
+       ]
+      ],
+      [
+       [
+        "regular-store-permit.png",
+        "Regular Store Permit"
+       ]
+      ],
+      [
+       [
+        "return-scroll.png",
+        "Return Scroll - Nearest Town x5"
+       ]
+      ],
+      [
+       [
+        "megaphone.png",
+        "Megaphone x3"
+       ]
+      ],
+      [
+       [
+        "cake.png",
+        "Cake x20"
+       ]
+      ],
+      [
+       [
+        "atmospheric-box.png",
+        "Atmospheric Effect Box x3"
+       ]
+      ],
+      [
+       [
+        "blue-pot.png",
+        "Blue Potion x20"
+       ]
+      ],
+      [
+       [
+        "safety-charm.png",
+        "Safety Charm x3"
+       ]
+      ],
+      [
+       [
+        "cake.png",
+        "Cake x20"
+       ]
+      ],
+      [
+       [
+        "regular-store-permit.png",
+        "Regular Store Permit"
+       ]
+      ],
+      [
+       [
+        "megaphone.png",
+        "Megaphone x3"
+       ]
+      ],
+      [
+       [
+        "item-megaphone.png",
+        "Item Megaphone x2"
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "כמה זמן כל פרס נשמר, ואם אפשר להעביר אותו בטרייד, נקסון תפרסם ב-{{Patch Notes}} של העדכון."
+    }
+   ],
+   "chip": [
+    "🎁",
+    "פרס לכל יום"
+   ]
+  }
+ ]
+}

@@ -130,12 +130,12 @@
   {
    "id": 48552,
    "cat": "events",
-   "date": "2026-11-16",
-   "title": "November Update: Special Events",
-   "line": "",
+   "date": "2026-11-18",
+   "title": "עולם חדש נפתח, ואיתו 14 ימים של פרסים",
+   "line": "Zenith נפתח, ו-The New Journey Begins חוזר",
    "cover": "https://g.nexonstatic.com/media/4qnptvxp/zenith-540x304.jpg",
    "version": null,
-   "en": true
+   "en": null
   },
   {
    "id": 48256,
@@ -302,6 +302,18 @@
     "2026-12-02T07:59Z"
    ],
    "pic": "https://g.nexonstatic.com/media/y4tfxrrx/black-friday-mystery-fashion-crate-icon-maplestory-classic-world.png"
+  },
+  {
+   "key": "The New Journey Begins",
+   "post": 48552,
+   "sec": "journey",
+   "title": "פרס לכל יום",
+   "sub": "The New Journey Begins",
+   "when": [
+    "2026-11-18T18:00Z",
+    "2026-12-16T23:59Z"
+   ],
+   "pic": "https://g.nexonstatic.com/media/pbso4yw1/snail-pet.png"
   }
  ]
 }
