@@ -1,0 +1,1002 @@
+{
+ "cat": "sale",
+ "date": "2026-12-09",
+ "title": "תספורות ופנים",
+ "line": "ועוד: רישיון חנות, מבצעי בולים, קופסת אופנה",
+ "sections": [
+  {
+   "id": "mystery-styles-update",
+   "title": "תספורות ופנים",
+   "sub": "Mystery Styles Update",
+   "blocks": [
+    {
+     "t": "sale",
+     "items": [
+      {
+       "img": "https://g.nexonstatic.com/media/aeblkptt/mystery-hair-coupon-maplestory-classic-world.png",
+       "name": "Mystery Hair Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "5,500",
+         "cur": "NX"
+        }
+       ],
+       "dur": "`14` ימים",
+       "notes": []
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/cclnkyzm/mystery-face-coupon-maplestory-classic-world.png",
+       "name": "Mystery Face Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "3,500",
+         "cur": "NX"
+        }
+       ],
+       "dur": "`14` ימים",
+       "notes": []
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "הקופון משנה תספורת או פנים לסגנון אקראי מהרשימה, ב-{{Hair Salon}} או ב-{{Plastic Surgery}}."
+    },
+    {
+     "t": "items",
+     "title": "שיער לגבר",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/h11jhcb3/melon-hair-male-mystery-hair-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Melon Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/pdabs3z2/shaggy-wax-male-mystery-hair-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Shaggy Wax"
+      ],
+      [
+       "https://g.nexonstatic.com/media/j5tdlese/unbalanced-male-mystery-hair-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Unbalanced"
+      ],
+      [
+       "https://g.nexonstatic.com/media/cu1cdpy4/shaggy-star-hair-male-mystery-hair-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Shaggy Star Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/shxetfau/overgrown-hair-male-mystery-hair-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Overgrown Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/wgvnnn5m/windblown-wave-hair-male-mystery-hair-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Windblown Wave Hair"
+      ]
+     ]
+    },
+    {
+     "t": "items",
+     "title": "שיער לאישה",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/tmhfhep1/nymph-hair-female-mystery-hair-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Nymph Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/twve0wrb/flower-bun-female-mystery-hair-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Flower Bun"
+      ],
+      [
+       "https://g.nexonstatic.com/media/yltaczia/double-hoop-hair-female-mystery-hair-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Double Hoop Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/xaxiigog/lilin-hair-female-mystery-hair-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Lilin Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/zhrewlbq/sylph-hair-female-mystery-hair-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Sylph Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/ubpnlytj/moonlight-fairy-hair-female-mystery-hair-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Moonlight Fairy Hair"
+      ]
+     ]
+    },
+    {
+     "t": "items",
+     "title": "פנים לגבר",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/gjgbj4iz/patissier-face-male-mystery-face-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Patissier Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/fpbbd4nc/refreshing-face-male-mystery-face-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Refreshing Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/tskjbusf/gentle-face-male-mystery-face-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Gentle Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/yzrh4lua/bulbous-eyed-face-male-mystery-face-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Bulbous-Eyed Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/pgmdxqo1/neatly-kempt-face-male-mystery-face-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Neatly Kempt Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/uk2ppamp/foxy-eyes-face-male-mystery-face-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Foxy Eyes Face"
+      ]
+     ]
+    },
+    {
+     "t": "items",
+     "title": "פנים לאישה",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/ncgnjy5y/patissiere-face-female-mystery-face-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Patissiere Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/nuvb21f1/elegant-lady-face-female-mystery-face-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Elegant Lady Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/dzidjjg1/insolent-face-female-mystery-face-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Insolent Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/d1mh53yn/cutie-pie-face-female-mystery-face-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Cutie Pie Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/xgdpszan/spica-face-female-mystery-face-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Spica Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/2u5fuyfk/poker-face-female-mystery-face-styles-december-9-cash-shop-update-maplestory-classic-world.png",
+       "Poker Face"
+      ]
+     ]
+    }
+   ],
+   "when": [
+    "2026-12-09T19:00Z",
+    "2026-12-23T07:59Z"
+   ]
+  },
+  {
+   "id": "holiday-store-permit",
+   "title": "רישיון חנות",
+   "sub": "Holiday Store Permit",
+   "blocks": [
+    {
+     "t": "sale",
+     "items": [
+      {
+       "img": "https://g.nexonstatic.com/media/dkuh0trp/holiday-store-permit-december-9-cash-shop-update-maplestory-classic-world.png",
+       "name": "Holiday Store Permit",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "1,200",
+         "cur": "NX"
+        }
+       ],
+       "dur": "`30` ימים",
+       "notes": [
+        "חנות עם עד `18` פריטים, בשדות או ב-{{Free Market}}",
+        "החנות נסגרת אם מפלצת תוקפת אתכם"
+       ]
+      }
+     ]
+    }
+   ],
+   "when": [
+    "2026-12-09T19:00Z",
+    "2026-12-30T07:59Z"
+   ]
+  },
+  {
+   "id": "aurora-stamp-deals",
+   "title": "מבצעי בולים",
+   "sub": "Aurora Stamp Deals",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "פריטים לזמן מוגבל, תמורת {{Aurora Stamps}}."
+    },
+    {
+     "t": "sale",
+     "items": [
+      {
+       "img": "https://g.nexonstatic.com/media/wx3f1jdj/green-christmas-recharger-chair-holiday-aurora-stamp-rewards-december-9-cash-shop-update-maplestory-classic-world.png",
+       "name": "Green Christmas Recharger Chair Exchange Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "150",
+         "cur": "בולים"
+        }
+       ],
+       "dur": "`7` ימים",
+       "notes": [
+        "נותן {{Green Christmas Recharger Chair}} לתמיד",
+        "הקופון עובר בטרייד. הפריט עצמו עובר רק בין הדמויות שלכם, דרך {{Storage}}"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/x4wbseuq/red-christmas-recharger-chair-holiday-aurora-stamp-rewards-december-9-cash-shop-update-maplestory-classic-world.png",
+       "name": "Red Christmas Recharger Chair Exchange Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "150",
+         "cur": "בולים"
+        }
+       ],
+       "dur": "`7` ימים",
+       "notes": [
+        "נותן {{Red Christmas Recharger Chair}} לתמיד",
+        "הקופון עובר בטרייד. הפריט עצמו עובר רק בין הדמויות שלכם, דרך {{Storage}}"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/pujd4grg/christmas-tree-holiday-aurora-stamp-rewards-december-9-cash-shop-update-maplestory-classic-world.png",
+       "name": "Christmas Tree Exchange Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "200",
+         "cur": "בולים"
+        }
+       ],
+       "dur": "`7` ימים",
+       "notes": [
+        "נותן {{Christmas Tree}} לתמיד",
+        "האפקט מופיע כשעומדים במקום",
+        "הקופון עובר בטרייד. הפריט עצמו עובר רק בין הדמויות שלכם, דרך {{Cash Inventory}}"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/jiwnqbtk/snowman-holiday-aurora-stamp-rewards-december-9-cash-shop-update-maplestory-classic-world.png",
+       "name": "Snowman Exchange Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "200",
+         "cur": "בולים"
+        }
+       ],
+       "dur": "`7` ימים",
+       "notes": [
+        "נותן {{Snowman}} לתמיד",
+        "האפקט מופיע כשעומדים במקום",
+        "הקופון עובר בטרייד. הפריט עצמו עובר רק בין הדמויות שלכם, דרך {{Cash Inventory}}"
+       ]
+      }
+     ]
+    }
+   ],
+   "when": [
+    "2026-12-09T19:00Z",
+    "2026-12-29T23:59Z"
+   ]
+  },
+  {
+   "id": "mystery-fashion-crate-update",
+   "title": "קופסת אופנה",
+   "sub": "Mystery Fashion Crate Update",
+   "blocks": [
+    {
+     "t": "sale",
+     "items": [
+      {
+       "img": "https://g.nexonstatic.com/media/repja45x/mystery-fashion-crate-icon-global-maplestory-classic-world.png",
+       "name": "Mystery Fashion Crate",
+       "prices": [
+        {
+         "q": 1,
+         "old": null,
+         "now": "3,500",
+         "cur": "NX"
+        },
+        {
+         "q": 11,
+         "old": "38,500",
+         "now": "35,000",
+         "cur": "NX"
+        }
+       ],
+       "dur": "`7` ימים",
+       "notes": [
+        "{{Frog Claw}}: רק עם {{Claw}}",
+        "{{Pink Angel Syringe}}: מתאים לכל נשק"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "בכל קופסה פריט אקראי אחד מהרשימה."
+    },
+    {
+     "t": "looks",
+     "items": [
+      {
+       "img": "https://g.nexonstatic.com/media/idzbjbzz/frog-claw-coastal-winter-wear-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Coastal Winter Wear",
+        "Frog Claw"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/iu1de11c/pink-angel-wing-cap-pink-angel-uniform-pink-angel-syringe-pink-angel-wing-shoes-pink-ribbon-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Pink Angel Wing Cap",
+        "Pink Angel Uniform",
+        "Pink Angel Wing Shoes",
+        "Pink Ribbon",
+        "Pink Angel Syringe"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/ghvjv2n4/black-snowboard-helmet-black-snowboard-overall-snowboard-boots-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Black Snowboard Helmet",
+        "Black Snowboard Overall",
+        "Snowboard Boots"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/3hgpnbg4/gothic-mini-hat-gothic-overall-gothic-boots-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Gothic Mini Hat",
+        "Gothic Overall",
+        "Gothic Boots"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/xfxha1pp/gothic-headband-gothic-overall-gothic-boots-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Gothic Headband",
+        "Gothic Overall",
+        "Gothic Boots"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/2wshnuou/khaki-goggled-beanie-yellow-snowboard-top-yellow-snowboard-pants-snowboard-boots-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Khaki Goggled Beanie",
+        "Yellow Snowboard Top",
+        "Yellow Snowboard Pants",
+        "Snowboard Boots"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/1gihghxo/bat-costume-hood-bat-costume-sweater-dark-purple-jeans-black-high-tops-eye-scar-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Bat Costume Hood",
+        "Bat Costume Sweater",
+        "Dark Purple Jeans",
+        "Black High Tops",
+        "Eye Scar"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/dbkprqnl/angora-hat-newspaper-cape-pink-wool-jacket-rolled-up-jeans-apple-bubble-gum-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Angora Hat",
+        "Pink Wool Jacket",
+        "Rolled-Up Jeans",
+        "Apple Bubble Gum",
+        "Newspaper Cape"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/vpshvo4d/paper-boat-hat-newspaper-cape-red-turtleneck-sweater-denim-skirt-striped-sox-apple-bubble-gum-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Paper Boat Hat",
+        "Red Turtleneck Sweater",
+        "Denim Skirt & Striped Sox",
+        "Apple Bubble Gum",
+        "Newspaper Cape"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/1f3etaua/ramling-hair-pin-ramling-pjs-ramling-slippers-ramling-fur-glove-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Ramling Hair Pin",
+        "Ramling PJs",
+        "Ramling Fur Glove",
+        "Ramling Slippers"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/opwf3dzp/vintage-hoodie-jacket-hip-hop-jeans-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Vintage Hoodie Jacket",
+        "Hip Hop Jeans"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/11dhk3vk/blue-down-parka-hip-hop-jeans-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Blue Down Parka",
+        "Hip Hop Jeans"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/3rzpxmyc/black-rider-jacket-red-wild-pants-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Black Rider Jacket",
+        "Red Wild Pants"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/jxhftog3/bohemian-hooded-jacket-cargo-pants-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Bohemian Hooded Jacket",
+        "Cargo Pants"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/znepnpqd/big-kimono-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Big Kimono"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/lwkhrxgl/navy-blue-au-luxe-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Navy Blue Au Luxe"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/w52cld5z/sky-blue-padded-coat-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Sky Blue Padded Coat"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/rcnel5qw/japanesque-dress-kimono-shoes-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Japanesque Dress",
+        "Kimono Shoes"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/ua1hcujq/angora-mustang-white-faded-jeans-snowflake-gloves-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Angora Mustang",
+        "White Faded Jeans",
+        "Snowflake Gloves"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/wiompsgo/orange-pea-coat-white-faded-jeans-snowflake-gloves-mystery-fashion-crate-december-2-cash-shop-update-maplestory-classic-world.png",
+       "names": [
+        "Orange Pea Coat",
+        "White Faded Jeans",
+        "Snowflake Gloves"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "פריט שלא רוצים: מוכרים, או מחליפים ב-{{Aurora Stamps}} בקליק ימני לפני שלובשים."
+    }
+   ],
+   "when": [
+    "2026-12-02T08:00Z",
+    "2026-12-16T07:59Z"
+   ]
+  },
+  {
+   "id": "aurora-stamp-shop-season-1",
+   "title": "חנות הבולים",
+   "sub": "Aurora Stamp Shop Season 1",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "בגד שלא רוצים מהקופסאות מחליפים בבול אחד, בקליק ימני לפני שלובשים. תלבושת של {{Signature Style Collection}} שלא נפתחה שווה `2` בולים."
+    },
+    {
+     "t": "sale",
+     "items": [
+      {
+       "img": "https://g.nexonstatic.com/media/derjyuec/aurora-stamps-founders-access-cash-shop-maplestory-classic-world.png",
+       "name": "Aurora Stamps",
+       "prices": [],
+       "dur": null,
+       "notes": [
+        "מקבלים תמורת בגד מהקופסאות שעוד לא לבשתם",
+        "עוברים בין הדמויות שלכם באותו עולם",
+        "הבולים של עונה `1` נמחקים בסוף העונה"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "קליק כפול על הבולים בתיק פותח את החנות."
+    },
+    {
+     "t": "sale",
+     "items": [
+      {
+       "img": "https://g.nexonstatic.com/media/2gtbora5/aurora-mystery-fashion-crate-icon-founders-access-cash-shop-maplestory-classic-world.png",
+       "name": "Aurora Mystery Fashion Crate",
+       "prices": [
+        {
+         "q": 1,
+         "old": null,
+         "now": "20",
+         "cur": "בולים"
+        },
+        {
+         "q": 10,
+         "old": null,
+         "now": "200",
+         "cur": "בולים"
+        }
+       ],
+       "dur": "`7` ימים",
+       "notes": []
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/maglp32d/mystery-palette-founders-access-cash-shop-maplestory-classic-world.png",
+       "name": "Mystery Palette Exchange Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "5",
+         "cur": "בולים"
+        }
+       ],
+       "dur": "`14` ימים, והפריט עצמו `30`",
+       "notes": [
+        "צובע פריט פעם אחת בצבע אקראי",
+        "הקופון עובר בטרייד, הפריט עצמו לא",
+        "הצבע החדש תמיד מחושב מהצבע המקורי",
+        "אפקטים וחלק מכלי הנשק לא נצבעים",
+        "אפשר לצבוע רק פריט שכבר לבשתם",
+        "פריט שאפשר לצבוע מסומן בסמל {{Aurora}}"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/30dpo1ap/palette-cleanser-founders-access-cash-shop-maplestory-classic-world.png",
+       "name": "Palette Cleanser Exchange Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "10",
+         "cur": "בולים"
+        }
+       ],
+       "dur": "`14` ימים, והפריט עצמו `30`",
+       "notes": [
+        "מחזיר פריט צבוע לצבע המקורי",
+        "הקופון עובר בטרייד, הפריט עצמו לא"
+       ]
+      }
+     ]
+    }
+   ],
+   "when": [
+    "2026-10-06T00:00Z",
+    "2027-01-13T07:59Z"
+   ]
+  },
+  {
+   "id": "aurora-mystery-fashion-crate",
+   "title": "קופסת Aurora",
+   "sub": "Aurora Mystery Fashion Crate",
+   "blocks": [
+    {
+     "t": "sale",
+     "items": [
+      {
+       "img": "https://g.nexonstatic.com/media/2gtbora5/aurora-mystery-fashion-crate-icon-founders-access-cash-shop-maplestory-classic-world.png",
+       "name": "Aurora Mystery Fashion Crate",
+       "prices": [
+        {
+         "q": 1,
+         "old": null,
+         "now": "20",
+         "cur": "בולים"
+        },
+        {
+         "q": 10,
+         "old": null,
+         "now": "200",
+         "cur": "בולים"
+        }
+       ],
+       "dur": "`7` ימים",
+       "notes": [
+        "{{Soft Chocolate Fondue Scepter, Detective Glass, Starlight Heart Scepter}}: מתאים לכל נשק"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "בכל קופסה פריט אקראי אחד מהרשימה."
+    },
+    {
+     "t": "looks",
+     "items": [
+      {
+       "img": "https://g.nexonstatic.com/media/meacaf42/white-bunny-splash-choco-boy-cacao-bear-shoes-chocolate-ribbon-soft-fondue-scepter-ink-and-wash-rings-founders-access-cash-shop-maplestory-classic-world.png",
+       "names": [
+        "White Choco Bunny",
+        "Splash Choco Boy",
+        "Cacao Bear Shoes",
+        "Chocolate Ribbon",
+        "Soft Chocolate Fondue Scepter",
+        "Choco Candy Cookie",
+        "Ink-and-Wash Thought Bubble Ring",
+        "Ink-and-Wash Painting Name Tag Ring"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/ezodrku3/white-bunny-splash-choco-girl-cacao-bear-shoes-chocolate-ribbon-soft-fondue-scepter-ink-and-wash-rings-founders-access-cash-shop-maplestory-classic-world.png",
+       "names": [
+        "White Choco Bunny",
+        "Splash Choco Girl",
+        "Cacao Bear Shoes",
+        "Chocolate Ribbon",
+        "Soft Chocolate Fondue Scepter",
+        "Choco Candy Cookie",
+        "Ink-and-Wash Thought Bubble Ring",
+        "Ink-and-Wash Painting Name Tag Ring"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/uq1f5nf5/black-cat-beanie-red-check-rider-violet-dot-jeans-blank-eye-patch-chocolate-label-ring-chocolate-chat-ring-founders-access-cash-shop-maplestory-classic-world.png",
+       "names": [
+        "Black Cat Beanie",
+        "Red Check Rider",
+        "Violet Dot Jeans",
+        "Blank Eye Patch",
+        "Chocolate Label Ring",
+        "Chocolate Chat Ring"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/la1lierm/blue-cat-beanie-pink-bunny-sweater-hearts-tights-elephant-slippers-heartbreaker-lips-chocolate-label-chat-ring-founders-access-cash-shop-maplestory-classic-world.png",
+       "names": [
+        "Sky Blue Cat Beanie",
+        "Pink Bunny Sweater",
+        "Hearts Tights",
+        "Pink Elephant Slippers",
+        "Heartbreaker Lips",
+        "Chocolate Label Ring",
+        "Chocolate Chat Ring"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/issdv3qd/orange-cat-beanie-loose-fit-sweater-stocking-shorts-detective-glass-founders-access-cash-shop-maplestory-classic-world.png",
+       "names": [
+        "Orange Cat Beanie",
+        "Loose Fit Sweater",
+        "Stocking Shorts",
+        "Detective Glass"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/a5pmytkp/heart-sunglasses-loose-fit-sweater-stocking-shorts-starlight-heart-scepter-founders-access-cash-shop-maplestory-classic-world.png",
+       "names": [
+        "Heart Sunglasses",
+        "Loose Fit Sweater",
+        "Stocking Shorts",
+        "Starlight Heart Scepter"
+       ]
+      }
+     ]
+    }
+   ],
+   "when": [
+    "2026-10-06T00:00Z",
+    "2027-01-13T07:59Z"
+   ]
+  },
+  {
+   "id": "aurora-stamp-deals-b",
+   "title": "מבצעי בולים",
+   "sub": "Aurora Stamp Deals",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "פריטים לזמן מוגבל, תמורת {{Aurora Stamps}}."
+    },
+    {
+     "t": "sale",
+     "items": [
+      {
+       "img": "https://g.nexonstatic.com/media/kavozn2t/turkey-pet-black-friday-deal-maplestory-classic-world.png",
+       "name": "Turkey Exchange Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "200",
+         "cur": "בולים"
+        }
+       ],
+       "dur": "`7` ימים",
+       "notes": [
+        "נותן חיית מחמד {{Turkey}} ל-`30` יום",
+        "מאריכים עם {{Water of Life}}",
+        "הקופון עובר בטרייד, הפריט עצמו לא"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/p3lcpv1n/baby-turkey-carriage-pet-equipment-black-friday-deal-maplestory-classic-world.png",
+       "name": "Baby Turkey Carriage Exchange Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "100",
+         "cur": "בולים"
+        }
+       ],
+       "dur": "`7` ימים",
+       "notes": [
+        "נותן {{Baby Turkey Carriage}} לתמיד",
+        "מתאים רק ל-{{Turkey}}",
+        "הקופון עובר בטרייד, הפריט עצמו לא"
+       ]
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/wgyhlh1z/roasted-relaxer-chair-black-friday-deal-maplestory-classic-world.png",
+       "name": "Roasted Relaxer Exchange Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "300",
+         "cur": "בולים"
+        }
+       ],
+       "dur": "`7` ימים",
+       "notes": [
+        "נותן {{Roasted Relaxer}} לתמיד",
+        "הקופון עובר בטרייד, הפריט עצמו לא"
+       ]
+      }
+     ]
+    }
+   ],
+   "when": [
+    "2026-11-23T08:00Z",
+    "2026-12-08T23:59Z"
+   ]
+  },
+  {
+   "id": "mystery-styles-update-b",
+   "title": "תספורות ופנים",
+   "sub": "Mystery Styles Update",
+   "blocks": [
+    {
+     "t": "sale",
+     "items": [
+      {
+       "img": "https://g.nexonstatic.com/media/aeblkptt/mystery-hair-coupon-maplestory-classic-world.png",
+       "name": "Mystery Hair Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "5,500",
+         "cur": "NX"
+        }
+       ],
+       "dur": "`14` ימים",
+       "notes": []
+      },
+      {
+       "img": "https://g.nexonstatic.com/media/cclnkyzm/mystery-face-coupon-maplestory-classic-world.png",
+       "name": "Mystery Face Coupon",
+       "prices": [
+        {
+         "q": null,
+         "old": null,
+         "now": "3,500",
+         "cur": "NX"
+        }
+       ],
+       "dur": "`14` ימים",
+       "notes": []
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "הקופון משנה תספורת או פנים לסגנון אקראי מהרשימה, ב-{{Hair Salon}} או ב-{{Plastic Surgery}}."
+    },
+    {
+     "t": "items",
+     "title": "שיער לגבר",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/bqzfjpjc/sweet-flip-hair-male-mystery-hair-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Sweet Flip Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/0qpo54za/cute-boy-hair-male-mystery-hair-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Cute Boy Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/1jlpyddy/tornade-hair-male-mystery-hair-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Tornade Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/opqayz54/messy-spikes-male-mystery-hair-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Messy Spikes"
+      ],
+      [
+       "https://g.nexonstatic.com/media/kgzporvn/metro-male-mystery-hair-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Metro"
+      ],
+      [
+       "https://g.nexonstatic.com/media/1wlbpuoc/fury-male-mystery-hair-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Fury"
+      ]
+     ]
+    },
+    {
+     "t": "items",
+     "title": "שיער לאישה",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/p1qc00io/wavy-pigtails-hair-female-mystery-hair-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Wavy Pigtails Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/ktllgkyc/aria-hair-female-mystery-hair-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Aria Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/fn2pr1yg/darling-diva-female-mystery-hair-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Darling Diva"
+      ],
+      [
+       "https://g.nexonstatic.com/media/awlpjzux/swooshy-ponytail-hair-female-mystery-hair-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Swooshy Ponytail Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/do4d2evm/monica-female-mystery-hair-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Monica Hair"
+      ],
+      [
+       "https://g.nexonstatic.com/media/brhdkzxn/fluffy-dolly-hair-female-mystery-hair-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Fluffy Dolly Hair"
+      ]
+     ]
+    },
+    {
+     "t": "items",
+     "title": "פנים לגבר",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/wpahj3kl/noblesse-face-male-mystery-face-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Noblesse Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/1ltllxx3/sulky-look-male-mystery-face-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Sulky Look"
+      ],
+      [
+       "https://g.nexonstatic.com/media/1vbiyprv/piercing-gaze-male-mystery-face-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Piercing Gaze"
+      ],
+      [
+       "https://g.nexonstatic.com/media/wyrhy1m1/glamor-look-male-mystery-face-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Glamor Look"
+      ],
+      [
+       "https://g.nexonstatic.com/media/xptoh0p3/intelligent-eyes-male-mystery-face-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Intelligent Eyes"
+      ],
+      [
+       "https://g.nexonstatic.com/media/5vvppbth/edge-of-emotion-male-mystery-face-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Edge of Emotion"
+      ]
+     ]
+    },
+    {
+     "t": "items",
+     "title": "פנים לאישה",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/h4ab1qia/noblesse-face-female-mystery-face-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Noblesse Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/qpkhvbgj/timid-face-female-mystery-face-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Timid Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/zaanppfy/pucker-up-face-female-mystery-face-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Pucker Up Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/elldw2bw/arrogant-face-female-mystery-face-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Arrogant Face"
+      ],
+      [
+       "https://g.nexonstatic.com/media/5eabmdh3/wisdom-glance-female-mystery-face-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Wisdom Glance"
+      ],
+      [
+       "https://g.nexonstatic.com/media/tmsbg3t1/hypnotized-look-female-mystery-face-style-november-25-cash-shop-update-maplestory-classic-world.png",
+       "Hypnotized Look"
+      ]
+     ]
+    }
+   ],
+   "when": [
+    "2026-11-25T08:00Z",
+    "2026-12-09T15:00Z"
+   ]
+  },
+  {
+   "id": "discounted-regular-store-permit",
+   "title": "רישיון חנות במבצע",
+   "sub": "Discounted Regular Store Permit",
+   "blocks": [
+    {
+     "t": "sale",
+     "items": [
+      {
+       "img": "https://g.nexonstatic.com/media/chzn3tek/regular-store-permit-founders-access-cash-shop-maplestory-classic-world.png",
+       "name": "Regular Store Permit",
+       "prices": [
+        {
+         "q": null,
+         "old": "1,500",
+         "now": "100",
+         "cur": "NX"
+        }
+       ],
+       "dur": "`90` ימים",
+       "notes": [
+        "חנות עם עד `12` פריטים, בשדות או ב-{{Free Market}}",
+        "החנות נסגרת אם מפלצת תוקפת אתכם",
+        "מחיר המבצע: פעם אחת בכל עולם",
+        "רק ב-NX"
+       ]
+      }
+     ]
+    }
+   ],
+   "when": [
+    "2026-11-18T18:00Z",
+    "2026-12-09T15:00Z"
+   ]
+  }
+ ],
+ "legal": true,
+ "id": 49176,
+ "url": "https://www.nexon.com/maplestory/news/sale/49176",
+ "full": null,
+ "cover": "https://g.nexonstatic.com/media/izupib5b/540x304-december-9-cash-shop-update-maplestory-classic-world.jpg"
+}

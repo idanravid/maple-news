@@ -1,0 +1,221 @@
+{
+ "date": "2026-11-12",
+ "title": "הצצה לעדכון נובמבר",
+ "line": "מה מגיע ב-Forgotten Hollow",
+ "short": [
+  "אזור חדש לרמה `39` ומעלה, עם `34` קווסטים",
+  "בוס שדה חדש: {Rotten Mushmom}",
+  "חג ההודיה ו-{{Moon Bunny}}"
+ ],
+ "sections": [
+  {
+   "id": "fh",
+   "title": "אזור חדש",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "img/post/oz5njs3v-forgotten-hollow.webp",
+       "{{Forgotten Hollow}}"
+      ],
+      [
+       "img/post/whuhlxn0-cave-fairy-store.webp",
+       "{{Cave Fairy Store}}"
+      ],
+      [
+       "img/post/001ch204-cave-fairy-sanctuary.webp",
+       "{{Cave Fairy Sanctuary}}"
+      ],
+      [
+       "img/post/ry1fza3s-primeval-forest-i.webp",
+       "{{Primeval Forest I}}"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "מערה נסתרת ב-{{Victoria Island}}, עם חנויות ורהיטים משלה",
+      "כל רמה יכולה להיכנס, אבל האתגרים מתאימים לרמה `39` ומעלה",
+      "`34` קווסטים חדשים, למשל {{Echoes of the Past}} ו-{{Shadow of the World Tree}}"
+     ]
+    },
+    {
+     "t": "items",
+     "title": "מפלצות חדשות",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/otsd3vg0/glowshroom.png",
+       "Glowshroom"
+      ],
+      [
+       "https://g.nexonstatic.com/media/envb0kmb/sporewood.png",
+       "Sporewood"
+      ],
+      [
+       "https://g.nexonstatic.com/media/g5mbz440/rotten-mushroom.png",
+       "Rotten Mushroom"
+      ],
+      [
+       "https://g.nexonstatic.com/media/zsohj2ps/raffle.png",
+       "Raffle"
+      ]
+     ]
+    },
+    {
+     "t": "items",
+     "title": "הדמויות של האזור",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/ctthvn20/luma-1.png",
+       "Luma"
+      ],
+      [
+       "https://g.nexonstatic.com/media/c40lxtgg/jaime-1.png",
+       "Jaime the Explorer"
+      ],
+      [
+       "https://g.nexonstatic.com/media/zc5mpgsq/torin-1.png",
+       "Torin"
+      ],
+      [
+       "https://g.nexonstatic.com/media/livdwktr/nyroth-1.png",
+       "Nyroth"
+      ],
+      [
+       "https://g.nexonstatic.com/media/vrqd2dvx/sylka1.png",
+       "Sylka"
+      ],
+      [
+       "https://g.nexonstatic.com/media/4lwbv1yv/myra-1.png",
+       "Myra"
+      ],
+      [
+       "https://g.nexonstatic.com/media/zdke5phx/tamya-1.png",
+       "Tamya"
+      ],
+      [
+       "https://g.nexonstatic.com/media/jlffzxpi/daniel-the-scholar-1.png",
+       "Daniel the Scholar"
+      ],
+      [
+       "https://g.nexonstatic.com/media/qyfbganh/myen.png",
+       "Myen"
+      ],
+      [
+       "https://g.nexonstatic.com/media/dchhkn5g/zelya.png",
+       "Zelya"
+      ]
+     ]
+    }
+   ],
+   "sub": "Forgotten Hollow"
+  },
+  {
+   "id": "boss",
+   "title": "בוס שדה",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/zeednh1v/rotten-mushmom.gif",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "בוס ברמה `60` שמפיל פריטים שווים."
+    }
+   ],
+   "sub": "Rotten Mushmom"
+  },
+  {
+   "id": "thanks",
+   "title": "חג ההודיה",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "{{Grandma Benson}} אופה פאי דלעת וחסרים לה מצרכים, ותרנגול הודו ברח ומסתובב בעולם."
+    },
+    {
+     "t": "items",
+     "title": "רהיטים מהאירוע",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/1glpcgyy/harvest-hay-bale.png",
+       "Harvest Hay Bale"
+      ],
+      [
+       "https://g.nexonstatic.com/media/0wlp0jnb/harvest-feast-table.png",
+       "Harvest Feast Table"
+      ],
+      [
+       "https://g.nexonstatic.com/media/pafdpbtb/roast-turkey-platter.png",
+       "Roast Turkey Platter"
+      ],
+      [
+       "https://g.nexonstatic.com/media/sagnok0p/pumpkin-harvest-wagon.png",
+       "Pumpkin Harvest Wagon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bunny",
+   "title": "עוגות אורז לירח",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "{{Tory}} מחכה לפארטי של שלושה ב-{{Henesys Park}}: שותלים זרעים ועוזרים ל-{{Moon Bunny}} להכין עוגות אורז."
+    },
+    {
+     "t": "items",
+     "title": "חלק מהפרסים",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/pb0jyoqd/moon-bunny-statue.png",
+       "Moon Bunny Statue"
+      ],
+      [
+       "https://g.nexonstatic.com/media/hffc3eo5/moonbunny-hat-icon.png",
+       "Moon Bunny Hat"
+      ]
+     ]
+    }
+   ],
+   "sub": "Moon Bunny"
+  },
+  {
+   "id": "more",
+   "title": "ועוד",
+   "blocks": [
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "קווסטים ב-{{Perion}}, {{Sleepywood}} ו-{{Ant Tunnel}}",
+      "יצירה ברמה `9`",
+      "לשוניות בצ'אט",
+      "חוקי חלוקת שלל טובים יותר בפארטי",
+      "כלי נשק חדשים"
+     ]
+    }
+   ]
+  }
+ ],
+ "cat": "news",
+ "id": 48256,
+ "url": "https://www.nexon.com/maplestory/news/update/48256",
+ "full": {
+  "img/post/oz5njs3v-forgotten-hollow.webp": "https://g.nexonstatic.com/media/oz5njs3v/forgotten-hollow.png",
+  "img/post/whuhlxn0-cave-fairy-store.webp": "https://g.nexonstatic.com/media/whuhlxn0/cave-fairy-store.png",
+  "img/post/001ch204-cave-fairy-sanctuary.webp": "https://g.nexonstatic.com/media/001ch204/cave-fairy-sanctuary.png",
+  "img/post/ry1fza3s-primeval-forest-i.webp": "https://g.nexonstatic.com/media/ry1fza3s/primeval-forest-i.png"
+ },
+ "cover": "https://g.nexonstatic.com/media/yqninpfx/261111-wgc-3642-mscw-novupdate-forgottenhollow-540x304.png"
+}

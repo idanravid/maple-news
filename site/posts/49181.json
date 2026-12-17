@@ -1,0 +1,237 @@
+{
+ "date": "2026-12-02",
+ "title": "הצצה לעדכון דצמבר",
+ "line": "מה מגיע ב-Hearth and Hollow",
+ "more": 49578,
+ "short": [
+  "גילדות, בוס חדש ופארטי קווסט",
+  "חג ב-{{Happyville}}, ואחריו שנה חדשה ו-{{Winter Box}}"
+ ],
+ "sections": [
+  {
+   "id": "guild",
+   "title": "גילדות",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "img/post/d3ddhjnc-lith-harbor-guild-outside.webp",
+       "{{Guild Headquarters}}, ב-{{Lith Harbor}}"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "פותחים גילדה אצל {{Mariel}}, מרמה `25`",
+      "יומן וצ'אט גילדה",
+      "חמש דרגות ועד `200` חברים",
+      "סמל ותג אצל {{Inky}}"
+     ]
+    },
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/3cuh43nk/guild-management-ui-transparent.png",
+       "חלון הגילדה"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boss",
+   "title": "בוס חדש",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/dp0dpnit/kingclang.gif",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "{{King Clang}} מחכה על החוף של {{Florina Beach}}. כדאי לבוא עם חברים חזקים."
+    }
+   ],
+   "sub": "King Clang"
+  },
+  {
+   "id": "pq",
+   "title": "הדרך הביתה",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "img/post/ympmcoi3-forgotten-hollow-pq.webp",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "{{Zelya}} ברחה מהבית כשההשחתה של עץ העולם התפשטה במערות. עכשיו הדרך פנויה, ואתם עוזרים לה לחזור."
+    },
+    {
+     "t": "req",
+     "items": [
+      "רמה `41` ומעלה",
+      "השלמתם את הקווסט {{Light for the Road}}"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "EXP על כל שלב",
+      "סיכוי לשיקויים, סקרולים, רהיטים וציוד מיוחד בסוף"
+     ]
+    }
+   ],
+   "sub": "The Road Home"
+  },
+  {
+   "id": "happy",
+   "title": "חג ב-Happyville",
+   "blocks": [
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "מקשטים את העץ, עד `6` שחקנים, ופעם ביום הופכים לאיש שלג",
+      "מביאים אוכל לאיילים בשביל EXP ו-{{Fame}}",
+      "מוצאים את רודולף שהלך לאיבוד",
+      "מחזירים ל-{{Torr}} את הקרניים",
+      "אוספים כדורי שלג ומחליפים גרביים ברהיטים",
+      "מוסרים מתנות של {{Cliff}}, ומחזירים ל-{{Maple Claws}} את המתנות הגנובות"
+     ]
+    },
+    {
+     "t": "items",
+     "title": "חלק מהפרסים",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/znkpj5lg/santa-ornament.png",
+       "Santa Ornament"
+      ],
+      [
+       "https://g.nexonstatic.com/media/mdxpoqih/rudolph-ornament.png",
+       "Rudolph Ornament"
+      ],
+      [
+       "https://g.nexonstatic.com/media/szmns2lm/rudolphs-horn.png",
+       "Rudolph's Horn"
+      ],
+      [
+       "https://g.nexonstatic.com/media/es0hgyqc/rudolf-red-nose.png",
+       "Rudolph's Red Nose"
+      ],
+      [
+       "https://g.nexonstatic.com/media/lzwnsarh/magic-christamas-socks.png",
+       "Magic Christmas Socks"
+      ],
+      [
+       "https://g.nexonstatic.com/media/cx3f0ypq/maplemas-chandelier.png",
+       "Maplemas Chandelier"
+      ],
+      [
+       "https://g.nexonstatic.com/media/aqtlnisp/checkered-rocker.gif",
+       "Checkered Rocker"
+      ],
+      [
+       "https://g.nexonstatic.com/media/y0jdjzu3/wooden-doll-santa.png",
+       "Wooden Doll (Santa)"
+      ],
+      [
+       "https://g.nexonstatic.com/media/uvrijhbk/winter-snowglobe.gif",
+       "Winter Snow Globe"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "title": "אחרי החג",
+   "blocks": [
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "{{New Year Hill}}: זיקוקים וחנות מיוחדת לכבוד `2027`",
+      "{{Winter Box}}: מפלצות מפילות קופסאות עם סנובורדים וחטיפים"
+     ]
+    },
+    {
+     "t": "items",
+     "title": null,
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/msyb45lm/sky-snowboard-icon.png",
+       "Sky Snowboard"
+      ],
+      [
+       "https://g.nexonstatic.com/media/yrepez23/aqua-snowboard-icon.png",
+       "Aqua Snowboard"
+      ],
+      [
+       "https://g.nexonstatic.com/media/ltlan5yt/silver-snowboard-icon.png",
+       "Silver Snowboard"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "more",
+   "title": "ועוד",
+   "blocks": [
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "קווסטים חדשים בחמישה אזורים",
+      "איזון מקצועות",
+      "שיפורים בבתים וביצירה"
+     ]
+    },
+    {
+     "t": "items",
+     "title": "ציוד חדש",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/5xdfqmc0/manhole-cover.png",
+       "Manhole Cover",
+       "מגן"
+      ],
+      [
+       "https://g.nexonstatic.com/media/pv5jaulx/iron-truncheon.png",
+       "Iron Truncheon",
+       "נשק קהה ביד אחת"
+      ],
+      [
+       "https://g.nexonstatic.com/media/ygjjokxp/spiked-mace.png",
+       "Spiked Mace",
+       "נשק קהה בשתי ידיים"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "cat": "news",
+ "id": 49181,
+ "url": "https://www.nexon.com/maplestory/news/update/49181",
+ "full": {
+  "img/post/d3ddhjnc-lith-harbor-guild-outside.webp": "https://g.nexonstatic.com/media/d3ddhjnc/lith-harbor-guild-outside.png",
+  "img/post/ympmcoi3-forgotten-hollow-pq.webp": "https://g.nexonstatic.com/media/ympmcoi3/forgotten-hollow-pq.png"
+ },
+ "cover": "https://g.nexonstatic.com/media/23embue5/261202-wgc-3816-mscw-novupdate-forgottenhollow-pq-540x304-fix.png"
+}

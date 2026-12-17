@@ -1,0 +1,193 @@
+{
+ "id": 49052,
+ "stamp": "62ea8e5ca178",
+ "date": "2026-11-24",
+ "version": "2.1.0",
+ "title": "תיקונים לעדכון של נובמבר",
+ "line": "יותר מפלצות ב-Ant Tunnel, ו-Black Sack חוזר",
+ "short": [
+  "המפלצות ב-{{Ant Tunnel}} חזרו לקצב הרגיל",
+  "{{Black Sack}} שוב מותר לשימוש",
+  "תרנגולי ההודו חלשים יותר ומופיעים לבד בעיירות"
+ ],
+ "sections": [
+  {
+   "id": "maps",
+   "title": "מפות שתוקנו",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "במפות האלה הופיעו פחות מפלצות מהמתוכנן, וזה תוקן."
+    },
+    {
+     "t": "maps",
+     "maps": [
+      "Ant Tunnel I",
+      "Ant Tunnel II",
+      "Ant Tunnel III",
+      "Ant Tunnel IV",
+      "Dangerous Steam",
+      "Deep Ant Tunnel I",
+      "Deep Ant Tunnel II",
+      "Ant Tunnel Park",
+      "The Tunnel That Lost Light I",
+      "The Tunnel That Lost Light II",
+      "Drake's Meal Table",
+      "Another Path"
+     ]
+    }
+   ],
+   "chip": [
+    "🗺️",
+    "מפות"
+   ]
+  },
+  {
+   "id": "world",
+   "title": "מפלצות ופריטים",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": null,
+     "rows": [
+      [
+       "easy",
+       "ההגנה של {Lorang} ו-{Clang} ירדה מ-`20` ל-`10`"
+      ],
+      [
+       "easy",
+       "{{Rush}} הודף באופן יציב יותר, גם בחיבור איטי וגם כשיש עוד שחקנים במפה"
+      ],
+      [
+       "change",
+       "{{Black Sack}} חזר לשימוש. {{Black Sack: Mano}} ו-{{Black Sack: Stumpy}} שוב יוצאים מהקופסה של {{First Time Together}}, בסיכוי נמוך יותר"
+      ],
+      [
+       "change",
+       "מפלצת מ-{{Black Sack}} נעלמת אחרי `5` דקות. בוסים שמופיעים לבד לא מושפעים"
+      ],
+      [
+       "hard",
+       "{{Portable Storage}} לא עובד יותר ב-{{Maple Island}}"
+      ]
+     ]
+    }
+   ],
+   "chip": [
+    "⚔️",
+    "מפלצות"
+   ]
+  },
+  {
+   "id": "events",
+   "title": "אירועים",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": null,
+     "rows": [
+      [
+       "change",
+       "תרנגולי הודו מופיעים כל שעה במקום אקראי בעיירות. ביצים כבר לא נופלות, ומה שיש לכם עדיין עובד"
+      ],
+      [
+       "change",
+       "תרנגול נעלם אחרי `3` דקות"
+      ],
+      [
+       "change",
+       "סיכויי הנפילה של האוכל מהתרנגולים השתנו"
+      ],
+      [
+       "change",
+       "האוכל של האירוע ועוגות האורז של {{Moon Bunny}} טובים עד `6.1` ב-`02:00`"
+      ],
+      [
+       "new",
+       "הסבר על כל פריט בחלון הפרסים של {{Tory}} ושל אירוע התרנגולים"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "title": null,
+     "head": [
+      "Turkey",
+      "היה",
+      "עכשיו"
+     ],
+     "rows": [
+      [
+       "Level",
+       "20",
+       "10"
+      ],
+      [
+       "EXP",
+       "64",
+       "33"
+      ],
+      [
+       "Max HP",
+       "18,550",
+       "3,440"
+      ],
+      [
+       "Attack",
+       "86",
+       "24"
+      ]
+     ]
+    }
+   ],
+   "chip": [
+    "🦃",
+    "אירועים"
+   ]
+  },
+  {
+   "id": "bugs",
+   "title": "באגים שתוקנו",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": null,
+     "rows": [
+      [
+       "fix",
+       "קווסטים של {{Citizenship}} חוזרים לרשימה אחרי האיפוס"
+      ],
+      [
+       "fix",
+       "כנפי האש של {{Tania Cloak}} מופיעות"
+      ],
+      [
+       "fix",
+       "{{Zombie Mushroom}} מפיל פריטים בכל מפות {{Forgotten Hollow}}"
+      ],
+      [
+       "fix",
+       "אפשר לקבל את קווסטי היצירה של רמות `2` ו-`5` גם בספרדית ובקוריאנית"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "todo",
+   "title": "פיצוי",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": null,
+     "rows": [
+      [
+       "gift",
+       "פריטי {{Cash Shop}} הוארכו ב-`3` שעות, בגלל התחזוקה"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

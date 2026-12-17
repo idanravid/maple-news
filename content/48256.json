@@ -1,0 +1,213 @@
+{
+ "id": 48256,
+ "stamp": "76c88d6dfee5",
+ "date": "2026-11-12",
+ "title": "הצצה לעדכון נובמבר",
+ "line": "מה מגיע ב-Forgotten Hollow",
+ "short": [
+  "אזור חדש לרמה `39` ומעלה, עם `34` קווסטים",
+  "בוס שדה חדש: {Rotten Mushmom}",
+  "חג ההודיה ו-{{Moon Bunny}}"
+ ],
+ "sections": [
+  {
+   "id": "fh",
+   "title": "אזור חדש",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "forgotten-hollow.png",
+       "{{Forgotten Hollow}}"
+      ],
+      [
+       "cave-fairy-store.png",
+       "{{Cave Fairy Store}}"
+      ],
+      [
+       "cave-fairy-sanctuary.png",
+       "{{Cave Fairy Sanctuary}}"
+      ],
+      [
+       "primeval-forest-i.png",
+       "{{Primeval Forest I}}"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "מערה נסתרת ב-{{Victoria Island}}, עם חנויות ורהיטים משלה",
+      "כל רמה יכולה להיכנס, אבל האתגרים מתאימים לרמה `39` ומעלה",
+      "`34` קווסטים חדשים, למשל {{Echoes of the Past}} ו-{{Shadow of the World Tree}}"
+     ]
+    },
+    {
+     "t": "items",
+     "title": "מפלצות חדשות",
+     "items": [
+      [
+       "glowshroom.png",
+       "Glowshroom"
+      ],
+      [
+       "sporewood.png",
+       "Sporewood"
+      ],
+      [
+       "rotten-mushroom.png",
+       "Rotten Mushroom"
+      ],
+      [
+       "raffle.png",
+       "Raffle"
+      ]
+     ]
+    },
+    {
+     "t": "items",
+     "title": "הדמויות של האזור",
+     "items": [
+      [
+       "luma-1.png",
+       "Luma"
+      ],
+      [
+       "jaime-1.png",
+       "Jaime the Explorer"
+      ],
+      [
+       "torin-1.png",
+       "Torin"
+      ],
+      [
+       "nyroth-1.png",
+       "Nyroth"
+      ],
+      [
+       "sylka1.png",
+       "Sylka"
+      ],
+      [
+       "myra-1.png",
+       "Myra"
+      ],
+      [
+       "tamya-1.png",
+       "Tamya"
+      ],
+      [
+       "daniel-the-scholar-1.png",
+       "Daniel the Scholar"
+      ],
+      [
+       "myen.png",
+       "Myen"
+      ],
+      [
+       "zelya.png",
+       "Zelya"
+      ]
+     ]
+    }
+   ],
+   "sub": "Forgotten Hollow"
+  },
+  {
+   "id": "boss",
+   "title": "בוס שדה",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "rotten-mushmom.gif",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "בוס ברמה `60` שמפיל פריטים שווים."
+    }
+   ],
+   "sub": "Rotten Mushmom"
+  },
+  {
+   "id": "thanks",
+   "title": "חג ההודיה",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "{{Grandma Benson}} אופה פאי דלעת וחסרים לה מצרכים, ותרנגול הודו ברח ומסתובב בעולם."
+    },
+    {
+     "t": "items",
+     "title": "רהיטים מהאירוע",
+     "items": [
+      [
+       "harvest-hay-bale.png",
+       "Harvest Hay Bale"
+      ],
+      [
+       "harvest-feast-table.png",
+       "Harvest Feast Table"
+      ],
+      [
+       "roast-turkey-platter.png",
+       "Roast Turkey Platter"
+      ],
+      [
+       "pumpkin-harvest-wagon.png",
+       "Pumpkin Harvest Wagon"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bunny",
+   "title": "עוגות אורז לירח",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "{{Tory}} מחכה לפארטי של שלושה ב-{{Henesys Park}}: שותלים זרעים ועוזרים ל-{{Moon Bunny}} להכין עוגות אורז."
+    },
+    {
+     "t": "items",
+     "title": "חלק מהפרסים",
+     "items": [
+      [
+       "moon-bunny-statue.png",
+       "Moon Bunny Statue"
+      ],
+      [
+       "moonbunny-hat-icon.png",
+       "Moon Bunny Hat"
+      ]
+     ]
+    }
+   ],
+   "sub": "Moon Bunny"
+  },
+  {
+   "id": "more",
+   "title": "ועוד",
+   "blocks": [
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "קווסטים ב-{{Perion}}, {{Sleepywood}} ו-{{Ant Tunnel}}",
+      "יצירה ברמה `9`",
+      "לשוניות בצ'אט",
+      "חוקי חלוקת שלל טובים יותר בפארטי",
+      "כלי נשק חדשים"
+     ]
+    }
+   ]
+  }
+ ]
+}

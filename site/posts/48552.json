@@ -1,0 +1,174 @@
+{
+ "date": "2026-11-16",
+ "title": "עולם חדש ו-14 ימים של מתנות",
+ "line": "Zenith נפתח, ו-The New Journey Begins חוזר",
+ "short": [
+  "העולם {{Zenith}} נפתח ב-`18.11`",
+  "{{The New Journey Begins}} חוזר, עם פרס לכל יום"
+ ],
+ "sections": [
+  {
+   "id": "zenith",
+   "title": "עולם חדש",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/t4qcow43/zenith.gif",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "{{Windia}} הגיע למקסימום של `40` ערוצים, ולכן נפתח עולם נוסף."
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "נפתח עם `10` ערוצים ופארטי קווסטים",
+      "מתאים לדמות ראשונה וגם להתחלה חדשה"
+     ]
+    }
+   ],
+   "sub": "Zenith"
+  },
+  {
+   "id": "journey",
+   "title": "המסע החדש",
+   "blocks": [
+    {
+     "t": "req",
+     "items": [
+      "רמה `10` ומעלה",
+      "פעם אחת בכל עולם"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": "איך זה עובד",
+     "items": [
+      "מקבלים מ-{{Maple Administrator}} את הקווסט {{The New Journey Begins}}",
+      "אוספים {{Maple Leaf}} ממפלצות ברמה `10` ומעלה",
+      "מחליפים `30` עלים בפרס היומי, פעם ביום. היום מתחלף ב-`02:00`",
+      "פספסתם יום? ממשיכים מאותו מקום",
+      "ההתקדמות נפרדת בכל עולם. כולם מתחילים מיום `1`, גם מי שהשתתף בהשקה"
+     ]
+    },
+    {
+     "t": "days",
+     "days": [
+      [
+       [
+        "https://g.nexonstatic.com/media/pbso4yw1/snail-pet.png",
+        "Snail (Pet)"
+       ],
+       [
+        "https://g.nexonstatic.com/media/gtwjo2qj/pet-food.png",
+        "Pet Food x30"
+       ],
+       [
+        "https://g.nexonstatic.com/media/vg0g3p0j/red-potion.png",
+        "Red Potion x30"
+       ],
+       [
+        "https://g.nexonstatic.com/media/nublseab/blue-pot.png",
+        "Blue Potion x30"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/5echcmmq/safety-charm.png",
+        "Safety Charm x3"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/nublseab/blue-pot.png",
+        "Blue Potion x20"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/kugbcmib/regular-store-permit.png",
+        "Regular Store Permit"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/pnbfoboj/return-scroll.png",
+        "Return Scroll x5"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/2bclchj4/megaphone.png",
+        "Megaphone x3"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/qj1i0o2o/cake.png",
+        "Cake x20"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/0yfp0cmg/atmospheric-box.png",
+        "Atmospheric Effect Box x3"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/nublseab/blue-pot.png",
+        "Blue Potion x20"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/5echcmmq/safety-charm.png",
+        "Safety Charm x3"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/qj1i0o2o/cake.png",
+        "Cake x20"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/kugbcmib/regular-store-permit.png",
+        "Regular Store Permit"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/2bclchj4/megaphone.png",
+        "Megaphone x3"
+       ]
+      ],
+      [
+       [
+        "https://g.nexonstatic.com/media/cdidc32p/item-megaphone.png",
+        "Item Megaphone x2"
+       ]
+      ]
+     ]
+    }
+   ],
+   "sub": "The New Journey Begins",
+   "when": [
+    "2026-11-18T18:37Z",
+    "2026-12-16T23:59Z"
+   ]
+  }
+ ],
+ "cat": "events",
+ "id": 48552,
+ "url": "https://www.nexon.com/maplestory/news/events/48552",
+ "full": null,
+ "cover": "https://g.nexonstatic.com/media/4qnptvxp/zenith-540x304.jpg"
+}

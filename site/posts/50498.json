@@ -1,0 +1,284 @@
+{
+ "date": "2026-12-17",
+ "version": "3.1.0",
+ "title": "תיקונים ואיזון אחרי העדכון הגדול",
+ "line": "תשע מפות השתפרו, ו-Steelies נופלים פחות",
+ "short": [
+  "תשע מפות אימון השתפרו",
+  "{Steely Throwing Knives} נופלים פחות",
+  "בפארטי קווסט צריך עכשיו `75` {Glowing Dust}"
+ ],
+ "sections": [
+  {
+   "id": "up",
+   "title": "מפות שהשתפרו",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "האימון בהן יעיל יותר. השינוי שונה ממפה למפה: יותר מפלצות, פחות מפלצות ברמה נמוכה, הופעה מהירה יותר או מיקום אחר."
+    },
+    {
+     "t": "maps",
+     "maps": [
+      "Dangerous Croko I",
+      "Dangerous Croko II",
+      "Monkey Swamp II",
+      "Monkey Swamp III",
+      "Line 1 <Area 3>",
+      "Line 2 <Area 2>",
+      "Scorching Sand",
+      "Drake's Meal Table",
+      "Lorang Lorang Lorang"
+     ]
+    }
+   ],
+   "chip": [
+    "⬆️",
+    "מפות שהשתפרו"
+   ]
+  },
+  {
+   "id": "down",
+   "title": "מפות שנחלשו",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "כל מפלצת כאן חוזרת קצת יותר לאט במפות שלידה. {{Drake's Meal Table}} נמצאת בשתי הרשימות: המפה שופרה, אבל {{Wild Kargo}} חוזר בה לאט יותר."
+    },
+    {
+     "t": "slower",
+     "rows": [
+      [
+       "Stone Golem",
+       [
+        "The Breathing Rock"
+       ]
+      ],
+      [
+       "Wild Kargo",
+       [
+        "Drake's Meal Table",
+        "Wild Kargo's Area"
+       ]
+      ],
+      [
+       "Red Drake",
+       [
+        "Dangerous Valley II"
+       ]
+      ],
+      [
+       "Sporewood",
+       [
+        "Dilapidated Tomb",
+        "Another Sanctuary"
+       ]
+      ],
+      [
+       "Commander Skeleton",
+       [
+        "Remains <Tomb> IV",
+        "Remains <Cliff>"
+       ]
+      ],
+      [
+       "Tauromacis",
+       [
+        "Sanctuary Entrance I",
+        "Sanctuary Entrance II",
+        "Sanctuary Entrance III",
+        "Sanctuary Entrance IV"
+       ]
+      ],
+      [
+       "Taurospear",
+       [
+        "Sanctuary Entrance III",
+        "Sanctuary Entrance IV"
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "maplist",
+     "title": "גם מיקום המפלצות השתנה",
+     "maps": [
+      "The Breathing Rock",
+      "Dilapidated Tomb"
+     ]
+    },
+    {
+     "t": "dev",
+     "x": "זה תיקון לעדכון של 9 בדצמבר. הנתונים הראו שהמפלצות במפות האלה הופיעו מהר יותר ממה שתכננו."
+    }
+   ],
+   "chip": [
+    "⬇️",
+    "מפות שנחלשו"
+   ]
+  },
+  {
+   "id": "pq",
+   "title": "פארטי קווסט",
+   "blocks": [
+    {
+     "t": "steps",
+     "steps": [
+      [
+       "1",
+       "שלב 1",
+       [
+        [
+         "fix",
+         "אי אפשר יותר לעקוף חלקים מהשלב ולסיים אותו מהר מדי"
+        ]
+       ]
+      ],
+      [
+       "4",
+       "שלב 4",
+       [
+        [
+         "hard",
+         "צריך לאסוף `75` {Glowing Dust} במקום `50`"
+        ],
+        [
+         "easy",
+         "{Rotten Mushroom} ו-{Myewood} חוזרים מהר יותר"
+        ],
+        [
+         "new",
+         "נוספה מפה חדשה לשלב"
+        ],
+        [
+         "fix",
+         "{{Magician}} לא עובר יותר דרך קירות עם {{Teleport}}"
+        ]
+       ]
+      ],
+      [
+       "5",
+       "שלב 5",
+       [
+        [
+         "easy",
+         "{Darkwood} והשכפולים שלו עושים פחות נזק"
+        ],
+        [
+         "fix",
+         "{Darkwood} לא מפסיק לתקוף כשכמה שחקנים תוקפים אותו"
+        ]
+       ]
+      ],
+      [
+       "★",
+       "שלב הבונוס",
+       [
+        [
+         "change",
+         "השטח והמפלצות השתנו במפה {The Hidden Hollow}"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "lines",
+     "title": "{{Zelya's Magic Box}}",
+     "rows": [
+      [
+       "easy",
+       "יותר {Orange Potion} מובטחים בכל קופסה"
+      ],
+      [
+       "new",
+       "אפשר לקבל גם {Black Sack: Mushmom}"
+      ],
+      [
+       "change",
+       "הסיכויים של שאר הפרסים השתנו מעט"
+      ]
+     ]
+    }
+   ],
+   "sub": "Forgotten Hollow",
+   "chip": [
+    "⚔️",
+    "פארטי קווסט"
+   ]
+  },
+  {
+   "id": "drops",
+   "title": "דרופים ומפלצות",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": null,
+     "rows": [
+      [
+       "hard",
+       "{Steely Throwing Knives} נופלים לעיתים רחוקות יותר"
+      ],
+      [
+       "easy",
+       "{Delinquent Rudolph} קל יותר להביס, אחרי שינוי ב-HP שלו"
+      ],
+      [
+       "change",
+       "הטקסט במשחק מציין עכשיו שגם {Lorang} מפיל {{Overdue Storybooks}}"
+      ]
+     ]
+    },
+    {
+     "t": "dev",
+     "x": "מאז העדכון של 9 בדצמבר נכנסו למשחק הרבה יותר {{Steelies}} ממה שציפינו. אנחנו רוצים שלמצוא אחד יישאר הישג נדיר."
+    }
+   ]
+  },
+  {
+   "id": "bugs",
+   "title": "באגים שתוקנו",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": null,
+     "rows": [
+      [
+       "fix",
+       "הקווסטים של {{Circulation Desk}} חזרו לחלון הקווסטים"
+      ],
+      [
+       "fix",
+       "{Rotten Mushmom} לא מפסיק לתקוף כשכמה שחקנים תוקפים אותו"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "todo",
+   "title": "לפני שנכנסים",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": null,
+     "rows": [
+      [
+       "do",
+       "סגרו ופתחו מחדש את {{Nexon Launcher}} או {{Steam}} כדי לקבל את העדכון"
+      ],
+      [
+       "gift",
+       "פריטי {{Cash Shop}} שכבר אצלכם הוארכו ב-`5` שעות, בגלל התחזוקה"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "cat": "game",
+ "id": 50498,
+ "url": "https://www.nexon.com/maplestory/news/maintenance/50498",
+ "full": null,
+ "cover": "@map:Monkey Swamp II"
+}

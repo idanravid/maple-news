@@ -1,0 +1,85 @@
+name: news
+# Every few minutes: is there a new post of Nexon's, or a translation waiting? Nothing is committed or published when nothing changed.
+on:
+  schedule:
+    - cron: '3-59/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: ['claude/**', main]
+    paths: ['content/**', 'tools/**', 'data/covers.json']
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency:
+  group: news
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main, fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install --quiet pillow
+      - name: Take a translation from its branch
+        if: startsWith(github.ref, 'refs/heads/claude/')
+        env:
+          BRANCH: ${{ github.ref_name }}
+        # only content/ is taken, and only files that are fit to be shown: whatever else a branch holds stays out
+        run: |
+          git fetch --quiet --depth 1 origin "refs/heads/$BRANCH"
+          git ls-tree --name-only FETCH_HEAD content/ | grep -E '^content/([0-9]+|say)\.json$' | while read -r f; do
+            git show "FETCH_HEAD:$f" > /tmp/new.json
+            cmp -s /tmp/new.json "$f" && continue
+            [ -f "$f" ] && cp "$f" /tmp/old.json || rm -f /tmp/old.json
+            cp /tmp/new.json "$f"
+            id=$(basename "$f" .json)
+            if [ "$id" = say ]; then python -c "import json;d=json.load(open('content/say.json',encoding='utf8'));assert all(isinstance(k,str) and isinstance(v,str) and '<' not in v and len(v)<400 for k,v in d.items())" || BAD=1
+            else python tools/validate.py "$id" || BAD=1; fi
+            if [ -n "$BAD" ]; then echo "::warning::$f is not taken"; [ -f /tmp/old.json ] && cp /tmp/old.json "$f" || rm -f "$f"; BAD=; fi
+          done
+      - run: python tools/run.py
+      - name: Keep it
+        id: keep
+        run: |
+          git config user.name 'maple-news'
+          git config user.email 'actions@users.noreply.github.com'
+          git add -A content data site todo.json
+          if git diff --cached --quiet; then echo "changed=" >> "$GITHUB_OUTPUT"; else
+            git commit -qm "news $(date -u +%FT%H:%MZ)"; git push -q origin HEAD:main; echo "changed=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Ask for what is not translated
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # one issue a job: opening it starts the translator (a Claude cloud task). Closed here once the translation is in
+        run: |
+          gh label create translate --color f2b630 2>/dev/null || true
+          python - <<'E' > /tmp/want
+          import json
+          for t in json.load(open('todo.json', encoding='utf8')): print(f"translate {t['id']} {t['stamp']}")
+          E
+          gh issue list --label translate --state all --limit 200 --json title,number,state > /tmp/have.json
+          python - <<'E' > /tmp/do
+          import json
+          want = [l.strip() for l in open('/tmp/want') if l.strip()]; have = json.load(open('/tmp/have.json'))
+          for t in want:
+              if not any(h['title'] == t for h in have): print('open', t)
+          for h in have:
+              if h['state'] == 'OPEN' and h['title'] not in want: print('close', h['number'])
+          E
+          while read -r what rest; do
+            if [ "$what" = open ]; then gh issue create --label translate --title "$rest" --body 'See TRANSLATE.md and todo.json.'; else gh issue close "$rest"; fi
+          done < /tmp/do
+      - name: Is it open to the public?
+        id: pub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "pages=$(gh api repos/$GITHUB_REPOSITORY/pages --jq .build_type 2>/dev/null || true)" >> "$GITHUB_OUTPUT"
+      - if: steps.pub.outputs.pages == 'workflow' && (steps.keep.outputs.changed || github.event_name == 'workflow_dispatch')
+        uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - if: steps.pub.outputs.pages == 'workflow' && (steps.keep.outputs.changed || github.event_name == 'workflow_dispatch')
+        uses: actions/deploy-pages@v4

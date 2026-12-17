@@ -1,0 +1,600 @@
+{
+ "maps": {
+  "Another Path": {
+   "id": "10005100",
+   "street": "Dungeon",
+   "mobs": [
+    "Cold Eye"
+   ]
+  },
+  "Another Sanctuary": {
+   "id": "10006162",
+   "street": "Deep Passage",
+   "mobs": [
+    "Rotten Mushroom",
+    "Sporewood"
+   ]
+  },
+  "Ant Tunnel I": {
+   "id": "10005060",
+   "street": "Dungeon",
+   "mobs": [
+    "Horny Mushroom",
+    "Zombie Mushroom"
+   ]
+  },
+  "Ant Tunnel II": {
+   "id": "10005061",
+   "street": "Dungeon",
+   "mobs": [
+    "Zombie Mushroom",
+    "Horny Mushroom"
+   ]
+  },
+  "Ant Tunnel III": {
+   "id": "10005062",
+   "street": "Dungeon",
+   "mobs": [
+    "Zombie Mushroom",
+    "Horny Mushroom"
+   ]
+  },
+  "Ant Tunnel IV": {
+   "id": "10005063",
+   "street": "Dungeon",
+   "mobs": [
+    "Horny Mushroom",
+    "Zombie Mushroom"
+   ]
+  },
+  "Ant Tunnel Park": {
+   "id": "10005070",
+   "street": "Dungeon",
+   "mobs": [
+    "Evil Eye",
+    "Zombie Mushroom"
+   ]
+  },
+  "Dangerous Croko I": {
+   "id": "10003093",
+   "street": "Warning Street",
+   "mobs": [
+    "Croco",
+    "Ligator",
+    "Jr. Necki"
+   ]
+  },
+  "Dangerous Croko II": {
+   "id": "10003094",
+   "street": "Warning Street",
+   "mobs": [
+    "Croco",
+    "Jr. Necki"
+   ]
+  },
+  "Dangerous Steam": {
+   "id": "10005065",
+   "street": "Dungeon",
+   "mobs": [
+    "Stirge",
+    "Zombie Mushroom"
+   ]
+  },
+  "Dangerous Valley II": {
+   "id": "10004102",
+   "street": "Hidden Street",
+   "mobs": [
+    "Red Drake",
+    "Fire Boar"
+   ]
+  },
+  "Decayed Tunnel II": {
+   "id": "10006130",
+   "street": "Deep Passage",
+   "mobs": [
+    "Rafflesia",
+    "Zombie Lupin"
+   ]
+  },
+  "Deep Ant Tunnel I": {
+   "id": "10005066",
+   "street": "Dungeon",
+   "mobs": [
+    "Zombie Mushroom",
+    "Evil Eye",
+    "Horny Mushroom"
+   ]
+  },
+  "Deep Ant Tunnel II": {
+   "id": "10005067",
+   "street": "Dungeon",
+   "mobs": [
+    "Evil Eye",
+    "Zombie Mushroom",
+    "Horny Mushroom"
+   ]
+  },
+  "Dilapidated Tomb": {
+   "id": "10006161",
+   "street": "Deep Passage",
+   "mobs": [
+    "Rotten Mushroom",
+    "Sporewood"
+   ]
+  },
+  "Drake's Meal Table": {
+   "id": "10005090",
+   "street": "Dungeon",
+   "mobs": [
+    "Drake",
+    "Cold Eye",
+    "Wild Kargo"
+   ]
+  },
+  "East Rocky Mountain VII": {
+   "id": "10004056",
+   "street": "Victoria Road",
+   "mobs": [
+    "Copper Drake",
+    "Fire Boar",
+    "Dark Axe Stump"
+   ]
+  },
+  "Golem's Temple I": {
+   "id": "10001103",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stone Golem",
+    "Blue Mushroom",
+    "Lupin"
+   ]
+  },
+  "Line 1 <Area 3>": {
+   "id": "10003064",
+   "street": "Kerning City Subway",
+   "mobs": [
+    "Wraith",
+    "Jr. Wraith",
+    "Stirge"
+   ]
+  },
+  "Line 2 <Area 2>": {
+   "id": "10003067",
+   "street": "Kerning City Subway",
+   "mobs": [
+    "Wraith",
+    "Jr. Wraith",
+    "Jr. Necki"
+   ]
+  },
+  "Lorang Lorang Lorang": {
+   "id": "10007021",
+   "street": "Hidden Street",
+   "mobs": [
+    "Lorang"
+   ]
+  },
+  "Lorang and Clang": {
+   "id": "10007030",
+   "street": "Florina Road",
+   "mobs": [
+    "Clang",
+    "Lorang"
+   ]
+  },
+  "Monkey Swamp II": {
+   "id": "10003096",
+   "street": "Hidden Street",
+   "mobs": [
+    "Zombie Lupin",
+    "Lupin"
+   ]
+  },
+  "Monkey Swamp III": {
+   "id": "10003097",
+   "street": "Hidden Street",
+   "mobs": [
+    "Zombie Lupin",
+    "Jr. Necki"
+   ]
+  },
+  "Perilous Descent II": {
+   "id": "10006100",
+   "street": "Deep Passage",
+   "mobs": [
+    "Echopus",
+    "Duskmander",
+    "Zombie Mushroom"
+   ]
+  },
+  "Perilous Descent III": {
+   "id": "10006110",
+   "street": "Deep Passage",
+   "mobs": [
+    "Duskmander",
+    "Echopus"
+   ]
+  },
+  "Precipice of Darkness": {
+   "id": "10006160",
+   "street": "Deep Passage",
+   "mobs": [
+    "Rotten Mushroom",
+    "Duskmander",
+    "Zombie Lupin"
+   ]
+  },
+  "Primeval Forest I": {
+   "id": "10006010",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Aqumander",
+    "Echopus",
+    "Glowshroom"
+   ]
+  },
+  "Primeval Forest II": {
+   "id": "10006020",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Echopus",
+    "Golden Stirge",
+    "Aqumander"
+   ]
+  },
+  "Remains <Cliff>": {
+   "id": "10004138",
+   "street": "Victoria Road",
+   "mobs": [
+    "Commander Skeleton",
+    "Officer Skeleton"
+   ]
+  },
+  "Remains <Tomb> II": {
+   "id": "10004135",
+   "street": "Victoria Road",
+   "mobs": [
+    "Skeledog",
+    "Mummydog"
+   ]
+  },
+  "Remains <Tomb> IV": {
+   "id": "10004137",
+   "street": "Victoria Road",
+   "mobs": [
+    "Officer Skeleton",
+    "Commander Skeleton"
+   ]
+  },
+  "Rotting Shaft I": {
+   "id": "10006141",
+   "street": "Deep Passage",
+   "mobs": [
+    "Duskmander",
+    "Rafflesia"
+   ]
+  },
+  "Rotting Shaft II": {
+   "id": "10006142",
+   "street": "Deep Passage",
+   "mobs": [
+    "Duskmander",
+    "Myewood"
+   ]
+  },
+  "Sanctuary Entrance I": {
+   "id": "10005101",
+   "street": "Dungeon",
+   "mobs": [
+    "Cold Eye",
+    "Tauromacis"
+   ]
+  },
+  "Sanctuary Entrance II": {
+   "id": "10005102",
+   "street": "Dungeon",
+   "mobs": [
+    "Cold Eye",
+    "Tauromacis"
+   ]
+  },
+  "Sanctuary Entrance III": {
+   "id": "10005103",
+   "street": "Dungeon",
+   "mobs": [
+    "Cold Eye",
+    "Taurospear",
+    "Tauromacis"
+   ]
+  },
+  "Sanctuary Entrance IV": {
+   "id": "10005104",
+   "street": "Dungeon",
+   "mobs": [
+    "Taurospear",
+    "Cold Eye",
+    "Tauromacis"
+   ]
+  },
+  "Scorching Sand": {
+   "id": "10007041",
+   "street": "Hidden Street",
+   "mobs": [
+    "Clang",
+    "Lorang"
+   ]
+  },
+  "Sleepy Dungeon III": {
+   "id": "10005052",
+   "street": "Dungeon",
+   "mobs": [
+    "Dark Stone Golem",
+    "Lupin",
+    "Curse Eye"
+   ]
+  },
+  "Sleepy Dungeon V": {
+   "id": "10005054",
+   "street": "Dungeon",
+   "mobs": [
+    "Dark Stone Golem",
+    "Lupin"
+   ]
+  },
+  "The Breathing Rock": {
+   "id": "10001101",
+   "street": "Hidden Street",
+   "mobs": [
+    "Stone Golem",
+    "Lupin",
+    "Blue Mushroom"
+   ]
+  },
+  "The Entrance of Golem's Temple": {
+   "id": "10001102",
+   "street": "Victoria Road",
+   "mobs": [
+    "Blue Mushroom",
+    "Stone Golem"
+   ]
+  },
+  "The Faded Canopy": {
+   "id": "10006072",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Echopus",
+    "Raffle",
+    "Glowshroom"
+   ]
+  },
+  "The Faded Threshold": {
+   "id": "10006003",
+   "street": "Shallow Passage",
+   "mobs": []
+  },
+  "The Hidden Hollow": {
+   "id": "80004800",
+   "street": "Hidden Street",
+   "mobs": [
+    "Raffle",
+    "Duskmander",
+    "Rafflesia",
+    "Aqumander"
+   ]
+  },
+  "The King's Sandbar": {
+   "id": "10007042",
+   "street": "Hidden Street",
+   "mobs": [
+    "Clang",
+    "Lorang"
+   ]
+  },
+  "The Tunnel That Lost Light I": {
+   "id": "10005076",
+   "street": "Dungeon",
+   "mobs": [
+    "Cold Eye",
+    "Drake"
+   ]
+  },
+  "The Tunnel That Lost Light II": {
+   "id": "10005077",
+   "street": "Dungeon",
+   "mobs": [
+    "Cold Eye",
+    "Drake",
+    "Wild Kargo"
+   ]
+  },
+  "Wild Kargo's Area": {
+   "id": "10005091",
+   "street": "Dungeon",
+   "mobs": [
+    "Wild Kargo",
+    "Cold Eye"
+   ]
+  }
+ },
+ "mobs": {
+  "Aqumander": {
+   "id": 57,
+   "lv": 43
+  },
+  "Blue Mushroom": {
+   "id": 16,
+   "lv": 19
+  },
+  "Clang": {
+   "id": 44,
+   "lv": 49
+  },
+  "Cold Eye": {
+   "id": 37,
+   "lv": 40
+  },
+  "Commander Skeleton": {
+   "id": 69,
+   "lv": 73
+  },
+  "Copper Drake": {
+   "id": 40,
+   "lv": 45
+  },
+  "Croco": {
+   "id": 46,
+   "lv": 52
+  },
+  "Curse Eye": {
+   "id": 31,
+   "lv": 33
+  },
+  "Dark Axe Stump": {
+   "id": 20,
+   "lv": 23
+  },
+  "Dark Stone Golem": {
+   "id": 49,
+   "lv": 58
+  },
+  "Darkwood": {
+   "id": 800035,
+   "lv": 50
+  },
+  "Delinquent Rudolph": {
+   "id": 900003,
+   "lv": 13,
+   "url": "img/post/x1zlbudn-delinquent-rudolph.webp"
+  },
+  "Drake": {
+   "id": 45,
+   "lv": 50
+  },
+  "Duskmander": {
+   "id": 60,
+   "lv": 50
+  },
+  "Echopus": {
+   "id": 58,
+   "lv": 45
+  },
+  "Evil Eye": {
+   "id": 23,
+   "lv": 27
+  },
+  "Fire Boar": {
+   "id": 30,
+   "lv": 32
+  },
+  "Glowshroom": {
+   "id": 54,
+   "lv": 39
+  },
+  "Golden Stirge": {
+   "id": 56,
+   "lv": 42
+  },
+  "Horny Mushroom": {
+   "id": 19,
+   "lv": 22
+  },
+  "Jr. Necki": {
+   "id": 18,
+   "lv": 21
+  },
+  "Jr. Wraith": {
+   "id": 32,
+   "lv": 34
+  },
+  "Ligator": {
+   "id": 29,
+   "lv": 31
+  },
+  "Lorang": {
+   "id": 36,
+   "lv": 38
+  },
+  "Lupin": {
+   "id": 35,
+   "lv": 37
+  },
+  "Mummydog": {
+   "id": 66,
+   "lv": 47
+  },
+  "Myewood": {
+   "id": 61,
+   "lv": 54
+  },
+  "Officer Skeleton": {
+   "id": 68,
+   "lv": 63
+  },
+  "Raffle": {
+   "id": 55,
+   "lv": 40
+  },
+  "Rafflesia": {
+   "id": 59,
+   "lv": 47
+  },
+  "Red Drake": {
+   "id": 50,
+   "lv": 60
+  },
+  "Rotten Mushmom": {
+   "id": 810004,
+   "lv": 60
+  },
+  "Rotten Mushroom": {
+   "id": 62,
+   "lv": 56
+  },
+  "Skeledog": {
+   "id": 65,
+   "lv": 44
+  },
+  "Sporewood": {
+   "id": 63,
+   "lv": 59
+  },
+  "Stirge": {
+   "id": 17,
+   "lv": 20
+  },
+  "Stone Golem": {
+   "id": 48,
+   "lv": 56
+  },
+  "Tauromacis": {
+   "id": 52,
+   "lv": 70
+  },
+  "Taurospear": {
+   "id": 53,
+   "lv": 75
+  },
+  "Wild Kargo": {
+   "id": 51,
+   "lv": 62
+  },
+  "Wraith": {
+   "id": 43,
+   "lv": 48
+  },
+  "Zombie Lupin": {
+   "id": 38,
+   "lv": 41
+  },
+  "Zombie Mushroom": {
+   "id": 21,
+   "lv": 24
+  }
+ },
+ "items": {
+  "Black Sack: Mushmom": 2100012,
+  "Glowing Dust": 4001024,
+  "Orange Potion": 2000001,
+  "Steely Throwing Knives": 2070005
+ }
+}

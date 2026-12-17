@@ -1,0 +1,1766 @@
+{
+ "date": "2026-12-09",
+ "version": "3.0.0",
+ "title": "העדכון הגדול של דצמבר",
+ "line": "Hearth and Hollow: גילדות, בוס חדש ואירועי חג",
+ "fold": true,
+ "short": [
+  "אפשר לפתוח גילדה, עד `200` חברים",
+  "בוס חדש: {{King Clang}}",
+  "אירועי החג נמשכים עד `6.1`"
+ ],
+ "sections": [
+  {
+   "id": "guild",
+   "title": "גילדות",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "img/post/1iobzjov-lith-harbor-guild-registry.webp",
+       "{{Guild Headquarters}}, ב-{{Lith Harbor}}"
+      ]
+     ]
+    },
+    {
+     "t": "req",
+     "title": "כדי לפתוח גילדה",
+     "items": [
+      "רמה `25` ומעלה",
+      "לא להיות בגילדה אחרת",
+      "`500,000` מסוס",
+      "לדבר עם {{Mariel}} ב-{{Guild Headquarters}}"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": "הצטרפות",
+     "items": [
+      "מצטרפים מרמה `10`, דרך הזמנה",
+      "מזמינים מחלון הגילדה, או בקליק ימני על דמות",
+      "סוגרים גילדה דרך {{Mariel}}"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": "יומן וצ'אט",
+     "items": [
+      "יומן עם ההיסטוריה וההישגים של הגילדה",
+      "צ'אט גילדה, שמודיע גם על פעילות והישגים",
+      "מקש קיצור חדש לחלון הגילדה"
+     ]
+    },
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/nqmpy5cx/guild-journal.png",
+       "יומן הגילדה"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "title": "ניהול",
+     "items": [
+      "חמש דרגות שאפשר לשנות: {{Master}}, {{Officer}}, {{Veteran}}, {{Member}}, {{Recruit}}",
+      "ראש הגילדה קובע מה מותר לכל דרגה: להזמין, לשנות דרגות, להוציא חברים, לכתוב הודעות, לעצב סמל ולנהל דרגות",
+      "אפשר להעביר את ההנהגה לחבר אחר"
+     ]
+    },
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/xcybbai4/guild-ranks.png",
+       "חלון הדרגות"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "גילדה מתחילה עם `20` מקומות וגדלה עד `200`, בצעדים של `5`. כל הרחבה עולה `10,000` מסוס לכל מקום בגודל החדש:"
+    },
+    {
+     "t": "table",
+     "title": null,
+     "head": [
+      "גודל",
+      "מחיר ההרחבה"
+     ],
+     "rows": [
+      [
+       "25",
+       "250,000"
+      ],
+      [
+       "50",
+       "500,000"
+      ],
+      [
+       "75",
+       "750,000"
+      ],
+      [
+       "100",
+       "1,000,000"
+      ],
+      [
+       "150",
+       "1,500,000"
+      ],
+      [
+       "200",
+       "2,000,000"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "title": "גילדה לא פעילה",
+     "items": [
+      "גילדה נרדמת כשאף חבר ברמה `25` ומעלה לא נכנס למשחק: `30` יום בגילדה של `20`, ו-`60` יום בגדולה יותר",
+      "השם של גילדה רדומה מוחלף בשם אקראי **ולא חוזר**. כל השאר נשמר"
+     ]
+    },
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "img/post/datnjofr-guild-emblem.webp",
+       "עיצוב הסמל"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "title": "סמל ותג",
+     "items": [
+      "סמל יוצרים אצל {{Inky}}: אקראי ב-`250,000` מסוס, או בעיצוב שלכם ב-`1,000,000`",
+      "תג הגילדה מציג את השם והסמל מתחת לשם הדמות, ל-`30` יום",
+      "מאריכים אותו ב-`30` יום כשנשארו `7` ימים או פחות"
+     ]
+    },
+    {
+     "t": "table",
+     "title": null,
+     "head": [
+      "גודל הגילדה",
+      "מחיר התג"
+     ],
+     "rows": [
+      [
+       "20",
+       "500,000"
+      ],
+      [
+       "25",
+       "550,000"
+      ],
+      [
+       "50",
+       "800,000"
+      ],
+      [
+       "100",
+       "1,300,000"
+      ],
+      [
+       "150",
+       "1,800,000"
+      ],
+      [
+       "200",
+       "2,300,000"
+      ]
+     ]
+    }
+   ],
+   "thumb": "https://g.nexonstatic.com/media/squjema3/inky.png",
+   "lead": "פתיחה, דרגות, צ'אט, סמל ומחירים",
+   "group": "חדש במשחק"
+  },
+  {
+   "id": "pq",
+   "title": "פארטי קווסט חדש",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "img/post/pj4pfwaq-moss-firefly.webp",
+       "{{Moss Firefly}}, במפה {{The Faded Threshold}}"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "הדרך הישנה לבית של {{Zelya}} מלאה בסכנות, והפארטי מלווה אותה הביתה."
+    },
+    {
+     "t": "req",
+     "items": [
+      "רמה `41` ומעלה",
+      "פארטי של `3` או `4`",
+      "השלמתם את הקווסט {{Light for the Road}}",
+      "{{Windia}}: ערוצים `10-14`",
+      "{{Zenith}}: ערוצים `5-6`"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": "איך זה עובד",
+     "items": [
+      "נכנסים דרך {{Moss Firefly}} במפה {The Faded Threshold}",
+      "חמישה שלבים ב-`45` דקות: חידות, מפלצות, ו-{Darkwood} בסוף",
+      "כל שלב נותן EXP. השלב האחרון נותן גם שיקויים, סקרולים וציוד, עם סיכוי ל-{{Firefly Earrings}}",
+      "אחרי הניצחון נכנסים למפת בונוס",
+      "בבית של {{Zelya}} מקבלים את {{Zelya's Magic Box}}, ושוברים קופסאות בשביל חומרים ורהיטים"
+     ]
+    },
+    {
+     "t": "items",
+     "title": "פרסים",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/q5wgwqsp/firefly-earrings.png",
+       "Firefly Earrings"
+      ],
+      [
+       "https://g.nexonstatic.com/media/lkznerqs/blossom-antennae.png",
+       "Blossom Antennae"
+      ],
+      [
+       "https://g.nexonstatic.com/media/nb0isog2/moonlight-antennae.png",
+       "Moonlight Antennae"
+      ],
+      [
+       "https://g.nexonstatic.com/media/ga0bpwx4/sprout-antennae.png",
+       "Sprout Antennae"
+      ],
+      [
+       "https://g.nexonstatic.com/media/3yybpqa5/moss-antennae.png",
+       "Moss Antennae"
+      ],
+      [
+       "https://g.nexonstatic.com/media/u2tpzgkk/zelya-s-bronze-statue.png",
+       "Zelya's Bronze Statue"
+      ],
+      [
+       "https://g.nexonstatic.com/media/2hjlesa1/zelya-s-golden-statue.png",
+       "Zelya's Golden Statue"
+      ],
+      [
+       "https://g.nexonstatic.com/media/1yacla0o/zelya-s-platinum-statue.png",
+       "Zelya's Platinum Statue"
+      ]
+     ]
+    },
+    {
+     "t": "items",
+     "title": "רהיטים מהקופסאות",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/edpfvppr/hollow-bakery-basket.png",
+       "Hollow Bakery Basket"
+      ],
+      [
+       "https://g.nexonstatic.com/media/02rp0adp/glowshroom-planter.png",
+       "Glowshroom Planter"
+      ],
+      [
+       "https://g.nexonstatic.com/media/uuwpf1yq/hollow-oak-dresser.png",
+       "Hollow Oak Dresser"
+      ],
+      [
+       "https://g.nexonstatic.com/media/5eoffujy/hollow-nest-bed.png",
+       "Hollow Nest Bed"
+      ],
+      [
+       "https://g.nexonstatic.com/media/k4cpxkpi/firefly-lantern.png",
+       "Firefly Lantern"
+      ]
+     ]
+    }
+   ],
+   "sub": "The Road Home",
+   "thumb": "https://g.nexonstatic.com/media/2hjlesa1/zelya-s-golden-statue.png",
+   "lead": "רמה 41 ומעלה, פארטי של 3 או 4"
+  },
+  {
+   "id": "boss",
+   "title": "בוס חדש",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/rjmp53mw/king-clang.png",
+       "{{King Clang}}, רמה `50`"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "מחכה במפה {The King's Sandbar}, ב-{{Florina Beach}}",
+      "יש גם קווסט חדש: {{Defeat King Clang!}}",
+      "המפה {Scorching Sand} חדשה גם היא"
+     ]
+    }
+   ],
+   "sub": "King Clang",
+   "thumb": "https://g.nexonstatic.com/media/rjmp53mw/king-clang.png",
+   "lead": "רמה 50, ב-Florina Beach"
+  },
+  {
+   "id": "gear",
+   "title": "ציוד חדש",
+   "blocks": [
+    {
+     "t": "gear",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/5xdfqmc0/manhole-cover.png",
+       "Manhole Cover",
+       "מגן",
+       30,
+       "Warrior, Thief",
+       "Weapon Defense +56"
+      ],
+      [
+       "https://g.nexonstatic.com/media/vohbtfjf/kaiser.png",
+       "Kaiser",
+       "גרזן ביד אחת",
+       45,
+       "Warrior",
+       "Attack +65 · Fast · STR 90 · DEX 40"
+      ],
+      [
+       "https://g.nexonstatic.com/media/pv5jaulx/iron-truncheon.png",
+       "Iron Truncheon",
+       "נשק קהה ביד אחת",
+       45,
+       "Warrior",
+       "Attack +64 · Fast · STR 90 · DEX 40"
+      ],
+      [
+       "https://g.nexonstatic.com/media/yajfwlpu/bardiche.png",
+       "Bardiche",
+       "גרזן בשתי ידיים",
+       45,
+       "Warrior",
+       "Attack +65 · Fast · STR 95 · DEX 45"
+      ],
+      [
+       "https://g.nexonstatic.com/media/ygjjokxp/spiked-mace.png",
+       "Spiked Mace",
+       "נשק קהה בשתי ידיים",
+       45,
+       "Warrior",
+       "Attack +67 · Average · STR 95 · DEX 45"
+      ],
+      [
+       "https://g.nexonstatic.com/media/mvqomr3a/heavenpiercer.png",
+       "Heavenpiercer",
+       "חנית",
+       45,
+       "Warrior",
+       "Attack +67 · Slow · STR 95 · DEX 45"
+      ],
+      [
+       "https://g.nexonstatic.com/media/zgakij1t/ascetic-path.png",
+       "Ascetic Path",
+       "כלי מוט",
+       45,
+       "Warrior",
+       "Attack +70 · Slow · STR 95 · DEX 45"
+      ]
+     ]
+    },
+    {
+     "t": "items",
+     "title": "מתכונים חדשים לנשק",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/i5qllikw/firemans-axe.png",
+       "Fireman's Axe",
+       "יצירה ברמה `6`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/5y3phifp/war-hammer.png",
+       "War Hammer",
+       "יצירה ברמה `6`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/ojxpunex/blue-counter.png",
+       "Blue Counter",
+       "יצירה ברמה `8`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/cs3h1ynu/jacker.png",
+       "Jacker",
+       "יצירה ברמה `8`"
+      ]
+     ]
+    }
+   ],
+   "thumb": "https://g.nexonstatic.com/media/zgakij1t/ascetic-path.png",
+   "lead": "שישה כלי נשק, מגן וארבעה מתכונים"
+  },
+  {
+   "id": "skills",
+   "title": "שינויים בסקילים",
+   "blocks": [
+    {
+     "t": "dev",
+     "x": "בדקנו את יעילות הציד של המקצועות השניים וצמצמנו את הפער ביניהם, בלי לוותר על החוזקות של כל מקצוע. נמשיך לאזן לפי המשוב והנתונים."
+    },
+    {
+     "t": "skills",
+     "groups": [
+      [
+       "Warrior",
+       [
+        {
+         "s": "Axe Mastery",
+         "who": "Fighter",
+         "ch": [
+          [
+           "סיכוי ל-Bleed",
+           "5%-25%",
+           "20%-40%",
+           "up"
+          ]
+         ],
+         "notes": []
+        },
+        {
+         "s": "Final Attack: Axe",
+         "who": "Fighter",
+         "ch": [],
+         "notes": [
+          "תמיד מפעיל מכת הנפה"
+         ]
+        },
+        {
+         "s": "Rush",
+         "who": "Fighter · Page · Spearman",
+         "ch": [
+          [
+           "מרחק",
+           "130-150",
+           "140-160",
+           "up"
+          ]
+         ],
+         "notes": [
+          "אצל {{Fighter}} ו-{{Page}} עובד עכשיו גם עם {{Dagger}}"
+         ]
+        },
+        {
+         "s": "Final Attack: Sword, Blunt",
+         "who": "Page",
+         "ch": [
+          [
+           "נזק",
+           "270%-360%",
+           "280%-370%",
+           "up"
+          ]
+         ],
+         "notes": [
+          "עם נשק קהה תמיד מפעיל מכת הנפה"
+         ]
+        },
+        {
+         "s": "Threaten",
+         "who": "Page",
+         "ch": [
+          [
+           "כמה מפלצות",
+           "4",
+           "6",
+           "up"
+          ]
+         ],
+         "notes": []
+        },
+        {
+         "s": "Final Attack: Spear, Polearm",
+         "who": "Spearman",
+         "ch": [
+          [
+           "החזרת HP למכה",
+           "15%",
+           "10%",
+           "down"
+          ]
+         ],
+         "notes": [
+          "החזרת ה-HP פועלת פעם ב-`30` שניות. המכה עצמה לא מושפעת",
+          "חנית תמיד דוקרת, ו-{{Polearm}} תמיד מניף"
+         ]
+        },
+        {
+         "s": "כל הלוחמים",
+         "who": "",
+         "ch": [],
+         "notes": [
+          "נזק גבוה יותר לחרב, גרזן ונשק קהה ביד אחת"
+         ]
+        }
+       ]
+      ],
+      [
+       "Magician",
+       [
+        {
+         "s": "Cold Beam",
+         "who": "Wizard (Ice/Lightning)",
+         "ch": [
+          [
+           "התקפה בסיסית",
+           "110-170",
+           "120-180",
+           "up"
+          ]
+         ],
+         "notes": []
+        },
+        {
+         "s": "Holy Arrow",
+         "who": "Cleric",
+         "ch": [
+          [
+           "התקפה בסיסית",
+           "100-160",
+           "110-170",
+           "up"
+          ]
+         ],
+         "notes": []
+        }
+       ]
+      ],
+      [
+       "Bowman",
+       [
+        {
+         "s": "Power Knockback",
+         "who": "Archer",
+         "ch": [
+          [
+           "אויבים שנהדפים",
+           "2-4",
+           "3-6",
+           "up"
+          ],
+          [
+           "מרחק הדיפה",
+           "140-170",
+           "160-180",
+           "up"
+          ],
+          [
+           "טווח",
+           "30-90",
+           "130-150",
+           "up"
+          ]
+         ],
+         "notes": []
+        },
+        {
+         "s": "Amazon's Judgement",
+         "who": "Hunter · Crossbowman",
+         "ch": [
+          [
+           "סיכוי לקריטי",
+           "60%-100%",
+           "80%-100%",
+           "up"
+          ]
+         ],
+         "notes": []
+        },
+        {
+         "s": "כל הקשתים",
+         "who": "",
+         "ch": [],
+         "notes": [
+          "נזק גבוה יותר ל-{{Crossbow}}",
+          "המרחק שבו עוברים למכה מקרוב התקצר בכ-`30%`"
+         ]
+        }
+       ]
+      ],
+      [
+       "Thief",
+       [
+        {
+         "s": "Lucky Seven",
+         "who": "Rogue",
+         "ch": [
+          [
+           "נזק",
+           "60%-140%",
+           "50%-130%",
+           "down"
+          ]
+         ],
+         "notes": []
+        },
+        {
+         "s": "Critical Recovery",
+         "who": "Assassin",
+         "ch": [],
+         "notes": [
+          "לא מחזיר יותר MP"
+         ]
+        },
+        {
+         "s": "Nimble Recovery",
+         "who": "Bandit",
+         "ch": [],
+         "notes": [
+          "לא מחזיר יותר MP"
+         ]
+        },
+        {
+         "s": "Steal",
+         "who": "Bandit",
+         "ch": [
+          [
+           "התקפה",
+           "5-35",
+           "5-20",
+           "down"
+          ]
+         ],
+         "notes": []
+        }
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "title": "טעינת כוכבים התייקרה, במסוס",
+     "head": [
+      "טעינה מחדש",
+      "היה",
+      "עכשיו"
+     ],
+     "rows": [
+      [
+       "Subi Throwing Stars",
+       "150",
+       "250"
+      ],
+      [
+       "Wolbi Throwing Stars",
+       "200",
+       "350"
+      ],
+      [
+       "Mokbi Throwing Stars",
+       "350",
+       "700"
+      ],
+      [
+       "Wooden Top",
+       "400",
+       "800"
+      ],
+      [
+       "Kumbi Throwing Stars",
+       "420",
+       "840"
+      ],
+      [
+       "Icicle",
+       "480",
+       "960"
+      ],
+      [
+       "Tobi Throwing Stars",
+       "700",
+       "1,500"
+      ],
+      [
+       "Steely Throwing Knives",
+       "800",
+       "1,800"
+      ],
+      [
+       "Ilbi Throwing Stars",
+       "720",
+       "1,761"
+      ]
+     ]
+    }
+   ],
+   "thumb": "@ui:skills",
+   "lead": "כל מקצוע, לפני ואחרי"
+  },
+  {
+   "id": "maps",
+   "title": "מפות ומפלצות",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "האימון במפות האלה יעיל יותר. השינוי שונה ממפה למפה: יותר מפלצות, פחות מפלצות ברמה נמוכה, הופעה מהירה יותר או מיקום אחר."
+    },
+    {
+     "t": "maps",
+     "maps": [
+      "Remains <Cliff>",
+      "Remains <Tomb> II",
+      "Remains <Tomb> IV",
+      "Golem's Temple I",
+      "The Entrance of Golem's Temple",
+      "Decayed Tunnel II",
+      "Lorang and Clang",
+      "Perilous Descent II",
+      "Wild Kargo's Area",
+      "Drake's Meal Table",
+      "Sleepy Dungeon V",
+      "The Breathing Rock",
+      "Dangerous Croko I",
+      "Dangerous Croko II",
+      "Lorang Lorang Lorang",
+      "Dangerous Valley II",
+      "Sleepy Dungeon III",
+      "Precipice of Darkness",
+      "Primeval Forest I",
+      "The Faded Canopy",
+      "East Rocky Mountain VII",
+      "Monkey Swamp III"
+     ]
+    },
+    {
+     "t": "maplist",
+     "title": "נחלשו מעט",
+     "maps": [
+      "Primeval Forest II",
+      "Perilous Descent III",
+      "Dilapidated Tomb"
+     ]
+    },
+    {
+     "t": "maplist",
+     "title": "מפות חדשות ב-{{Forgotten Hollow}}",
+     "maps": [
+      "Rotting Shaft I",
+      "Rotting Shaft II"
+     ]
+    },
+    {
+     "t": "slower",
+     "title": "חוזרות מהר יותר",
+     "rows": [
+      [
+       "Tauromacis",
+       [
+        "Sanctuary Entrance I",
+        "Sanctuary Entrance II",
+        "Sanctuary Entrance III",
+        "Sanctuary Entrance IV"
+       ]
+      ],
+      [
+       "Taurospear",
+       [
+        "Sanctuary Entrance III",
+        "Sanctuary Entrance IV"
+       ]
+      ],
+      [
+       "Cold Eye",
+       [
+        "Sanctuary Entrance III",
+        "Sanctuary Entrance IV"
+       ]
+      ],
+      [
+       "Wild Kargo",
+       [
+        "Wild Kargo's Area",
+        "Drake's Meal Table"
+       ]
+      ],
+      [
+       "Stone Golem",
+       [
+        "The Breathing Rock"
+       ]
+      ],
+      [
+       "Red Drake",
+       [
+        "Dangerous Valley II"
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "lines",
+     "title": null,
+     "rows": [
+      [
+       "easy",
+       "יותר מפלצות מפילות {{Mokbi}}, {{Tobi}} ו-{Steely Throwing Knives}"
+      ],
+      [
+       "hard",
+       "חלק מהפריטים נופלים פחות ממפלצות שחוזרות עכשיו מהר יותר"
+      ],
+      [
+       "change",
+       "{{Jr. Boogie}} והפיות במפות {{Forgotten Hollow}} חוזרות עכשיו רק אחרי המתנה"
+      ]
+     ]
+    },
+    {
+     "t": "dev",
+     "x": "כוכבים מסוימים נפלו רק ממעט מפלצות, אז הוספנו להם עוד מקורות. כדי שהפריטים ישמרו על הערך שלהם, הורדנו חלק מסיכויי הנפילה."
+    }
+   ],
+   "thumb": "@map:Lorang and Clang",
+   "lead": "22 מפות טובות יותר ושתי מפות חדשות"
+  },
+  {
+   "id": "home",
+   "title": "בתים",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/llzfsuyh/house-message.png",
+       "הודעה אישית בתיבת הדואר"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "אפשר לתלות הודעה בתיבת הדואר של הבית",
+      "{{Atmospheric Effect}} עובד גם בתוך הבית",
+      "משחקים בבית {{Omok}} ו-{{Match Cards}}",
+      "מקסימום הרהיטים עלה מ-`30` ל-`50`"
+     ]
+    },
+    {
+     "t": "table",
+     "title": "מה צריך לכל הרחבה",
+     "head": [
+      "רהיטים",
+      "דרגת אזרחות",
+      "מסוס"
+     ],
+     "rows": [
+      [
+       "14",
+       "Visitor",
+       "0"
+      ],
+      [
+       "16",
+       "Visitor",
+       "300,000"
+      ],
+      [
+       "18",
+       "Visitor",
+       "400,000"
+      ],
+      [
+       "20",
+       "Helpful Stranger",
+       "500,000"
+      ],
+      [
+       "22",
+       "Helpful Stranger",
+       "600,000"
+      ],
+      [
+       "24",
+       "Recognized Guest",
+       "700,000"
+      ],
+      [
+       "26",
+       "Recognized Guest",
+       "800,000"
+      ],
+      [
+       "28",
+       "Town Resident",
+       "900,000"
+      ],
+      [
+       "30",
+       "Town Resident",
+       "1,000,000"
+      ],
+      [
+       "32-34",
+       "Trusted Neighbor",
+       "1,000,000"
+      ],
+      [
+       "36-38",
+       "Distinguished Citizen",
+       "1,000,000"
+      ],
+      [
+       "40-42",
+       "Town Patron",
+       "1,000,000"
+      ],
+      [
+       "44-46",
+       "Guardian of the Village",
+       "1,000,000"
+      ],
+      [
+       "48-50",
+       "Citizen of Honor",
+       "1,000,000"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "title": "עמלת אחסון, במסוס",
+     "head": [
+      "אחסון",
+      "היה",
+      "עכשיו",
+      "בהנחה מלאה"
+     ],
+     "rows": [
+      [
+       "Worn Wooden Chest",
+       "100",
+       "80",
+       "40"
+      ],
+      [
+       "Reinforced Wooden Chest",
+       "100",
+       "60",
+       "30"
+      ],
+      [
+       "Rusty Safe",
+       "100",
+       "80",
+       "40"
+      ],
+      [
+       "Reinforced Safe",
+       "100",
+       "60",
+       "30"
+      ]
+     ]
+    }
+   ],
+   "thumb": "https://g.nexonstatic.com/media/uuwpf1yq/hollow-oak-dresser.png",
+   "lead": "עד 50 רהיטים ואחסון זול יותר"
+  },
+  {
+   "id": "quests",
+   "title": "קווסטים חדשים",
+   "blocks": [
+    {
+     "t": "table",
+     "title": null,
+     "head": [
+      "אזור",
+      "קווסט"
+     ],
+     "rows": [
+      [
+       "Lith Harbor",
+       "A Hero's Welcome"
+      ],
+      [
+       "Henesys",
+       "Jenny's Big Show"
+      ],
+      [
+       "Ellinia",
+       "The Circulation Desk"
+      ],
+      [
+       "Ellinia",
+       "Mar's Forest Watch"
+      ],
+      [
+       "Ellinia",
+       "Shane's Spicy Stew"
+      ],
+      [
+       "Florina Beach",
+       "Word from the Docks"
+      ],
+      [
+       "Florina Beach",
+       "Florina Food Fight"
+      ],
+      [
+       "Forgotten Hollow",
+       "Light for the Road"
+      ],
+      [
+       "Forgotten Hollow",
+       "The Road Home"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "כולם סדרות של כמה קווסטים, חוץ מ-{{Light for the Road}}."
+    }
+   ],
+   "thumb": "@ui:quest",
+   "lead": "תשעה, בחמישה אזורים"
+  },
+  {
+   "id": "bugs",
+   "title": "שינויים כלליים ובאגים",
+   "blocks": [
+    {
+     "t": "lines",
+     "title": null,
+     "rows": [
+      [
+       "change",
+       "ערוצי הפארטי קווסט של {{Kerning City}}: ב-{{Windia}} `3-9`, ב-{{Zenith}} `3-4`"
+      ],
+      [
+       "easy",
+       "מפלצות מ-{{Black Sack}} נשארות `15` דקות במקום `5`"
+      ],
+      [
+       "new",
+       "מד HP בראש המסך מול בוס של פארטי קווסט"
+      ],
+      [
+       "fix",
+       "{{Hero's Gloves}} נראות נכון בעמידת קרב"
+      ],
+      [
+       "fix",
+       "אפשר שוב לפתוח חנות ב-{{Excavation Site III}}"
+      ],
+      [
+       "fix",
+       "הקווסט היומי של {{Citizenship}} מתקבל תמיד"
+      ],
+      [
+       "fix",
+       "תשובה נכונה לשאלה השלישית של {{Taner Barto}} לא מנתקת יותר את מי שמשחק בספרדית"
+      ],
+      [
+       "fix",
+       "אי אפשר לפתוח חלונות בתוך {{Cash Shop}}"
+      ],
+      [
+       "fix",
+       "הסקרול {{Return to My Home}} מציג את ההמתנה בשעות ובדקות"
+      ],
+      [
+       "fix",
+       "האותיות ב-{{White Label Ring}} מיושרות"
+      ]
+     ]
+    }
+   ],
+   "thumb": "@ui:fix",
+   "lead": "שלושה שינויים ושבעה תיקונים"
+  },
+  {
+   "id": "happy",
+   "title": "Happyville פתוחה",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "עיירת החג: מקשטים עצים, עוזרים לתושבים ואוספים פרסים."
+    },
+    {
+     "t": "req",
+     "items": [
+      "רמה `10` ומעלה",
+      "הקווסט {{Welcome to Happyville!}} אצל {{Rooney}} ב-{{Ellinia}}"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": "איך נכנסים",
+     "items": [
+      "הנסיעה הראשונה: `10` {{Squishy Liquid}}, `10` {{Tree Branch}} ו-`1,000` מסוס",
+      "כל נסיעה אחריה: `1,000` מסוס",
+      "כשהאירוע נגמר, מי שנשאר שם מועבר החוצה"
+     ]
+    }
+   ],
+   "when": [
+    "2026-12-09T19:00Z",
+    "2027-01-05T23:59Z"
+   ],
+   "thumb": "https://g.nexonstatic.com/media/4pqpv340/branch-snowman.png",
+   "lead": "משם מתחילים כל אירועי החג",
+   "group": "אירועי החג"
+  },
+  {
+   "id": "tree",
+   "title": "מקשטים את העץ",
+   "blocks": [
+    {
+     "t": "req",
+     "items": [
+      "רמה `10` ומעלה",
+      "השלמתם את הקווסט {{Welcome to Happyville!}}"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": "איך זה עובד",
+     "items": [
+      "מקבלים מ-{{Branch Snowman}} את הקווסט ושני קישוטים",
+      "מדברים עם אחד משלושת אנשי השלג ונכנסים לחדר עם עץ, עד `6` שחקנים",
+      "רק אתם יכולים להרים קישוט שהנחתם, וביציאה הכול חוזר אליכם",
+      "אין טרייד וחנויות בתוך החדר"
+     ]
+    },
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "img/post/ls5otuht-maplemastree.webp",
+       "עץ מקושט"
+      ]
+     ]
+    },
+    {
+     "t": "items",
+     "title": "החנות של {{Rudi}}, מחיר במסוס",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/rnrkjrjz/r0.png",
+       "מספרים 0-9",
+       "`100`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/45yh5kog/rplussymbol.png",
+       "פלוס ומינוס",
+       "`100`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/znkpj5lg/santa-ornament.png",
+       "Santa Ornament",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/mdxpoqih/rudolph-ornament.png",
+       "Rudolph Ornament",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/xkwhkwlz/mushroom-ornament.png",
+       "Mushroom Ornament",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/voed3oc5/pig-ornament.png",
+       "Pig Ornament",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/rrpn2pka/slime-ornament.png",
+       "Slime Ornament",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/zwxgukgh/red-gift-box-ornament.png",
+       "Gift Box",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/gl5dz1qe/red-star-miniature-bulb.png",
+       "Star Bulb",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/q21bpvlx/red-miniature-bulb.png",
+       "Miniature Bulb",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/wxapf0zg/red-ball-ornament.png",
+       "Ball Ornament",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/2haofwel/red-sock.png",
+       "Red Sock",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/14sdre0n/the-gingerbread-man.png",
+       "Gingerbread Man",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/5hnpvhqt/the-gingerbread-woman.png",
+       "Gingerbread Woman",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/ai1lc0zg/candy-cane.png",
+       "Candy Cane",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/t5ed432c/red-candle.png",
+       "Candle",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/hhhghuqp/red-candy-canes.png",
+       "Candy Canes",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/ttrpqmhc/red-fruit-leaves.png",
+       "Fruit Leaves",
+       "`150`"
+      ],
+      [
+       "https://g.nexonstatic.com/media/awig54xo/red-ribboned-giftbox.png",
+       "Ribboned Gift Box",
+       "`150`"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "לחלק מהקישוטים יש כמה צבעים. פעם ביום מקבלים מ-{{Branch Snowman}} שיקוי שהופך אתכם לאיש שלג קטן."
+    }
+   ],
+   "sub": "Decorating the Christmas Tree",
+   "when": [
+    "2026-12-09T19:00Z",
+    "2027-01-05T23:59Z"
+   ],
+   "thumb": "https://g.nexonstatic.com/media/znkpj5lg/santa-ornament.png",
+   "lead": "חדר עם עץ, עד 6 שחקנים"
+  },
+  {
+   "id": "food",
+   "title": "אוכל לאיילים",
+   "blocks": [
+    {
+     "t": "req",
+     "items": [
+      "רמה `10` ומעלה",
+      "השלמתם את הקווסט {{Welcome to Happyville!}}",
+      "פעם אחת בכל עולם"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "מקבלים את הקווסט מ-{{Rooney}} ב-{{Ellinia}}",
+      "מביאים `10` {{Pet Food}} ל-{{Cliff}} ב-{{Happyville}}",
+      "הפרס: EXP ו-`1` {{Fame}}"
+     ]
+    }
+   ],
+   "sub": "In Preparation for the Party",
+   "when": [
+    "2026-12-09T19:00Z",
+    "2027-01-05T23:59Z"
+   ],
+   "thumb": "https://g.nexonstatic.com/media/u4mladid/rudolph.gif",
+   "lead": "10 Pet Food תמורת EXP ו-Fame"
+  },
+  {
+   "id": "lost",
+   "title": "רודולף הלך לאיבוד",
+   "blocks": [
+    {
+     "t": "req",
+     "items": [
+      "רמה `10` ומעלה",
+      "השלמתם את הקווסט {{Welcome to Happyville!}}",
+      "פעם אחת בכל עולם"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "מקבלים מ-{{Cliff}} את {{Cliff's Magic Cane}}",
+      "{{Lost Rudolph}} מופיע ב-{{Henesys}}, {{Ellinia}}, {{Kerning City}} ו-{{Perion}}",
+      "קודם מחלישים אותו, ואז מאלפים אותו עם המקל",
+      "מחזירים אותו ל-{{Cliff}}"
+     ]
+    },
+    {
+     "t": "items",
+     "title": null,
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/llil3agx/cliffs-magic-cane.png",
+       "Cliff's Magic Cane"
+      ],
+      [
+       "https://g.nexonstatic.com/media/urxfcpeg/tamed-rudolph.png",
+       "Tamed Rudolph"
+      ],
+      [
+       "https://g.nexonstatic.com/media/aoxf51ws/rudolphs-horn.png",
+       "Rudolph's Horn",
+       "הפרס, לתמיד"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "{{Rudolph's Horn}} נותן `+15` הגנה ו-`+2` Accuracy, מרמה `10`, עם `7` שדרוגים."
+    }
+   ],
+   "sub": "Find the Lost Rudolph",
+   "when": [
+    "2026-12-09T19:00Z",
+    "2027-01-05T23:59Z"
+   ],
+   "thumb": "https://g.nexonstatic.com/media/aoxf51ws/rudolphs-horn.png",
+   "lead": "הפרס: Rudolph's Horn, לתמיד"
+  },
+  {
+   "id": "torr",
+   "title": "הקרניים של Torr",
+   "blocks": [
+    {
+     "t": "req",
+     "items": [
+      "רמה `10` ומעלה",
+      "השלמתם את הקווסט {{Welcome to Happyville!}}",
+      "פעם אחת בכל עולם"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "מקבלים את הקווסט מ-{{Torr}} ב-{{Happyville}}",
+      "הורגים מפלצות ברמה `10` ומעלה עד שנופלות הקרניים",
+      "מחזירים לו ומקבלים {{Rudolph's Red Nose}} ל-`30` יום, ועוד קישוט אחד מהשלושה"
+     ]
+    },
+    {
+     "t": "items",
+     "title": null,
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/hgejqzfi/torrs-antlers.png",
+       "Torr's Antlers"
+      ],
+      [
+       "https://g.nexonstatic.com/media/pkgdowzc/rudolphs-red-nose.png",
+       "Rudolph's Red Nose"
+      ],
+      [
+       "https://g.nexonstatic.com/media/2jwn1b3p/circular-tree-ornament.png",
+       "Circular Tree Ornament"
+      ],
+      [
+       "https://g.nexonstatic.com/media/zc0fbauz/king-sized-star.gif",
+       "King-sized Star"
+      ],
+      [
+       "https://g.nexonstatic.com/media/jfwdcb5c/maplemas-wreath.png",
+       "Maplemas Wreath"
+      ]
+     ]
+    }
+   ],
+   "sub": "Torr's Antlers",
+   "when": [
+    "2026-12-09T19:00Z",
+    "2027-01-05T23:59Z"
+   ],
+   "thumb": "https://g.nexonstatic.com/media/hgejqzfi/torrs-antlers.png",
+   "lead": "הפרס: אף אדום וקישוט"
+  },
+  {
+   "id": "snow",
+   "title": "כדורי שלג",
+   "blocks": [
+    {
+     "t": "req",
+     "items": [
+      "רמה `10` ומעלה",
+      "השלמתם את הקווסט {{Welcome to Happyville!}}",
+      "פעם ביום בכל עולם"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "מקבלים את הקווסט מ-{{Cliff}} ב-{{Happyville}}",
+      "אוספים `30` {{Delicious Snowball}} ממפלצות ברמה `10` ומעלה",
+      "מקבלים EXP ו-`10` {{Magic Christmas Socks}}, ומחליפים אותן אצל {{Cliff}}"
+     ]
+    },
+    {
+     "t": "items",
+     "title": "על מה מחליפים",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/znkpj5lg/santa-ornament.png",
+       "קישוט אקראי",
+       "`5` גרביים"
+      ],
+      [
+       "https://g.nexonstatic.com/media/4zef2x3s/hot-chocolate.png",
+       "ממתק אקראי",
+       "`10` גרביים"
+      ],
+      [
+       "https://g.nexonstatic.com/media/aqtlnisp/checkered-rocker.gif",
+       "Checkered Rocker",
+       "`30` גרביים"
+      ],
+      [
+       "https://g.nexonstatic.com/media/cx3f0ypq/maplemas-chandelier.png",
+       "Maplemas Chandelier",
+       "`80` גרביים"
+      ],
+      [
+       "https://g.nexonstatic.com/media/re4ezw5l/maplemas-light-bulb-tree.gif",
+       "Maplemas Lightbulb Tree",
+       "`100` גרביים"
+      ]
+     ]
+    },
+    {
+     "t": "items",
+     "title": "הממתקים, טובים עד `3.2`",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/4zef2x3s/hot-chocolate.png",
+       "Hot Chocolate",
+       "מחזיר `100` HP"
+      ],
+      [
+       "https://g.nexonstatic.com/media/nl0pgjbr/christmas-candy.png",
+       "Christmas Candy",
+       "מחזיר `100` MP"
+      ],
+      [
+       "https://g.nexonstatic.com/media/hgkb42dy/gingerbread-man-cookie.png",
+       "Gingerbread Man Cookie",
+       "מחזיר `200` HP"
+      ],
+      [
+       "https://g.nexonstatic.com/media/gvjgvacr/gingerbread-woman-cookie.png",
+       "Gingerbread Woman Cookie",
+       "מחזיר `200` MP"
+      ],
+      [
+       "https://g.nexonstatic.com/media/5wxf30k2/snow-cake-piece.png",
+       "Snow Cake Piece",
+       "מחזיר `200` HP ו-MP"
+      ],
+      [
+       "https://g.nexonstatic.com/media/t0bj3n5i/maplemas-ham.png",
+       "Maplemas Ham",
+       "`+15` התקפה וקסם ל-`10` דקות"
+      ]
+     ]
+    }
+   ],
+   "sub": "Tasty Snowball from Happyville",
+   "when": [
+    "2026-12-09T19:00Z",
+    "2027-01-05T23:59Z"
+   ],
+   "thumb": "https://g.nexonstatic.com/media/lzwnsarh/magic-christamas-socks.png",
+   "lead": "כל יום: גרביים שמחליפים ברהיטים"
+  },
+  {
+   "id": "cliff",
+   "title": "מתנה מ-Cliff",
+   "blocks": [
+    {
+     "t": "req",
+     "items": [
+      "רמה `10` ומעלה",
+      "השלמתם את הקווסט {{Welcome to Happyville!}}",
+      "פעם בשבוע בכל עולם"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "{{Cliff}} נותן קופסה, ובכל שבוע מוסרים אותה לדמות אחרת",
+      "הפרס: EXP, `3` קישוטים, חבילת ממתקים ו-{{Maplemas Furniture Box}}"
+     ]
+    },
+    {
+     "t": "items",
+     "title": "בקופסת הרהיטים בוחרים אחד",
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/yc0o5xj5/maplemas-wooden-doll-santa.png",
+       "Wooden Doll (Santa)"
+      ],
+      [
+       "https://g.nexonstatic.com/media/p1adyhhj/maplemas-wooden-doll-reindeer.png",
+       "Wooden Doll (Reindeer)"
+      ],
+      [
+       "https://g.nexonstatic.com/media/cokjjf5l/maplemas-wooden-doll-snowman.png",
+       "Wooden Doll (Snowman)"
+      ],
+      [
+       "https://g.nexonstatic.com/media/ahclbi4o/potted-poinsettia.png",
+       "Potted Poinsettia"
+      ],
+      [
+       "https://g.nexonstatic.com/media/bykdqdt2/winter-snow-globe.png",
+       "Winter Snow Globe"
+      ],
+      [
+       "https://g.nexonstatic.com/media/tlplwqlz/maplemas-tree-garland.gif",
+       "Maplemas Tree Garland"
+      ]
+     ]
+    }
+   ],
+   "sub": "A Gift from Cliff",
+   "when": [
+    "2026-12-09T19:00Z",
+    "2027-01-05T23:59Z"
+   ],
+   "thumb": "https://g.nexonstatic.com/media/zs5grdvl/maplemas-furniture-box.png",
+   "lead": "כל שבוע: רהיט לבחירתכם"
+  },
+  {
+   "id": "claws",
+   "title": "המתנות הגנובות",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "img/post/x1zlbudn-delinquent-rudolph.webp",
+       "{{Delinquent Rudolph}}"
+      ]
+     ]
+    },
+    {
+     "t": "req",
+     "items": [
+      "רמה `10` ומעלה",
+      "השלמתם את הקווסט {{Welcome to Happyville!}}",
+      "פעם בשבוע בכל עולם"
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "{{Delinquent Rudolph}} מופיע במפות בכל העולם",
+      "אוספים ממנו `5` {{Red-Nose Gift Box}} ומביאים ל-{{Maple Claws}}",
+      "מקבלים `10` {{Maple Claws' Gift Box}}, בכל אחת ממתק או קישוט אקראי, ועוד קופסת רהיטים"
+     ]
+    }
+   ],
+   "sub": "Maple Claws' Gift Box",
+   "when": [
+    "2026-12-09T19:00Z",
+    "2027-01-05T23:59Z"
+   ],
+   "thumb": "https://g.nexonstatic.com/media/vbvh3jc1/maple-claws-gift-box.png",
+   "lead": "כל שבוע: 10 קופסאות ורהיט"
+  },
+  {
+   "id": "ny",
+   "title": "חגיגת השנה החדשה",
+   "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "img/post/ednluaov-new-year-hill-updated.webp",
+       "{{New Year Hill}}"
+      ]
+     ]
+    },
+    {
+     "t": "req",
+     "items": [
+      "רמה `10` ומעלה",
+      "הקווסט {{New Year's Celebration}} אצל {{Maple Administrator}}"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "מקבלים זיקוק קטן וזיקוק גדול, וחוגגים עם כולם ב-{{New Year Hill}}. יש שם גם חנות מיוחדת:"
+    },
+    {
+     "t": "table",
+     "title": null,
+     "head": [
+      "פריט",
+      "מסוס",
+      "מגבלה"
+     ],
+     "rows": [
+      [
+       "Mysterious Loveletter",
+       "100,000",
+       "1"
+      ],
+      [
+       "Happy New Year! Buff",
+       "2,000",
+       "10"
+      ],
+      [
+       "Small Firework",
+       "1,000",
+       "אין"
+      ],
+      [
+       "Big Firework",
+       "2,500",
+       "אין"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "{{Mysterious Loveletter}} נותן `27` {{Fame}}",
+      "{{Happy New Year! Buff}} נותן `+27` התקפה וקסם ל-`10` דקות",
+      "כל הפריטים טובים ל-`7` ימים"
+     ]
+    }
+   ],
+   "when": [
+    "2026-12-31T00:00Z",
+    "2027-01-01T23:59Z"
+   ],
+   "thumb": "https://g.nexonstatic.com/media/bwddv0g2/big-firework.png",
+   "lead": "זיקוקים ו-27 Fame",
+   "group": "אחרי החג"
+  },
+  {
+   "id": "winter",
+   "title": "קופסת החורף",
+   "blocks": [
+    {
+     "t": "req",
+     "items": [
+      "רמה `10` ומעלה",
+      "הקווסט {{Winter Box}} אצל {{Polar Bear Poch}} ב-{{Henesys}} או ב-{{Kerning City}}"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "מפלצות ברמה `10` ומעלה מפילות קופסאות, ובכל קופסה פריט אקראי אחד:"
+    },
+    {
+     "t": "items",
+     "title": null,
+     "items": [
+      [
+       "https://g.nexonstatic.com/media/ejebosbz/sky-snowboard.png",
+       "Sky Snowboard",
+       "לתמיד"
+      ],
+      [
+       "https://g.nexonstatic.com/media/clfpxfag/aqua-snowboard.png",
+       "Aqua Snowboard",
+       "רמה `12`, לתמיד"
+      ],
+      [
+       "https://g.nexonstatic.com/media/4f5nxfka/silver-snowboard.png",
+       "Silver Snowboard",
+       "רמה `24`, לתמיד"
+      ],
+      [
+       "https://g.nexonstatic.com/media/4zef2x3s/hot-chocolate.png",
+       "Hot Chocolate",
+       "מחזיר `100` HP"
+      ],
+      [
+       "https://g.nexonstatic.com/media/zkvpna2s/hot-coffee.png",
+       "Hot Coffee",
+       "מחזיר `100` MP"
+      ],
+      [
+       "https://g.nexonstatic.com/media/nleki3tp/amazing-hot-chocolate.png",
+       "Amazing Hot Chocolate",
+       "מחזיר `200` HP ו-MP"
+      ],
+      [
+       "https://g.nexonstatic.com/media/k4vgpt5v/roasted-chestnut.png",
+       "Roasted Chestnut",
+       "`+15` התקפה"
+      ],
+      [
+       "https://g.nexonstatic.com/media/g52p1a4m/roasted-sweet-potato.png",
+       "Roasted Sweet Potato",
+       "`+15` קסם"
+      ],
+      [
+       "https://g.nexonstatic.com/media/au3nrs5o/alaskan-ice-candy.png",
+       "Alaskan Ice Candy",
+       "`+50` הגנה"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "הבאפים של האוכל נמשכים `10` דקות."
+    }
+   ],
+   "sub": "Winter Box",
+   "when": [
+    "2027-01-06T00:00Z",
+    "2027-01-19T23:59Z"
+   ],
+   "thumb": "https://g.nexonstatic.com/media/xjxm4s43/winter-box.png",
+   "lead": "סנובורדים וחטיפי חורף",
+   "now": true
+  }
+ ],
+ "cat": "game",
+ "id": 49578,
+ "url": "https://www.nexon.com/maplestory/news/update/49578",
+ "full": {
+  "img/post/1iobzjov-lith-harbor-guild-registry.webp": "https://g.nexonstatic.com/media/1iobzjov/lith-harbor-guild-registry.png",
+  "img/post/pj4pfwaq-moss-firefly.webp": "https://g.nexonstatic.com/media/pj4pfwaq/moss-firefly.png",
+  "img/post/ls5otuht-maplemastree.webp": "https://g.nexonstatic.com/media/ls5otuht/maplemastree.png"
+ },
+ "cover": "https://g.nexonstatic.com/media/2imfksls/v3patchnotes-540x304.jpg"
+}

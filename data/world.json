@@ -1,0 +1,3049 @@
+{
+ "maps": {
+  "Mushroom Town - West Entrance": {
+   "id": "1",
+   "street": "Maple Road",
+   "mobs": []
+  },
+  "Mushroom Town": {
+   "id": "10",
+   "street": "Maple Road",
+   "mobs": []
+  },
+  "Mushroom Town Townstreet": {
+   "id": "21",
+   "street": "Maple Road",
+   "mobs": []
+  },
+  "East Entrance to Mushroom Town": {
+   "id": "30",
+   "street": "Maple Road",
+   "mobs": [
+    "Tutorial Jr. Sentinel"
+   ]
+  },
+  "Snail Hunting Ground I": {
+   "id": "40",
+   "street": "Maple Road",
+   "mobs": [
+    "Snail"
+   ]
+  },
+  "Snail Hunting Ground II": {
+   "id": "41",
+   "street": "Maple Road",
+   "mobs": [
+    "Snail",
+    "Blue Snail"
+   ]
+  },
+  "Snail Hunting Ground III": {
+   "id": "42",
+   "street": "Maple Road",
+   "mobs": [
+    "Blue Snail",
+    "Snail"
+   ]
+  },
+  "A Split Road": {
+   "id": "50",
+   "street": "Maple Road",
+   "mobs": [
+    "Blue Snail",
+    "Shroom",
+    "Red Snail"
+   ]
+  },
+  "Southperry": {
+   "id": "60",
+   "street": "Maple Road",
+   "mobs": []
+  },
+  "The Field West of Amherst": {
+   "id": "1000",
+   "street": "Rainbow Street",
+   "mobs": [
+    "Red Snail",
+    "Shroom",
+    "Blue Snail"
+   ]
+  },
+  "In a Small Forest": {
+   "id": "1001",
+   "street": "Rainbow Street",
+   "mobs": [
+    "Shroom",
+    "Snail",
+    "Blue Snail",
+    "Red Snail"
+   ]
+  },
+  "Dangerous Forest": {
+   "id": "1002",
+   "street": "Rainbow Street",
+   "mobs": [
+    "Snail",
+    "Orange Mushroom",
+    "Red Snail"
+   ]
+  },
+  "Mushroom Garden": {
+   "id": "1003",
+   "street": "Rainbow Street",
+   "mobs": [
+    "Shroom",
+    "Snail",
+    "Orange Mushroom"
+   ]
+  },
+  "Snail Garden": {
+   "id": "1004",
+   "street": "Rainbow Street",
+   "mobs": [
+    "Blue Snail",
+    "Red Snail",
+    "Snail"
+   ]
+  },
+  "Hunting Ground Middle of the Forest I": {
+   "id": "1005",
+   "street": "Rainbow Street",
+   "mobs": [
+    "Snail",
+    "Blue Snail",
+    "Shroom",
+    "Red Snail"
+   ]
+  },
+  "Hunting Ground Middle of the Forest II": {
+   "id": "1006",
+   "street": "Rainbow Street",
+   "mobs": [
+    "Blue Snail",
+    "Snail",
+    "Shroom",
+    "Orange Mushroom",
+    "Red Snail"
+   ]
+  },
+  "Amherst": {
+   "id": "1010",
+   "street": "Rainbow Street",
+   "mobs": []
+  },
+  "Amherst Townstreet": {
+   "id": "1012",
+   "street": "Rainbow Street",
+   "mobs": []
+  },
+  "Snail Field of Flowers": {
+   "id": "1014",
+   "street": "Rainbow Street",
+   "mobs": [
+    "Red Snail",
+    "Blue Snail",
+    "Orange Mushroom",
+    "Snail"
+   ]
+  },
+  "The Field East of Amherst": {
+   "id": "1020",
+   "street": "Rainbow Street",
+   "mobs": [
+    "Orange Mushroom",
+    "Red Snail",
+    "Blue Snail"
+   ]
+  },
+  "Tomato Field": {
+   "id": "1021",
+   "street": "Rainbow Street",
+   "mobs": [
+    "Snail",
+    "Blue Snail",
+    "Orange Mushroom",
+    "Red Snail"
+   ]
+  },
+  "Lith Harbor": {
+   "id": "10000000",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Lith Harbor Armor Shop": {
+   "id": "10000001",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Lith Harbor Department Store": {
+   "id": "10000002",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Lith Harbor Weapon Shop": {
+   "id": "10000003",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Guild Headquarters <Harbor Registry Office>": {
+   "id": "10000004",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Right Around Lith Harbor": {
+   "id": "10000010",
+   "street": "Victoria Road",
+   "mobs": [
+    "Blue Snail",
+    "Red Snail",
+    "Slime"
+   ]
+  },
+  "Thicket Around the Beach I": {
+   "id": "10000011",
+   "street": "Victoria Road",
+   "mobs": [
+    "Snail",
+    "Red Snail",
+    "Blue Snail",
+    "Slime",
+    "Stump"
+   ]
+  },
+  "Thicket Around the Beach II": {
+   "id": "10000012",
+   "street": "Victoria Road",
+   "mobs": [
+    "Pig",
+    "Slime",
+    "Orange Mushroom",
+    "Snail"
+   ]
+  },
+  "Thicket Around the Beach III": {
+   "id": "10000013",
+   "street": "Victoria Road",
+   "mobs": [
+    "Snail",
+    "Stump",
+    "Orange Mushroom"
+   ]
+  },
+  "3-Way Road-Split": {
+   "id": "10000020",
+   "street": "Victoria Road",
+   "mobs": [
+    "Slime",
+    "Blue Snail",
+    "Red Snail",
+    "Orange Mushroom"
+   ]
+  },
+  "The Pig Beach": {
+   "id": "10000021",
+   "street": "Hidden Street",
+   "mobs": [
+    "Pig",
+    "Ribbon Pig",
+    "Red Snail"
+   ]
+  },
+  "Beach Hunting Ground": {
+   "id": "10000022",
+   "street": "Hidden Street",
+   "mobs": [
+    "Blue Snail",
+    "Slime",
+    "Ribbon Pig"
+   ]
+  },
+  "Henesys": {
+   "id": "10001000",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Henesys Townstreet": {
+   "id": "10001001",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "An Empty House": {
+   "id": "10001002",
+   "street": "Hidden Street",
+   "mobs": [
+    "Orange Mushroom"
+   ]
+  },
+  "Pig Park": {
+   "id": "10001003",
+   "street": "Hidden Street",
+   "mobs": [
+    "Iron Hog"
+   ]
+  },
+  "Pig Park II": {
+   "id": "10001004",
+   "street": "Hidden Street",
+   "mobs": [
+    "Iron Hog"
+   ]
+  },
+  "Someone Else's House": {
+   "id": "10001005",
+   "street": "Hidden Street",
+   "mobs": [
+    "Iron Hog"
+   ]
+  },
+  "The Resting Spot, Pig Park": {
+   "id": "10001006",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Henesys Town Hall": {
+   "id": "10001007",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Yellow Mushroom House": {
+   "id": "10001008",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Henesys Hunting Ground I": {
+   "id": "10001010",
+   "street": "Victoria Road",
+   "mobs": [
+    "Shroom",
+    "Red Snail",
+    "Orange Mushroom",
+    "Slime",
+    "Green Mushroom"
+   ]
+  },
+  "Henesys Hunting Ground II": {
+   "id": "10001011",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stump",
+    "Orange Mushroom",
+    "Slime",
+    "Red Snail",
+    "Shroom"
+   ]
+  },
+  "Henesys Hunting Ground III": {
+   "id": "10001012",
+   "street": "Victoria Road",
+   "mobs": [
+    "Slime",
+    "Green Mushroom",
+    "Orange Mushroom",
+    "Stump"
+   ]
+  },
+  "A Hill West of Henesys": {
+   "id": "10001020",
+   "street": "Victoria Road",
+   "mobs": [
+    "Pig",
+    "Stump",
+    "Ribbon Pig"
+   ]
+  },
+  "Forest West of Henesys": {
+   "id": "10001030",
+   "street": "Victoria Road",
+   "mobs": [
+    "Blue Snail",
+    "Snail",
+    "Red Snail",
+    "Slime"
+   ]
+  },
+  "Henesys Market": {
+   "id": "10001040",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Henesys Weapon Store": {
+   "id": "10001041",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Henesys Department Store": {
+   "id": "10001042",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Henesys Plastic Surgery": {
+   "id": "10001043",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Henesys Hair Salon": {
+   "id": "10001044",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Henesys Skin-Care": {
+   "id": "10001045",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Henesys Park": {
+   "id": "10001050",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Bowman Instructional School": {
+   "id": "10001051",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Pet-Walking Road": {
+   "id": "10001052",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "The Hill East of Henesys": {
+   "id": "10001060",
+   "street": "Victoria Road",
+   "mobs": [
+    "Shroom",
+    "Slime",
+    "Red Snail"
+   ]
+  },
+  "The Rain-Forest East of Henesys": {
+   "id": "10001070",
+   "street": "Victoria Road",
+   "mobs": [
+    "Pig",
+    "Ribbon Pig"
+   ]
+  },
+  "The Forest East of Henesys": {
+   "id": "10001080",
+   "street": "Victoria Road",
+   "mobs": [
+    "Pig",
+    "Ribbon Pig"
+   ]
+  },
+  "The Blue Mushroom Forest": {
+   "id": "10001081",
+   "street": "Hidden Street",
+   "mobs": [
+    "Blue Mushroom",
+    "Slime",
+    "Blue Snail"
+   ]
+  },
+  "Utah's Pig Farm": {
+   "id": "10001082",
+   "street": "Hidden Street",
+   "mobs": [
+    "Super Ribbon Pig"
+   ]
+  },
+  "The Road to the Dungeon": {
+   "id": "10001090",
+   "street": "Warning Street",
+   "mobs": [
+    "Blue Mushroom",
+    "Shroom",
+    "Ribbon Pig",
+    "Slime"
+   ]
+  },
+  "Henesys Dungeon Entrance": {
+   "id": "10001100",
+   "street": "Warning Street",
+   "mobs": [
+    "Slime",
+    "Green Mushroom",
+    "Blue Mushroom"
+   ]
+  },
+  "The Breathing Rock": {
+   "id": "10001101",
+   "street": "Hidden Street",
+   "mobs": [
+    "Stone Golem",
+    "Lupin",
+    "Blue Mushroom"
+   ]
+  },
+  "The Entrance of Golem's Temple": {
+   "id": "10001102",
+   "street": "Victoria Road",
+   "mobs": [
+    "Blue Mushroom",
+    "Stone Golem"
+   ]
+  },
+  "Golem's Temple I": {
+   "id": "10001103",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stone Golem",
+    "Blue Mushroom",
+    "Lupin"
+   ]
+  },
+  "Golem's Temple II": {
+   "id": "10001104",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stone Golem",
+    "Blue Mushroom",
+    "Lupin"
+   ]
+  },
+  "Golem's Temple III": {
+   "id": "10001105",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stone Golem",
+    "Lupin",
+    "Blue Mushroom"
+   ]
+  },
+  "Golem's Temple IV": {
+   "id": "10001106",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stone Golem",
+    "Blue Mushroom"
+   ]
+  },
+  "Ellinia": {
+   "id": "10002000",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Ellinia Weapon Store": {
+   "id": "10002001",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Ellinia Department Store": {
+   "id": "10002002",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Magic Library": {
+   "id": "10002003",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Marr's Forest": {
+   "id": "10002004",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Circulation Desk": {
+   "id": "10002005",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Field South of Ellinia": {
+   "id": "10002010",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stump",
+    "Slime",
+    "Dark Stump",
+    "Green Mushroom"
+   ]
+  },
+  "The Forest of Wisdom": {
+   "id": "10002020",
+   "street": "Victoria Road",
+   "mobs": [
+    "Green Mushroom",
+    "Slime"
+   ]
+  },
+  "Monkey Forest I": {
+   "id": "10002021",
+   "street": "Hidden Street",
+   "mobs": [
+    "Lupin",
+    "Green Mushroom"
+   ]
+  },
+  "Tree Dungeon, Monkey Forest I": {
+   "id": "10002022",
+   "street": "Victoria Road",
+   "mobs": [
+    "Zombie Lupin",
+    "Curse Eye"
+   ]
+  },
+  "Monkey Forest II": {
+   "id": "10002023",
+   "street": "Victoria Road",
+   "mobs": [
+    "Zombie Lupin",
+    "Lupin"
+   ]
+  },
+  "Tree Dungeon, Monkey Forest II": {
+   "id": "10002024",
+   "street": "Hidden Street",
+   "mobs": [
+    "Zombie Lupin",
+    "Curse Eye"
+   ]
+  },
+  "The Forest of Evil I": {
+   "id": "10002025",
+   "street": "Hidden Street",
+   "mobs": [
+    "Malady",
+    "Zombie Lupin"
+   ]
+  },
+  "The Forest of Evil II": {
+   "id": "10002026",
+   "street": "Hidden Street",
+   "mobs": [
+    "Malady",
+    "Zombie Lupin"
+   ]
+  },
+  "Downstairs at the Forest": {
+   "id": "10002027",
+   "street": "Hidden Street",
+   "mobs": [
+    "Horny Mushroom",
+    "Green Mushroom",
+    "Slime"
+   ]
+  },
+  "The Forest South of Ellinia": {
+   "id": "10002030",
+   "street": "Victoria Road",
+   "mobs": [
+    "Slime",
+    "Stump",
+    "Snail"
+   ]
+  },
+  "Dungeon, Southern Forest I": {
+   "id": "10002031",
+   "street": "Victoria Road",
+   "mobs": [
+    "Slime"
+   ]
+  },
+  "Dungeon, Southern Forest II": {
+   "id": "10002032",
+   "street": "Victoria Road",
+   "mobs": [
+    "Green Mushroom",
+    "Slime"
+   ]
+  },
+  "Dungeon, Southern Forest III": {
+   "id": "10002033",
+   "street": "Victoria Road",
+   "mobs": [
+    "Green Mushroom",
+    "Slime"
+   ]
+  },
+  "Dungeon, Southern Forest IV": {
+   "id": "10002034",
+   "street": "Victoria Road",
+   "mobs": [
+    "Horny Mushroom",
+    "Green Mushroom"
+   ]
+  },
+  "The Forest of Patience <Step 1>": {
+   "id": "10002040",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Forest of Patience <Step 2>": {
+   "id": "10002041",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Forest of Patience <Step 3>": {
+   "id": "10002042",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Forest of Patience <Step 4>": {
+   "id": "10002043",
+   "street": "Hidden Street",
+   "mobs": [
+    "Super Jr. Necki"
+   ]
+  },
+  "The Forest of Patience <Step 5>": {
+   "id": "10002044",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Field Up North of Ellinia": {
+   "id": "10002050",
+   "street": "Victoria Road",
+   "mobs": [
+    "Slime",
+    "Stump",
+    "Snail"
+   ]
+  },
+  "The Tree That Grew I": {
+   "id": "10002060",
+   "street": "Victoria Road",
+   "mobs": [
+    "Slime",
+    "Dark Stump",
+    "Stump"
+   ]
+  },
+  "The Tree That Grew II": {
+   "id": "10002061",
+   "street": "Victoria Road",
+   "mobs": [
+    "Slime",
+    "Stump",
+    "Dark Stump"
+   ]
+  },
+  "The Tree That Grew III": {
+   "id": "10002062",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stump",
+    "Dark Stump",
+    "Green Mushroom"
+   ]
+  },
+  "The Forest North of Ellinia": {
+   "id": "10002070",
+   "street": "Victoria Road",
+   "mobs": [
+    "Slime",
+    "Stump",
+    "Axe Stump",
+    "Snail"
+   ]
+  },
+  "The Tree Tunnel At the Forest Up North": {
+   "id": "10002071",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Tree Dungeon, Forest Up North I": {
+   "id": "10002072",
+   "street": "Victoria Road",
+   "mobs": [
+    "Slime",
+    "Horny Mushroom"
+   ]
+  },
+  "Tree Dungeon, Forest Up North II": {
+   "id": "10002073",
+   "street": "Victoria Road",
+   "mobs": [
+    "Horny Mushroom",
+    "Green Mushroom"
+   ]
+  },
+  "Tree Dungeon, Forest Up North III": {
+   "id": "10002074",
+   "street": "Victoria Road",
+   "mobs": [
+    "Horny Mushroom",
+    "Green Mushroom",
+    "Slime"
+   ]
+  },
+  "Tree Dungeon, Forest Up North IV": {
+   "id": "10002075",
+   "street": "Victoria Road",
+   "mobs": [
+    "Green Mushroom",
+    "Slime"
+   ]
+  },
+  "Tree Dungeon, Forest Up North V": {
+   "id": "10002076",
+   "street": "Victoria Road",
+   "mobs": [
+    "Horny Mushroom",
+    "Slime",
+    "Green Mushroom"
+   ]
+  },
+  "Tree Dungeon, Forest Up North VI": {
+   "id": "10002080",
+   "street": "Victoria Road",
+   "mobs": [
+    "Curse Eye"
+   ]
+  },
+  "Tree Dungeon, Forest Up North VII": {
+   "id": "10002081",
+   "street": "Victoria Road",
+   "mobs": [
+    "Curse Eye",
+    "Cold Eye"
+   ]
+  },
+  "Tree Dungeon, Forest Up North VIII": {
+   "id": "10002082",
+   "street": "Victoria Road",
+   "mobs": [
+    "Curse Eye"
+   ]
+  },
+  "Tree Dungeon, Forest Up North IX": {
+   "id": "10002083",
+   "street": "Victoria Road",
+   "mobs": [
+    "Curse Eye"
+   ]
+  },
+  "Ellinia Station": {
+   "id": "10002090",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Before Takeoff <To Orbis>": {
+   "id": "10002091",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Kerning City": {
+   "id": "10003000",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Kerning City Self-Defence Item Store": {
+   "id": "10003001",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Kerning City Pharmacy": {
+   "id": "10003002",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Thieves' Hideout": {
+   "id": "10003003",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Niora Hospital": {
+   "id": "10003004",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Kerning City Hair Salon": {
+   "id": "10003005",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Kerning City Repair Shop": {
+   "id": "10003006",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Kerning City Civic Center": {
+   "id": "10003007",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Backalley Semi-Basement": {
+   "id": "10003008",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Kerning City Construction Site": {
+   "id": "10003010",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stump",
+    "Octopus",
+    "Orange Mushroom",
+    "Blue Snail"
+   ]
+  },
+  "Caution Falling Down": {
+   "id": "10003011",
+   "street": "Hidden Street",
+   "mobs": [
+    "Octopus",
+    "Orange Mushroom",
+    "Blue Mushroom"
+   ]
+  },
+  "L Forest I": {
+   "id": "10003020",
+   "street": "Victoria Road",
+   "mobs": [
+    "Ribbon Pig",
+    "Pig",
+    "Shroom"
+   ]
+  },
+  "L Forest II": {
+   "id": "10003030",
+   "street": "Victoria Road",
+   "mobs": [
+    "Ribbon Pig",
+    "Pig",
+    "Shroom"
+   ]
+  },
+  "L Forest III": {
+   "id": "10003040",
+   "street": "Victoria Road",
+   "mobs": [
+    "Slime",
+    "Red Snail",
+    "Green Mushroom"
+   ]
+  },
+  "Kerning City Middle Forest I": {
+   "id": "10003050",
+   "street": "Victoria Road",
+   "mobs": [
+    "Blue Snail",
+    "Slime",
+    "Red Snail",
+    "Orange Mushroom"
+   ]
+  },
+  "Kerning City Middle Forest II": {
+   "id": "10003051",
+   "street": "Victoria Road",
+   "mobs": [
+    "Slime",
+    "Blue Snail",
+    "Orange Mushroom",
+    "Red Snail"
+   ]
+  },
+  "Kerning City Middle Forest III": {
+   "id": "10003052",
+   "street": "Victoria Road",
+   "mobs": [
+    "Slime",
+    "Orange Mushroom",
+    "Red Snail",
+    "Blue Snail"
+   ]
+  },
+  "Subway Ticketing Booth": {
+   "id": "10003060",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Line 1 <Area 1>": {
+   "id": "10003061",
+   "street": "Kerning City Subway",
+   "mobs": [
+    "Bubbling"
+   ]
+  },
+  "Transfer Area": {
+   "id": "10003062",
+   "street": "Kerning City Subway",
+   "mobs": [
+    "Stirge"
+   ]
+  },
+  "Line 1 <Area 2>": {
+   "id": "10003063",
+   "street": "Kerning City Subway",
+   "mobs": [
+    "Jr. Wraith",
+    "Stirge"
+   ]
+  },
+  "Line 1 <Area 3>": {
+   "id": "10003064",
+   "street": "Kerning City Subway",
+   "mobs": [
+    "Wraith",
+    "Jr. Wraith",
+    "Stirge"
+   ]
+  },
+  "Line 1 <Area 4>": {
+   "id": "10003065",
+   "street": "Kerning City Subway",
+   "mobs": [
+    "Wraith"
+   ]
+  },
+  "Line 2 <Area 1>": {
+   "id": "10003066",
+   "street": "Kerning City Subway",
+   "mobs": [
+    "Jr. Wraith",
+    "Jr. Necki"
+   ]
+  },
+  "Line 2 <Area 2>": {
+   "id": "10003067",
+   "street": "Kerning City Subway",
+   "mobs": [
+    "Wraith",
+    "Jr. Wraith",
+    "Jr. Necki"
+   ]
+  },
+  "Line 2 <Area 3>": {
+   "id": "10003068",
+   "street": "Kerning City Subway",
+   "mobs": [
+    "Wraith"
+   ]
+  },
+  "Sunset Sky": {
+   "id": "10003070",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stump",
+    "Orange Mushroom",
+    "Blue Snail",
+    "Green Mushroom",
+    "Dark Stump"
+   ]
+  },
+  "Construction Site North of Kerning City": {
+   "id": "10003080",
+   "street": "Victoria Road",
+   "mobs": [
+    "Red Snail",
+    "Dark Stump",
+    "Orange Mushroom",
+    "Octopus"
+   ]
+  },
+  "Northern Top of Construction Site": {
+   "id": "10003081",
+   "street": "Hidden Street",
+   "mobs": [
+    "Octopus",
+    "Orange Mushroom",
+    "Blue Mushroom"
+   ]
+  },
+  "The Swamp of Despair I": {
+   "id": "10003090",
+   "street": "Warning Street",
+   "mobs": [
+    "Ligator",
+    "Jr. Necki",
+    "Slime"
+   ]
+  },
+  "The Swamp of Despair II": {
+   "id": "10003091",
+   "street": "Warning Street",
+   "mobs": [
+    "Ligator",
+    "Horny Mushroom",
+    "Jr. Necki"
+   ]
+  },
+  "The Swamp of Despair III": {
+   "id": "10003092",
+   "street": "Warning Street",
+   "mobs": [
+    "Ligator",
+    "Jr. Necki",
+    "Slime"
+   ]
+  },
+  "Dangerous Croko I": {
+   "id": "10003093",
+   "street": "Warning Street",
+   "mobs": [
+    "Croco",
+    "Ligator",
+    "Jr. Necki"
+   ]
+  },
+  "Dangerous Croko II": {
+   "id": "10003094",
+   "street": "Warning Street",
+   "mobs": [
+    "Croco",
+    "Jr. Necki"
+   ]
+  },
+  "Monkey Swamp I": {
+   "id": "10003095",
+   "street": "Hidden Street",
+   "mobs": [
+    "Lupin"
+   ]
+  },
+  "Monkey Swamp II": {
+   "id": "10003096",
+   "street": "Hidden Street",
+   "mobs": [
+    "Zombie Lupin",
+    "Lupin"
+   ]
+  },
+  "Monkey Swamp III": {
+   "id": "10003097",
+   "street": "Hidden Street",
+   "mobs": [
+    "Zombie Lupin",
+    "Jr. Necki"
+   ]
+  },
+  "The Hermit's Cabin": {
+   "id": "10003098",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "B1 <Area 1>": {
+   "id": "10003100",
+   "street": "Line 3 Construction Site",
+   "mobs": [
+    "Super Jr. Necki"
+   ]
+  },
+  "B1 <Area 2>": {
+   "id": "10003101",
+   "street": "Line 3 Construction Site",
+   "mobs": [
+    "Super Stirge"
+   ]
+  },
+  "B1 <Subway Depot>": {
+   "id": "10003102",
+   "street": "Line 3 Construction Site",
+   "mobs": [
+    "Bubbling"
+   ]
+  },
+  "B2 <Area 1>": {
+   "id": "10003103",
+   "street": "Line 3 Construction Site",
+   "mobs": []
+  },
+  "B2 <Area 2>": {
+   "id": "10003104",
+   "street": "Line 3 Construction Site",
+   "mobs": []
+  },
+  "B2 <Subway Depot>": {
+   "id": "10003105",
+   "street": "Line 3 Construction Site",
+   "mobs": [
+    "Jr. Wraith"
+   ]
+  },
+  "B3 <Area 1>": {
+   "id": "10003106",
+   "street": "Line 3 Construction Site",
+   "mobs": [
+    "Super Stirge"
+   ]
+  },
+  "B3 <Area 2>": {
+   "id": "10003107",
+   "street": "Line 3 Construction Site",
+   "mobs": []
+  },
+  "B3 <Area 3>": {
+   "id": "10003108",
+   "street": "Line 3 Construction Site",
+   "mobs": []
+  },
+  "B3 <Subway Depot>": {
+   "id": "10003109",
+   "street": "Line 3 Construction Site",
+   "mobs": [
+    "Wraith"
+   ]
+  },
+  "The Murky Swamp I": {
+   "id": "10003110",
+   "street": "Hidden Street",
+   "mobs": [
+    "Ligator",
+    "Jr. Necki"
+   ]
+  },
+  "The Murky Swamp II": {
+   "id": "10003111",
+   "street": "Hidden Street",
+   "mobs": [
+    "Ligator",
+    "Jr. Necki"
+   ]
+  },
+  "Perion": {
+   "id": "10004000",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Perion Weapon Store": {
+   "id": "10004001",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Perion Department Store": {
+   "id": "10004002",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Warriors' Sanctuary": {
+   "id": "10004003",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "West Street Corner of Perion": {
+   "id": "10004010",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stump",
+    "Dark Stump",
+    "Blue Snail"
+   ]
+  },
+  "West Rocky Mountain I": {
+   "id": "10004020",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stump",
+    "Red Snail"
+   ]
+  },
+  "West Rocky Mountain II": {
+   "id": "10004021",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stump",
+    "Red Snail",
+    "Dark Stump",
+    "Axe Stump"
+   ]
+  },
+  "West Rocky Mountain III": {
+   "id": "10004022",
+   "street": "Victoria Road",
+   "mobs": [
+    "Green Mushroom",
+    "Stump",
+    "Red Snail",
+    "Dark Axe Stump"
+   ]
+  },
+  "West Rocky Mountain IV": {
+   "id": "10004023",
+   "street": "Victoria Road",
+   "mobs": [
+    "Wild Boar",
+    "Dark Axe Stump"
+   ]
+  },
+  "West Domain of Perion": {
+   "id": "10004030",
+   "street": "Victoria Road",
+   "mobs": [
+    "Dark Stump",
+    "Stump",
+    "Green Mushroom",
+    "Blue Snail"
+   ]
+  },
+  "Perion Street Corner": {
+   "id": "10004040",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stump",
+    "Dark Stump",
+    "Red Snail",
+    "Snail"
+   ]
+  },
+  "Land of Wild Boar": {
+   "id": "10004041",
+   "street": "Hidden Street",
+   "mobs": [
+    "Wild Boar",
+    "Dark Axe Stump"
+   ]
+  },
+  "Over the Wall": {
+   "id": "10004042",
+   "street": "Hidden Street",
+   "mobs": [
+    "Axe Stump",
+    "Dark Axe Stump",
+    "Stump",
+    "Dark Stump"
+   ]
+  },
+  "East Rocky Mountain I": {
+   "id": "10004050",
+   "street": "Victoria Road",
+   "mobs": [
+    "Red Snail",
+    "Stump",
+    "Dark Stump",
+    "Blue Snail"
+   ]
+  },
+  "East Rocky Mountain II": {
+   "id": "10004051",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stump",
+    "Axe Stump",
+    "Red Snail"
+   ]
+  },
+  "East Rocky Mountain III": {
+   "id": "10004052",
+   "street": "Victoria Road",
+   "mobs": [
+    "Dark Stump",
+    "Axe Stump",
+    "Stump",
+    "Red Snail"
+   ]
+  },
+  "East Rocky Mountain IV": {
+   "id": "10004053",
+   "street": "Victoria Road",
+   "mobs": [
+    "Dark Axe Stump",
+    "Dark Stump",
+    "Snail"
+   ]
+  },
+  "East Rocky Mountain V": {
+   "id": "10004054",
+   "street": "Victoria Road",
+   "mobs": [
+    "Dark Axe Stump",
+    "Dark Stump"
+   ]
+  },
+  "East Rocky Mountain VI": {
+   "id": "10004055",
+   "street": "Victoria Road",
+   "mobs": [
+    "Dark Axe Stump",
+    "Fire Boar"
+   ]
+  },
+  "East Rocky Mountain VII": {
+   "id": "10004056",
+   "street": "Victoria Road",
+   "mobs": [
+    "Copper Drake",
+    "Fire Boar",
+    "Dark Axe Stump"
+   ]
+  },
+  "Parched Land": {
+   "id": "10004057",
+   "street": "Victoria Road",
+   "mobs": [
+    "Axe Stump",
+    "Dark Axe Stump"
+   ]
+  },
+  "Rocky Road I": {
+   "id": "10004060",
+   "street": "Victoria Road",
+   "mobs": [
+    "Stump",
+    "Red Snail",
+    "Snail",
+    "Green Mushroom"
+   ]
+  },
+  "Rocky Road II": {
+   "id": "10004070",
+   "street": "Victoria Road",
+   "mobs": [
+    "Snail",
+    "Stump",
+    "Dark Axe Stump",
+    "Axe Stump",
+    "Dark Stump"
+   ]
+  },
+  "Rocky Road III": {
+   "id": "10004080",
+   "street": "Victoria Road",
+   "mobs": [
+    "Dark Axe Stump",
+    "Red Snail",
+    "Wild Boar"
+   ]
+  },
+  "East Domain of Perion": {
+   "id": "10004090",
+   "street": "Victoria Road",
+   "mobs": [
+    "Blue Snail",
+    "Green Mushroom",
+    "Dark Axe Stump",
+    "Dark Stump"
+   ]
+  },
+  "The Land of Wild Boar II": {
+   "id": "10004091",
+   "street": "Hidden Street",
+   "mobs": [
+    "Wild Boar",
+    "Axe Stump"
+   ]
+  },
+  "Deep Valley I": {
+   "id": "10004100",
+   "street": "Warning Street",
+   "mobs": [
+    "Red Snail",
+    "Dark Axe Stump",
+    "Dark Stump",
+    "Wild Boar"
+   ]
+  },
+  "Dangerous Valley": {
+   "id": "10004101",
+   "street": "Hidden Street",
+   "mobs": [
+    "Fire Boar",
+    "Copper Drake"
+   ]
+  },
+  "Dangerous Valley II": {
+   "id": "10004102",
+   "street": "Hidden Street",
+   "mobs": [
+    "Red Drake",
+    "Fire Boar"
+   ]
+  },
+  "Deep Valley II": {
+   "id": "10004110",
+   "street": "Warning Street",
+   "mobs": [
+    "Axe Stump",
+    "Fire Boar",
+    "Wild Boar",
+    "Dark Axe Stump",
+    "Dark Stump"
+   ]
+  },
+  "The Burnt Land I": {
+   "id": "10004111",
+   "street": "Warning Street",
+   "mobs": [
+    "Fire Boar",
+    "Dark Axe Stump"
+   ]
+  },
+  "The Burnt Land II": {
+   "id": "10004112",
+   "street": "Warning Street",
+   "mobs": [
+    "Fire Boar",
+    "Dark Axe Stump"
+   ]
+  },
+  "The Burnt Land III": {
+   "id": "10004113",
+   "street": "Warning Street",
+   "mobs": [
+    "Fire Boar",
+    "Dark Axe Stump"
+   ]
+  },
+  "The Burnt Land IV": {
+   "id": "10004114",
+   "street": "Warning Street",
+   "mobs": [
+    "Fire Boar",
+    "Lupin",
+    "Dark Axe Stump"
+   ]
+  },
+  "The Burnt Land V": {
+   "id": "10004115",
+   "street": "Warning Street",
+   "mobs": [
+    "Fire Boar",
+    "Lupin",
+    "Dark Axe Stump"
+   ]
+  },
+  "Deep Valley III": {
+   "id": "10004120",
+   "street": "Warning Street",
+   "mobs": [
+    "Axe Stump",
+    "Dark Axe Stump",
+    "Dark Stump",
+    "Fire Boar",
+    "Wild Boar"
+   ]
+  },
+  "Perion Dungeon Entrance": {
+   "id": "10004121",
+   "street": "Warning Street",
+   "mobs": [
+    "Dark Axe Stump",
+    "Wild Boar",
+    "Dark Stump",
+    "Fire Boar"
+   ]
+  },
+  "Excavation Site I": {
+   "id": "10004130",
+   "street": "Victoria Road",
+   "mobs": [
+    "Ghost Stump",
+    "Wooden Mask"
+   ]
+  },
+  "Excavation Site II": {
+   "id": "10004131",
+   "street": "Victoria Road",
+   "mobs": [
+    "Wooden Mask",
+    "Rocky Mask",
+    "Ghost Stump"
+   ]
+  },
+  "Excavation Site III": {
+   "id": "10004132",
+   "street": "Victoria Road",
+   "mobs": [
+    "Rocky Mask",
+    "Wooden Mask"
+   ]
+  },
+  "Excavation Site <Camp>": {
+   "id": "10004133",
+   "street": "Victoria Road",
+   "mobs": []
+  },
+  "Remains <Tomb> I": {
+   "id": "10004134",
+   "street": "Victoria Road",
+   "mobs": [
+    "Skeledog",
+    "Mummydog"
+   ]
+  },
+  "Remains <Tomb> II": {
+   "id": "10004135",
+   "street": "Victoria Road",
+   "mobs": [
+    "Skeledog",
+    "Mummydog"
+   ]
+  },
+  "Remains <Tomb> III": {
+   "id": "10004136",
+   "street": "Victoria Road",
+   "mobs": [
+    "Mummydog",
+    "Skeledog"
+   ]
+  },
+  "Remains <Tomb> IV": {
+   "id": "10004137",
+   "street": "Victoria Road",
+   "mobs": [
+    "Officer Skeleton",
+    "Commander Skeleton"
+   ]
+  },
+  "Remains <Cliff>": {
+   "id": "10004138",
+   "street": "Victoria Road",
+   "mobs": [
+    "Commander Skeleton",
+    "Officer Skeleton"
+   ]
+  },
+  "Camp 1": {
+   "id": "10004140",
+   "street": "Victoria Road",
+   "mobs": [
+    "Skeleton Soldier",
+    "Officer Skeleton"
+   ]
+  },
+  "Camp 2": {
+   "id": "10004141",
+   "street": "Victoria Road",
+   "mobs": [
+    "Skeleton Soldier",
+    "Officer Skeleton"
+   ]
+  },
+  "Camp 3": {
+   "id": "10004142",
+   "street": "Victoria Road",
+   "mobs": [
+    "Officer Skeleton",
+    "Skeleton Soldier"
+   ]
+  },
+  "Sleepywood": {
+   "id": "10005000",
+   "street": "Dungeon",
+   "mobs": []
+  },
+  "Sleepywood Hotel": {
+   "id": "10005001",
+   "street": "Dungeon",
+   "mobs": []
+  },
+  "Regular Sauna": {
+   "id": "10005002",
+   "street": "Dungeon",
+   "mobs": []
+  },
+  "VIP Sauna": {
+   "id": "10005003",
+   "street": "Dungeon",
+   "mobs": []
+  },
+  "Swampy Land in a Deep Forest": {
+   "id": "10005010",
+   "street": "Dungeon",
+   "mobs": [
+    "Slime",
+    "Green Mushroom",
+    "Horny Mushroom"
+   ]
+  },
+  "Hunting Ground in the Deep Forest I": {
+   "id": "10005011",
+   "street": "Dungeon",
+   "mobs": [
+    "Curse Eye",
+    "Jr. Necki",
+    "Slime"
+   ]
+  },
+  "Hunting Ground in the Deep Forest II": {
+   "id": "10005012",
+   "street": "Dungeon",
+   "mobs": [
+    "Curse Eye",
+    "Horny Mushroom",
+    "Lupin"
+   ]
+  },
+  "Deep Forest": {
+   "id": "10005020",
+   "street": "Dungeon",
+   "mobs": [
+    "Slime",
+    "Green Mushroom",
+    "Snail",
+    "Horny Mushroom"
+   ]
+  },
+  "Damp Tree-Forest": {
+   "id": "10005030",
+   "street": "Dungeon",
+   "mobs": [
+    "Octopus",
+    "Slime",
+    "Jr. Necki",
+    "Dark Axe Stump"
+   ]
+  },
+  "Damp Forest": {
+   "id": "10005031",
+   "street": "Dungeon",
+   "mobs": [
+    "Octopus",
+    "Jr. Necki"
+   ]
+  },
+  "The Deep Forest of Patience <Step 1>": {
+   "id": "10005040",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Deep Forest of Patience <Step 2>": {
+   "id": "10005041",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Deep Forest of Patience <Step 3>": {
+   "id": "10005042",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Deep Forest of Patience <Step 4>": {
+   "id": "10005043",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Deep Forest of Patience <Step 5>": {
+   "id": "10005044",
+   "street": "Hidden Street",
+   "mobs": [
+    "Super Slime",
+    "Super Jr. Necki"
+   ]
+  },
+  "The Deep Forest of Patience <Step 6>": {
+   "id": "10005045",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Deep Forest of Patience <Step 7>": {
+   "id": "10005046",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Sleepy Dungeon I": {
+   "id": "10005050",
+   "street": "Dungeon",
+   "mobs": [
+    "Horny Mushroom",
+    "Slime",
+    "Green Mushroom"
+   ]
+  },
+  "Sleepy Dungeon II": {
+   "id": "10005051",
+   "street": "Dungeon",
+   "mobs": [
+    "Lupin",
+    "Slime",
+    "Horny Mushroom",
+    "Dark Axe Stump",
+    "Green Mushroom"
+   ]
+  },
+  "Sleepy Dungeon III": {
+   "id": "10005052",
+   "street": "Dungeon",
+   "mobs": [
+    "Dark Stone Golem",
+    "Lupin",
+    "Curse Eye"
+   ]
+  },
+  "Sleepy Dungeon IV": {
+   "id": "10005053",
+   "street": "Dungeon",
+   "mobs": [
+    "Curse Eye",
+    "Dark Stone Golem"
+   ]
+  },
+  "Sleepy Dungeon V": {
+   "id": "10005054",
+   "street": "Dungeon",
+   "mobs": [
+    "Dark Stone Golem",
+    "Lupin"
+   ]
+  },
+  "Ant Tunnel I": {
+   "id": "10005060",
+   "street": "Dungeon",
+   "mobs": [
+    "Horny Mushroom",
+    "Zombie Mushroom"
+   ]
+  },
+  "Ant Tunnel II": {
+   "id": "10005061",
+   "street": "Dungeon",
+   "mobs": [
+    "Zombie Mushroom",
+    "Horny Mushroom"
+   ]
+  },
+  "Ant Tunnel III": {
+   "id": "10005062",
+   "street": "Dungeon",
+   "mobs": [
+    "Zombie Mushroom",
+    "Horny Mushroom"
+   ]
+  },
+  "Ant Tunnel IV": {
+   "id": "10005063",
+   "street": "Dungeon",
+   "mobs": [
+    "Horny Mushroom",
+    "Zombie Mushroom"
+   ]
+  },
+  "Dark Cave": {
+   "id": "10005064",
+   "street": "Dungeon",
+   "mobs": [
+    "Stirge",
+    "Horny Mushroom",
+    "Zombie Mushroom"
+   ]
+  },
+  "Dangerous Steam": {
+   "id": "10005065",
+   "street": "Dungeon",
+   "mobs": [
+    "Stirge",
+    "Zombie Mushroom"
+   ]
+  },
+  "Deep Ant Tunnel I": {
+   "id": "10005066",
+   "street": "Dungeon",
+   "mobs": [
+    "Zombie Mushroom",
+    "Evil Eye",
+    "Horny Mushroom"
+   ]
+  },
+  "Deep Ant Tunnel II": {
+   "id": "10005067",
+   "street": "Dungeon",
+   "mobs": [
+    "Evil Eye",
+    "Zombie Mushroom",
+    "Horny Mushroom"
+   ]
+  },
+  "Ant Tunnel Park": {
+   "id": "10005070",
+   "street": "Dungeon",
+   "mobs": [
+    "Evil Eye",
+    "Zombie Mushroom"
+   ]
+  },
+  "The Cave of Evil Eye I": {
+   "id": "10005071",
+   "street": "Dungeon",
+   "mobs": [
+    "Evil Eye"
+   ]
+  },
+  "The Cave of Evil Eye II": {
+   "id": "10005072",
+   "street": "Dungeon",
+   "mobs": [
+    "Evil Eye"
+   ]
+  },
+  "The Cave of Evil Eye III": {
+   "id": "10005073",
+   "street": "Dungeon",
+   "mobs": [
+    "Evil Eye"
+   ]
+  },
+  "The Cave of Evil Eye IV": {
+   "id": "10005074",
+   "street": "Dungeon",
+   "mobs": [
+    "Evil Eye"
+   ]
+  },
+  "Drake Hunting Ground": {
+   "id": "10005075",
+   "street": "Dungeon",
+   "mobs": [
+    "Drake"
+   ]
+  },
+  "The Tunnel That Lost Light I": {
+   "id": "10005076",
+   "street": "Dungeon",
+   "mobs": [
+    "Cold Eye",
+    "Drake"
+   ]
+  },
+  "The Tunnel That Lost Light II": {
+   "id": "10005077",
+   "street": "Dungeon",
+   "mobs": [
+    "Cold Eye",
+    "Drake",
+    "Wild Kargo"
+   ]
+  },
+  "The Grave of Mushmom": {
+   "id": "10005078",
+   "street": "Dungeon",
+   "mobs": [
+    "Zombie Mushroom",
+    "Jr. Boogie 2"
+   ]
+  },
+  "Another Entrance": {
+   "id": "10005080",
+   "street": "Dungeon",
+   "mobs": []
+  },
+  "Drake's Meal Table": {
+   "id": "10005090",
+   "street": "Dungeon",
+   "mobs": [
+    "Drake",
+    "Cold Eye",
+    "Wild Kargo"
+   ]
+  },
+  "Wild Kargo's Area": {
+   "id": "10005091",
+   "street": "Dungeon",
+   "mobs": [
+    "Wild Kargo",
+    "Cold Eye"
+   ]
+  },
+  "Another Path": {
+   "id": "10005100",
+   "street": "Dungeon",
+   "mobs": [
+    "Cold Eye"
+   ]
+  },
+  "Sanctuary Entrance I": {
+   "id": "10005101",
+   "street": "Dungeon",
+   "mobs": [
+    "Cold Eye",
+    "Tauromacis"
+   ]
+  },
+  "Sanctuary Entrance II": {
+   "id": "10005102",
+   "street": "Dungeon",
+   "mobs": [
+    "Cold Eye",
+    "Tauromacis"
+   ]
+  },
+  "Sanctuary Entrance III": {
+   "id": "10005103",
+   "street": "Dungeon",
+   "mobs": [
+    "Cold Eye",
+    "Taurospear",
+    "Tauromacis"
+   ]
+  },
+  "Sanctuary Entrance IV": {
+   "id": "10005104",
+   "street": "Dungeon",
+   "mobs": [
+    "Taurospear",
+    "Cold Eye",
+    "Tauromacis"
+   ]
+  },
+  "The Cursed Sanctuary": {
+   "id": "10005105",
+   "street": "Dungeon",
+   "mobs": [
+    "Jr. Balrog"
+   ]
+  },
+  "Forgotten Hollow": {
+   "id": "10006000",
+   "street": "Shallow Passage",
+   "mobs": []
+  },
+  "Cave Fairy Sanctuary": {
+   "id": "10006001",
+   "street": "Shallow Passage",
+   "mobs": []
+  },
+  "Cave Fairy Store": {
+   "id": "10006002",
+   "street": "Shallow Passage",
+   "mobs": []
+  },
+  "The Faded Threshold": {
+   "id": "10006003",
+   "street": "Shallow Passage",
+   "mobs": []
+  },
+  "Primeval Forest I": {
+   "id": "10006010",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Aqumander",
+    "Echopus",
+    "Glowshroom"
+   ]
+  },
+  "Primeval Forest II": {
+   "id": "10006020",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Echopus",
+    "Golden Stirge",
+    "Aqumander"
+   ]
+  },
+  "Hanging Gardens of Rot": {
+   "id": "10006022",
+   "street": "Hidden Street",
+   "mobs": [
+    "Aqumander",
+    "Glowshroom",
+    "Rafflesia"
+   ]
+  },
+  "Primeval Forest III": {
+   "id": "10006030",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Aqumander",
+    "Raffle"
+   ]
+  },
+  "The Valley of Death": {
+   "id": "10006031",
+   "street": "Hidden Street",
+   "mobs": [
+    "Rafflesia",
+    "Zombie Lupin",
+    "Zombie Mushroom"
+   ]
+  },
+  "Forgotten Entrance I": {
+   "id": "10006040",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Aqumander",
+    "Raffle",
+    "Golden Stirge"
+   ]
+  },
+  "Forgotten Entrance II": {
+   "id": "10006050",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Raffle",
+    "Glowshroom",
+    "Lupin"
+   ]
+  },
+  "Forgotten Entrance III": {
+   "id": "10006060",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Glowshroom",
+    "Raffle",
+    "Curse Eye"
+   ]
+  },
+  "The End of Fleeting Light": {
+   "id": "10006070",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Rafflesia",
+    "Duskmander",
+    "Aqumander"
+   ]
+  },
+  "Forgotten Dungeon Tunnel": {
+   "id": "10006071",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Raffle",
+    "Glowshroom",
+    "Curse Eye"
+   ]
+  },
+  "The Faded Canopy": {
+   "id": "10006072",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Echopus",
+    "Raffle",
+    "Glowshroom"
+   ]
+  },
+  "Forbidden Entrance": {
+   "id": "10006080",
+   "street": "Shallow Passage",
+   "mobs": [
+    "Rafflesia",
+    "Duskmander",
+    "Zombie Mushroom"
+   ]
+  },
+  "Perilous Descent I": {
+   "id": "10006090",
+   "street": "Deep Passage",
+   "mobs": [
+    "Echopus",
+    "Zombie Mushroom",
+    "Jr. Boogie 2"
+   ]
+  },
+  "Perilous Descent II": {
+   "id": "10006100",
+   "street": "Deep Passage",
+   "mobs": [
+    "Echopus",
+    "Duskmander",
+    "Zombie Mushroom"
+   ]
+  },
+  "Perilous Descent III": {
+   "id": "10006110",
+   "street": "Deep Passage",
+   "mobs": [
+    "Duskmander",
+    "Echopus"
+   ]
+  },
+  "Decayed Tunnel I": {
+   "id": "10006120",
+   "street": "Deep Passage",
+   "mobs": [
+    "Duskmander",
+    "Evil Eye"
+   ]
+  },
+  "Someone Else's Grave": {
+   "id": "10006121",
+   "street": "Hidden Street",
+   "mobs": [
+    "Rotten Mushroom",
+    "Zombie Mushroom",
+    "Rotten Mushmom"
+   ]
+  },
+  "Rotten House": {
+   "id": "10006122",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Decayed Tunnel II": {
+   "id": "10006130",
+   "street": "Deep Passage",
+   "mobs": [
+    "Rafflesia",
+    "Zombie Lupin"
+   ]
+  },
+  "Decayed Tunnel III": {
+   "id": "10006140",
+   "street": "Deep Passage",
+   "mobs": [
+    "Rafflesia",
+    "Myewood",
+    "Golden Stirge"
+   ]
+  },
+  "Rotting Shaft I": {
+   "id": "10006141",
+   "street": "Deep Passage",
+   "mobs": [
+    "Duskmander",
+    "Rafflesia"
+   ]
+  },
+  "Rotting Shaft II": {
+   "id": "10006142",
+   "street": "Deep Passage",
+   "mobs": [
+    "Duskmander",
+    "Myewood"
+   ]
+  },
+  "Lingering Regret": {
+   "id": "10006150",
+   "street": "Deep Passage",
+   "mobs": [
+    "Myewood",
+    "Echopus"
+   ]
+  },
+  "Bygone Days": {
+   "id": "10006152",
+   "street": "Deep Passage",
+   "mobs": []
+  },
+  "Precipice of Darkness": {
+   "id": "10006160",
+   "street": "Deep Passage",
+   "mobs": [
+    "Rotten Mushroom",
+    "Duskmander",
+    "Zombie Lupin"
+   ]
+  },
+  "Dilapidated Tomb": {
+   "id": "10006161",
+   "street": "Deep Passage",
+   "mobs": [
+    "Rotten Mushroom",
+    "Sporewood"
+   ]
+  },
+  "Another Sanctuary": {
+   "id": "10006162",
+   "street": "Deep Passage",
+   "mobs": [
+    "Rotten Mushroom",
+    "Sporewood"
+   ]
+  },
+  "Florina Beach": {
+   "id": "10007000",
+   "street": "Florina Road",
+   "mobs": []
+  },
+  "A Look-Out Shed Around the Beach": {
+   "id": "10007010",
+   "street": "Florina Road",
+   "mobs": [
+    "Lorang",
+    "Lupin"
+   ]
+  },
+  "Lorang Lorang": {
+   "id": "10007020",
+   "street": "Florina Road",
+   "mobs": [
+    "Lorang",
+    "Lupin"
+   ]
+  },
+  "Lorang Lorang Lorang": {
+   "id": "10007021",
+   "street": "Hidden Street",
+   "mobs": [
+    "Lorang"
+   ]
+  },
+  "Lorang and Clang": {
+   "id": "10007030",
+   "street": "Florina Road",
+   "mobs": [
+    "Clang",
+    "Lorang"
+   ]
+  },
+  "Clang and Lorang": {
+   "id": "10007031",
+   "street": "Florina Road",
+   "mobs": [
+    "Clang",
+    "Lorang",
+    "Tortie"
+   ]
+  },
+  "Hot Sand": {
+   "id": "10007040",
+   "street": "Florina Road",
+   "mobs": [
+    "Tortie",
+    "Clang"
+   ]
+  },
+  "Scorching Sand": {
+   "id": "10007041",
+   "street": "Hidden Street",
+   "mobs": [
+    "Clang",
+    "Lorang"
+   ]
+  },
+  "The King's Sandbar": {
+   "id": "10007042",
+   "street": "Hidden Street",
+   "mobs": [
+    "Clang",
+    "Lorang"
+   ]
+  },
+  "1st Accompaniment <1st Stage>": {
+   "id": "80000000",
+   "street": "Hidden Street",
+   "mobs": [
+    "Ligator"
+   ]
+  },
+  "1st Accompaniment <2nd Stage>": {
+   "id": "80000100",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "1st Accompaniment <3rd Stage>": {
+   "id": "80000200",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "1st Accompaniment <4th stage>": {
+   "id": "80000300",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "1st Accompaniment <Last Stage>": {
+   "id": "80000400",
+   "street": "Hidden Street",
+   "mobs": [
+    "Jr. Necki",
+    "Curse Eye"
+   ]
+  },
+  "1st Accompaniment <Bonus>": {
+   "id": "80000500",
+   "street": "Hidden Street",
+   "mobs": [
+    "Horny Mushroom",
+    "Green Mushroom"
+   ]
+  },
+  "Ant Tunnel For Bowman": {
+   "id": "80001000",
+   "street": "Hidden Street",
+   "mobs": [
+    "Zombie Mushroom",
+    "Evil Eye"
+   ]
+  },
+  "Magician's Tree Dungeon": {
+   "id": "80001100",
+   "street": "Hidden Street",
+   "mobs": [
+    "Horny Mushroom",
+    "Curse Eye"
+   ]
+  },
+  "Thief's Construction Site": {
+   "id": "80001200",
+   "street": "Hidden Street",
+   "mobs": [
+    "Blue Mushroom",
+    "Cold Eye"
+   ]
+  },
+  "Warrior's Rocky Mountain": {
+   "id": "80001300",
+   "street": "Hidden Street",
+   "mobs": [
+    "Lupin",
+    "Fire Boar"
+   ]
+  },
+  "Free Market Entrance": {
+   "id": "80002000",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <1>": {
+   "id": "80002001",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <2>": {
+   "id": "80002002",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <3>": {
+   "id": "80002003",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <4>": {
+   "id": "80002004",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <5>": {
+   "id": "80002005",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <6>": {
+   "id": "80002006",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <7>": {
+   "id": "80002007",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <8>": {
+   "id": "80002008",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <9>": {
+   "id": "80002009",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <10>": {
+   "id": "80002010",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <11>": {
+   "id": "80002011",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <12>": {
+   "id": "80002012",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <13>": {
+   "id": "80002013",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <14>": {
+   "id": "80002014",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <15>": {
+   "id": "80002015",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <16>": {
+   "id": "80002016",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <17>": {
+   "id": "80002017",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <18>": {
+   "id": "80002018",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Free Market <20>": {
+   "id": "80002020",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Primrose Hill": {
+   "id": "80003000",
+   "street": "Hidden Street",
+   "mobs": [
+    "Stirge",
+    "Stirge",
+    "Goblin Fire",
+    "Goblin Fire",
+    "Flyeye",
+    "Flyeye"
+   ]
+  },
+  "Shortcut": {
+   "id": "80003100",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Pig Town": {
+   "id": "80003200",
+   "street": "Hidden Street",
+   "mobs": [
+    "Ribbon Pig",
+    "Pig"
+   ]
+  },
+  "Back to Town": {
+   "id": "80003300",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Down and Down": {
+   "id": "80004000",
+   "street": "Hidden Street",
+   "mobs": [
+    "Glowshroom"
+   ]
+  },
+  "Deep Burrow": {
+   "id": "80004100",
+   "street": "Hidden Street",
+   "mobs": [
+    "Glowshroom"
+   ]
+  },
+  "Crossroads of Corruption": {
+   "id": "80004200",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Tricolor Halls": {
+   "id": "80004300",
+   "street": "Hidden Street",
+   "mobs": [
+    "Duskmander",
+    "Rafflesia",
+    "Aqumander"
+   ]
+  },
+  "The Dimlit Path": {
+   "id": "80004400",
+   "street": "Hidden Street",
+   "mobs": [
+    "Rotten Mushroom",
+    "Myewood",
+    "Sporewood"
+   ]
+  },
+  "The Abandoned House": {
+   "id": "80004500",
+   "street": "Hidden Street",
+   "mobs": [
+    "Darkwood"
+   ]
+  },
+  "Road’s End": {
+   "id": "80004700",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Hidden Hollow": {
+   "id": "80004800",
+   "street": "Hidden Street",
+   "mobs": [
+    "Raffle",
+    "Duskmander",
+    "Rafflesia",
+    "Aqumander"
+   ]
+  },
+  "Maple Hill": {
+   "id": "90000000",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Physical Fitness Test <Waiting Room>": {
+   "id": "90040000",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Physical Fitness Test <Level 1>": {
+   "id": "90040001",
+   "street": "Hidden Street",
+   "mobs": [
+    "Super Jr. Necki"
+   ]
+  },
+  "Physical Fitness Test <Level 2>": {
+   "id": "90040002",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Physical Fitness Test <Level 3>": {
+   "id": "90040003",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Physical Fitness Test <Level 4>": {
+   "id": "90040004",
+   "street": "Hidden Street",
+   "mobs": [
+    "Super Jr. Necki"
+   ]
+  },
+  "Physical Fitness Test <Easy Waiting Room>": {
+   "id": "90040010",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Physical Fitness Test <Easy Level 1>": {
+   "id": "90040011",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Physical Fitness Test <Easy Level 2>": {
+   "id": "90040012",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Physical Fitness Test <Easy Level 3>": {
+   "id": "90040013",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Physical Fitness Test <Normal Waiting Room>": {
+   "id": "90040020",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Physical Fitness Test <Normal Level 1>": {
+   "id": "90040021",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Physical Fitness Test <Normal Level 2>": {
+   "id": "90040022",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Physical Fitness Test <Normal Level 3>": {
+   "id": "90040023",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Up and Up <Level 1>": {
+   "id": "90040101",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Up and Up <Level 2>": {
+   "id": "90040102",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Up and Up <Level 3>": {
+   "id": "90040103",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Coconut Harvest": {
+   "id": "90040200",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Leaving the Event": {
+   "id": "90050000",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Receiving the Reward For the Event": {
+   "id": "90050001",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Happyville": {
+   "id": "91000000",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "Extra Frosty Snow Zone": {
+   "id": "91000001",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "The Hill of Christmas": {
+   "id": "91000002",
+   "street": "Hidden Street",
+   "mobs": []
+  },
+  "New Year Hill": {
+   "id": "92000000",
+   "street": "Hidden Street",
+   "mobs": []
+  }
+ },
+ "mobs": {
+  "Tutorial Jr. Sentinel": {
+   "id": 1,
+   "lv": 1
+  },
+  "Snail": {
+   "id": 2,
+   "lv": 1
+  },
+  "Blue Snail": {
+   "id": 3,
+   "lv": 2
+  },
+  "Shroom": {
+   "id": 4,
+   "lv": 3
+  },
+  "Red Snail": {
+   "id": 5,
+   "lv": 4
+  },
+  "Stump": {
+   "id": 6,
+   "lv": 5
+  },
+  "Slime": {
+   "id": 7,
+   "lv": 6
+  },
+  "Pig": {
+   "id": 8,
+   "lv": 7
+  },
+  "Orange Mushroom": {
+   "id": 9,
+   "lv": 8
+  },
+  "Ribbon Pig": {
+   "id": 10,
+   "lv": 10
+  },
+  "Dark Stump": {
+   "id": 11,
+   "lv": 11
+  },
+  "Octopus": {
+   "id": 12,
+   "lv": 12
+  },
+  "Green Mushroom": {
+   "id": 13,
+   "lv": 14
+  },
+  "Bubbling": {
+   "id": 14,
+   "lv": 15
+  },
+  "Axe Stump": {
+   "id": 15,
+   "lv": 17
+  },
+  "Blue Mushroom": {
+   "id": 16,
+   "lv": 19
+  },
+  "Stirge": {
+   "id": 17,
+   "lv": 20
+  },
+  "Jr. Necki": {
+   "id": 18,
+   "lv": 21
+  },
+  "Horny Mushroom": {
+   "id": 19,
+   "lv": 22
+  },
+  "Dark Axe Stump": {
+   "id": 20,
+   "lv": 23
+  },
+  "Zombie Mushroom": {
+   "id": 21,
+   "lv": 24
+  },
+  "Wild Boar": {
+   "id": 22,
+   "lv": 25
+  },
+  "Evil Eye": {
+   "id": 23,
+   "lv": 27
+  },
+  "Iron Hog": {
+   "id": 24,
+   "lv": 28
+  },
+  "Ligator": {
+   "id": 29,
+   "lv": 31
+  },
+  "Fire Boar": {
+   "id": 30,
+   "lv": 32
+  },
+  "Curse Eye": {
+   "id": 31,
+   "lv": 33
+  },
+  "Jr. Wraith": {
+   "id": 32,
+   "lv": 34
+  },
+  "Jr. Boogie 1": {
+   "id": 33,
+   "lv": 35
+  },
+  "Jr. Boogie 2": {
+   "id": 34,
+   "lv": 35
+  },
+  "Lupin": {
+   "id": 35,
+   "lv": 37
+  },
+  "Lorang": {
+   "id": 36,
+   "lv": 38
+  },
+  "Cold Eye": {
+   "id": 37,
+   "lv": 40
+  },
+  "Zombie Lupin": {
+   "id": 38,
+   "lv": 41
+  },
+  "Ghost Stump": {
+   "id": 39,
+   "lv": 19
+  },
+  "Copper Drake": {
+   "id": 40,
+   "lv": 45
+  },
+  "Tortie": {
+   "id": 41,
+   "lv": 46
+  },
+  "Wooden Mask": {
+   "id": 42,
+   "lv": 23
+  },
+  "Wraith": {
+   "id": 43,
+   "lv": 48
+  },
+  "Clang": {
+   "id": 44,
+   "lv": 49
+  },
+  "Drake": {
+   "id": 45,
+   "lv": 50
+  },
+  "Croco": {
+   "id": 46,
+   "lv": 52
+  },
+  "Malady": {
+   "id": 47,
+   "lv": 55
+  },
+  "Stone Golem": {
+   "id": 48,
+   "lv": 56
+  },
+  "Dark Stone Golem": {
+   "id": 49,
+   "lv": 58
+  },
+  "Red Drake": {
+   "id": 50,
+   "lv": 60
+  },
+  "Wild Kargo": {
+   "id": 51,
+   "lv": 62
+  },
+  "Tauromacis": {
+   "id": 52,
+   "lv": 70
+  },
+  "Taurospear": {
+   "id": 53,
+   "lv": 75
+  },
+  "Glowshroom": {
+   "id": 54,
+   "lv": 39
+  },
+  "Raffle": {
+   "id": 55,
+   "lv": 40
+  },
+  "Golden Stirge": {
+   "id": 56,
+   "lv": 42
+  },
+  "Aqumander": {
+   "id": 57,
+   "lv": 43
+  },
+  "Echopus": {
+   "id": 58,
+   "lv": 45
+  },
+  "Rafflesia": {
+   "id": 59,
+   "lv": 47
+  },
+  "Duskmander": {
+   "id": 60,
+   "lv": 50
+  },
+  "Myewood": {
+   "id": 61,
+   "lv": 54
+  },
+  "Rotten Mushroom": {
+   "id": 62,
+   "lv": 56
+  },
+  "Sporewood": {
+   "id": 63,
+   "lv": 59
+  },
+  "Rocky Mask": {
+   "id": 64,
+   "lv": 24
+  },
+  "Skeledog": {
+   "id": 65,
+   "lv": 44
+  },
+  "Mummydog": {
+   "id": 66,
+   "lv": 47
+  },
+  "Skeleton Soldier": {
+   "id": 67,
+   "lv": 57
+  },
+  "Officer Skeleton": {
+   "id": 68,
+   "lv": 63
+  },
+  "Commander Skeleton": {
+   "id": 69,
+   "lv": 73
+  },
+  "Super Jr. Necki": {
+   "id": 90,
+   "lv": 200
+  },
+  "Super Slime": {
+   "id": 91,
+   "lv": 200
+  },
+  "Super Ribbon Pig": {
+   "id": 92,
+   "lv": 200
+  },
+  "Super Stirge": {
+   "id": 93,
+   "lv": 200
+  },
+  "Ultra Jr. Necki 1": {
+   "id": 94,
+   "lv": 200
+  },
+  "Flyeye": {
+   "id": 1032,
+   "lv": 41
+  },
+  "Mushmom": {
+   "id": 700000,
+   "lv": 40
+  },
+  "Jr. Balrog": {
+   "id": 700001,
+   "lv": 80
+  },
+  "Zombie Mushmom": {
+   "id": 700002,
+   "lv": 55
+  },
+  "Rotten Mushmom": {
+   "id": 810004,
+   "lv": 60
+  },
+  "Mano": {
+   "id": 700004,
+   "lv": 20
+  },
+  "Crimson Balrog": {
+   "id": 700005,
+   "lv": 100
+  },
+  "Shade": {
+   "id": 700006,
+   "lv": 48
+  },
+  "Stumpy": {
+   "id": 700007,
+   "lv": 35
+  },
+  "Faust": {
+   "id": 700008,
+   "lv": 65
+  },
+  "King Slime": {
+   "id": 800003,
+   "lv": 32
+  },
+  "Moon Bunny": {
+   "id": 800019,
+   "lv": 30
+  },
+  "Goblin Fire": {
+   "id": 800024,
+   "lv": 15
+  },
+  "Darkwood": {
+   "id": 800035,
+   "lv": 50
+  },
+  "Orange Slime": {
+   "id": 900000,
+   "lv": 20
+  },
+  "Turkey": {
+   "id": 900001,
+   "lv": 10
+  },
+  "Delinquent Rudolph": {
+   "id": 900003,
+   "lv": 13
+  },
+  "Straw Traning Dummy": {
+   "id": 910000,
+   "lv": 30
+  },
+  "Test(Basic)": {
+   "id": 9990000,
+   "lv": 30
+  },
+  "Test(Fire)": {
+   "id": 9990001,
+   "lv": 30
+  },
+  "Test(Poison)": {
+   "id": 9990002,
+   "lv": 30
+  },
+  "Test(Ice)": {
+   "id": 9990003,
+   "lv": 30
+  },
+  "Test(Lightning)": {
+   "id": 9990004,
+   "lv": 30
+  },
+  "Test(Undead)": {
+   "id": 9990005,
+   "lv": 30
+  }
+ }
+}

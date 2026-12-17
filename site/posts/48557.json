@@ -1,0 +1,28 @@
+{
+ "cat": "maint",
+ "date": "2026-11-18",
+ "version": "2.0.0",
+ "title": "עדכון לגרסה 2.0.0",
+ "line": "השרתים היו סגורים",
+ "more": null,
+ "sections": [
+  {
+   "id": "m",
+   "title": "מתי",
+   "blocks": [
+    {
+     "t": "maint",
+     "start": "2026-11-18T13:00Z",
+     "end": "2026-11-18T18:00Z",
+     "done": true,
+     "shop": false,
+     "gift": 6
+    }
+   ]
+  }
+ ],
+ "id": 48557,
+ "url": "https://www.nexon.com/maplestory/news/maintenance/48557",
+ "full": null,
+ "cover": "https://g.nexonstatic.com/media/sjefpkas/wgc-3058-260325-generic-banners-for-classic-world-webposts-news-post-540x304.jpg"
+}
