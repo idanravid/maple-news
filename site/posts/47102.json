@@ -1,24 +1,46 @@
 {
+ "cat": "news",
  "date": "2026-10-22",
- "title": "מערכת החובות",
- "line": "מה קורה לחשבון שסחר במסוס בכסף אמיתי",
- "short": [
-  "מי שסחר במסוס בכסף אמיתי או בטרייד לא הוגן נכנס לחוב",
-  "עד שמחזירים, הטרייד והחנויות חסומים"
- ],
+ "title": "Introducing the Debt System in MapleStory Classic World",
+ "line": "",
+ "en": true,
+ "fold": false,
  "sections": [
   {
-   "id": "debt",
-   "title": "מה חסום בזמן חוב",
+   "id": "s1",
+   "title": "מה כתוב בפוסט",
    "blocks": [
+    {
+     "t": "imgs",
+     "items": [
+      [
+       "img/post/03raw1mf-wgc-3058-260325-generic-banners-for-classic-world-webposts-in-post-banner-1100x225.webp",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Hi Classic Maplers,"
+    },
+    {
+     "t": "p",
+     "x": "We recently shared an update regarding Real Money Trading (RMT), where players buying or selling mesos and in-game items for real money were temporarily banned. As part of our continued efforts to make MapleStory Classic World a fair experience for all Maplers, we are introducing the Debt System. This system collects mesos from accounts involved in RMT or unfair trading, such as trades involving illegitimately obtained mesos or items."
+    },
+    {
+     "t": "p",
+     "x": "While in Debt"
+    },
+    {
+     "t": "p",
+     "x": "When an account has an outstanding debt:"
+    },
     {
      "t": "ul",
      "title": null,
      "items": [
-      "{{Store Permit}} ו-{{Hired Merchant}}",
-      "טרייד, של פריטים רגילים ושל {{Cash}}",
-      "מתנות ב-{{Cash Shop}}",
-      "זריקת פריטים על הרצפה"
+      "A pop-up appears at every login, notifying you of your current debt and the trading restrictions that apply.",
+      "The 'Repay Illegal Mesos' button will be displayed at the top center of your game screen until the debt is fully paid off."
      ]
     },
     {
@@ -26,39 +48,70 @@
      "items": [
       [
        "https://g.nexonstatic.com/media/ivykveao/account-restricted.png",
-       "ההודעה בכניסה למשחק"
+       ""
       ]
      ]
     },
     {
      "t": "p",
-     "x": "ההודעה עם גובה החוב קופצת בכל כניסה, והכפתור {{Repay Illegal Mesos}} נשאר למעלה עד שמסיימים להחזיר."
-    }
-   ]
-  },
-  {
-   "id": "pay",
-   "title": "איך מחזירים",
-   "blocks": [
+     "x": "The following actions are restricted while the account is in debt:"
+    },
     {
-     "t": "ol",
+     "t": "ul",
+     "title": null,
      "items": [
-      "נכנסים לעיירה, כי רק שם אפשר לשלם",
-      "לוחצים על {{Repay Illegal Mesos}} למעלה במרכז המסך",
-      "כותבים כמה להחזיר, מ-`1` מסו ועד מה שיש לכם בתיק",
-      "לוחצים {{Confirm}} ואז {{OK}}"
+      "Using a Store Permit",
+      "Using a Hired Merchant",
+      "Trading (in-game items and Cash items)",
+      "Cash Shop Gifting",
+      "Dropping items on the ground"
      ]
     },
     {
      "t": "p",
-     "x": "כשכל החוב מוחזר, כל החסימות יורדות. חושבים שזו טעות? פונים ל-{{Player Support}} של נקסון."
+     "x": "If you believe the debt applied to your account was made in error, please contact Player Support."
+    },
+    {
+     "t": "p",
+     "x": "How to Repay Debt"
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "Click the ‘Repay Illegal Mesos’ button at the top center of the screen.",
+      "Debt payments can only be made while in a town.",
+      "Enter the amount of mesos to repay.",
+      "The default amount is your total debt, or all mesos in your Item Inventory if you hold less than your debt.",
+      "The minimum amount is 1 meso.",
+      "You cannot enter more than the mesos currently in your Item Inventory.",
+      "Click 'Confirm', then:",
+      "OK: Repays the amount entered.",
+      "Cancel: Cancels the repayment and closes the window."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "When all debt has been repaid, all the restricted actions are lifted and the ‘Repay Illegal Mesos’ button will be removed."
+    },
+    {
+     "t": "p",
+     "x": "Our team continues to actively monitor and take action against accounts found engaging in Real Money Trading or other abnormal gameplay activities that violate our Terms of Service. We remain committed to keeping MapleStory Classic World fair and enjoyable for all Maplers. Thank you for your understanding and continued support."
+    },
+    {
+     "t": "ul",
+     "title": null,
+     "items": [
+      "The MapleStory Team"
+     ]
     }
    ]
   }
  ],
- "cat": "news",
  "id": 47102,
  "url": "https://www.nexon.com/maplestory/news/general/47102",
- "full": null,
+ "full": {
+  "img/post/03raw1mf-wgc-3058-260325-generic-banners-for-classic-world-webposts-in-post-banner-1100x225.webp": "https://g.nexonstatic.com/media/03raw1mf/wgc-3058-260325-generic-banners-for-classic-world-webposts-in-post-banner-1100x225.jpg"
+ },
  "cover": "https://g.nexonstatic.com/media/qedhelhq/wgc-3058-260325-generic-banners-for-classic-world-webposts-news-post-540x304.jpg"
 }
