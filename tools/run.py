@@ -177,7 +177,7 @@ for i in show:
                     'sections': [{'id': 'm', 'title': 'מתי', 'blocks': [{'t': 'maint', 'start': iso(m['start']), 'end': iso(m['end']), 'done': m['done'], 'shop': m['shop'], 'gift': m['gift']}]}]}
     else:
         c = load(CONTENT / f'{i}.json')
-        bad = validate.check(c, set(pics[i])) if c else None
+        bad = validate.check(c, set(pics[i])) + validate.names(c, ROOT) if c else None
         if bad:
             print('content', i, 'is not taken:', bad[:5])
             c = None
@@ -310,7 +310,7 @@ for f in (ROOT / 'work').glob('*.txt'):
     if int(f.stem) not in work:
         f.unlink()
 for i in work:
-    t = f"{raw[i]['name']}\n{raw[i]['liveDate'][:10]}\nPICTURES: {' '.join(sorted(pics[i]))}\n\n" + '\n'.join(parse.text(raw[i]['body'])) + '\n'
+    t = f"{raw[i]['name']}\n{raw[i]['liveDate'][:10]}\nMAINTENANCES (UTC): {'; '.join(f'{iso(m["start"])} to {iso(m["end"])}' for m in sorted(maint.values(), key=lambda m: m['start'])[-6:] if not m['shop'])}\nPICTURES: {' '.join(sorted(pics[i]))}\n\n" + '\n'.join(parse.text(raw[i]['body'])) + '\n'
     f = ROOT / f'work/{i}.txt'
     if not f.exists() or f.read_text(encoding='utf-8') != t:
         f.parent.mkdir(exist_ok=True)

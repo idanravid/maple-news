@@ -139,15 +139,35 @@ def check(c, files):
     return bad
 
 
+def texts(x):
+    if isinstance(x, list):
+        return [t for y in x for t in texts(y)]
+    if isinstance(x, dict):
+        return [t for k, y in x.items() if k not in ('t', 'stamp', 'id') for t in texts(y)]
+    return [str(x)] if isinstance(x, (str, int)) and not isinstance(x, bool) else []
+
+
+def names(c, root):
+    """a {Name} with no picture in the data"""
+    w = json.loads((root / 'data/world.json').read_text(encoding='utf-8'))
+    ok = set(w['maps']) | set(w['mobs']) | set(json.loads((root / 'data/items.json').read_text(encoding='utf-8')))
+    return [f'{{{n}}} is not in data/: write {{{{{n}}}}}' for n in sorted({n for t in texts(c) for n in re.findall(r'(?<!\{)\{([^{}]+)\}(?!\})', t)} - ok)]
+
+
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
     i = sys.argv[1]
     root = Path(__file__).resolve().parents[1]
     w = root / f'work/{i}.txt'
     body = None if w.exists() else json.loads(subprocess.run(['curl', '-sf', f'https://g.nexonstatic.com/maplestory/cms/v1/news/{i}'], capture_output=True, check=True).stdout)['body']
-    names = set(w.read_text(encoding='utf-8').split('PICTURES: ', 1)[1].split('\n', 1)[0].split()) if w.exists() else {u.split('/')[-1].split('?')[0] for u in re.findall(r'<img[^>]*src="([^"]*)"', body)}
+    files = set(w.read_text(encoding='utf-8').split('PICTURES: ', 1)[1].split('\n', 1)[0].split()) if w.exists() else {u.split('/')[-1].split('?')[0] for u in re.findall(r'<img[^>]*src="([^"]*)"', body)}
     try:
-        out = check(json.loads((root / f'content/{i}.json').read_text(encoding='utf-8')), names)
+        c = json.loads((root / f'content/{i}.json').read_text(encoding='utf-8'))
+        out = check(c, files) + names(c, root)
+        if w.exists():   # only a question to the translator, never a refusal
+            num = lambda t: set(re.findall(r'\d[\d,.]*\d|\d', t))
+            lost = sorted(num(w.read_text(encoding='utf-8').split('PICTURES: ', 1)[1].split('\n', 1)[1].replace('[IMG', '\n[IMG').split('Times:')[0]) - num(' '.join(texts(c))), key=len)
+            print('numbers of the post that are not in the translation, are they needed?', ', '.join(lost[:60]) or 'none')
     except ValueError as e:
         out = [f'not JSON: {e}']
     print('\n'.join(out) or 'fit to be shown')

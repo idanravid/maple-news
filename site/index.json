@@ -130,8 +130,8 @@
   {
    "id": 48552,
    "cat": "events",
-   "date": "2026-11-18",
-   "title": "עולם חדש נפתח, ואיתו 14 ימים של פרסים",
+   "date": "2026-11-16",
+   "title": "עולם חדש ו-14 ימים של מתנות",
    "line": "Zenith נפתח, ו-The New Journey Begins חוזר",
    "cover": "https://g.nexonstatic.com/media/4qnptvxp/zenith-540x304.jpg",
    "version": null,
@@ -307,10 +307,10 @@
    "key": "The New Journey Begins",
    "post": 48552,
    "sec": "journey",
-   "title": "פרס לכל יום",
+   "title": "המסע החדש",
    "sub": "The New Journey Begins",
    "when": [
-    "2026-11-18T18:00Z",
+    "2026-11-18T18:37Z",
     "2026-12-16T23:59Z"
    ],
    "pic": "https://g.nexonstatic.com/media/pbso4yw1/snail-pet.png"
