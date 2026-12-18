@@ -28,39 +28,39 @@ HEAD = {'Male Hair Styles': 'שיער לגבר', 'Female Hair Styles': 'שיער
 LEGAL = re.compile(r'^(See all the reward rates|MFC items obtained|Players in Belgium|Please note that certain items|The list of items that can be dyed|Join the discussion)')
 SAY = [
     (r'^Allows you to open an? (?:holiday-themed|regular) store in which you can list up to (\d+) items at once\. Can be used in fields or the Free Market\.$', r'חנות עם עד `\1` פריטים, בשדות או ב-{{Free Market}}'),
-    (r'^If you are attacked or killed by a monster, the store will close\.$', 'החנות נסגרת אם מפלצת תוקפת אתכם'),
-    (r'^Can be purchased once per world for the discounted price\.$', 'מחיר המבצע: פעם אחת בכל עולם'),
-    (r'^Can be purchased once per world\.$', 'פעם אחת בכל עולם'),
-    (r'^Can only be purchased with NX\.$', 'רק ב-NX'),
+    (r'^If you are attacked or killed by a monster, the store will close\.$', 'החנות נסגרת אם מפלצת תוקפת או הורגת אתכם'),
+    (r'^Can be purchased once per world for the discounted price\.$', 'במחיר המבצע אפשר לקנות פעם אחת בכל עולם'),
+    (r'^Can be purchased once per world\.$', 'אפשר לקנות פעם אחת בכל עולם'),
+    (r'^Can only be purchased with NX\.$', 'קונים רק ב-NX'),
     (r'^Both the package and its contents are untradable\.$', 'החבילה ומה שבתוכה לא עוברים בטרייד'),
     (r'^Contains:$', None),
     (r'^Rewards a permanent (.+?)(?: chair| effect| pet equipment)?\.$', r'נותן {{\1}} לתמיד'),
     (r'^Rewards a (.+?) pet with a (\d+)-day duration\.$', r'נותן חיית מחמד {{\1}} ל-`\2` יום'),
-    (r'^Pet duration can be extended with Waters of Life\.$', 'מאריכים עם {{Water of Life}}'),
-    (r'^Pet equipment can only be equipped by an? (.+?) pet\.$', r'מתאים רק ל-{{\1}}'),
-    (r'^When toggled on, .+ effect will display when stationary\.$', 'האפקט מופיע כשעומדים במקום'),
+    (r'^Pet duration can be extended with Waters of Life\.$', 'את הזמן של חיית המחמד מאריכים עם {{Water of Life}}'),
+    (r'^Pet equipment can only be equipped by an? (.+?) pet\.$', r'מתאים רק לחיית המחמד {{\1}}'),
+    (r'^When toggled on, .+ effect will display when stationary\.$', 'כשהאפקט מופעל, הוא מופיע רק כשעומדים במקום'),
     (r'^Coupon is tradable, however the resulting item is Account Bound and can be transferred within the world via the Storage\.$', 'הקופון עובר בטרייד. הפריט עצמו עובר רק בין הדמויות שלכם, דרך {{Storage}}'),
     (r'^Coupon is tradable, however the resulting item is Untradable but can be transferred within the world via the Cash Inventory\.$', 'הקופון עובר בטרייד. הפריט עצמו עובר רק בין הדמויות שלכם, דרך {{Cash Inventory}}'),
     (r'^Coupon is tradable, however the resulting item cannot be traded\.$', 'הקופון עובר בטרייד, הפריט עצמו לא'),
     (r'^(.+?) can be equipped with any weapon\.$', r'{{\1}}: מתאים לכל נשק'),
     (r'^(.+?) can only be equipped with claw weapons\.$', r'{{\1}}: רק עם {{Claw}}'),
-    (r'^(.+?) can be equipped with one- or two-handed swords, axes, and blunt weapons, as well as wands and staves\.$', r'{{\1}}: לחרבות, גרזנים, נשק קהה ושרביטים'),
+    (r'^(.+?) can be equipped with one- or two-handed swords, axes, and blunt weapons, as well as wands and staves\.$', r'{{\1}}: לחרבות, גרזנים, נשק קהה, שרביטים ומטות'),
     (r'^(.+?) can be equipped with one- or two-handed swords, axes, and blunt weapons, as well as daggers, .+$', r'{{\1}}: כמעט לכל נשק'),
-    (r'^Acquired by exchanging \(prior to being equipped\) Mystery Fashion Crate rewards\.$', 'מקבלים תמורת בגד מהקופסאות שעוד לא לבשתם'),
+    (r'^Acquired by exchanging \(prior to being equipped\) Mystery Fashion Crate rewards\.$', 'מקבלים תמורת בגד מהקופסאות, כל עוד לא לבשתם אותו'),
     (r'^Can be traded between characters on the same account within the same world\.$', 'עוברים בין הדמויות שלכם באותו עולם'),
     (r'^Season (\d+) Aurora Stamps will expire on .+$', r'הבולים של עונה `\1` נמחקים בסוף העונה'),
     (r'^Randomly changes the color of a Dyeable decoration item once\.$', 'צובע פריט פעם אחת בצבע אקראי'),
     (r'^Reverts the color of an item dyed with a Palette .+$', 'מחזיר פריט צבוע לצבע המקורי'),
-    (r"^Even if used multiple times, the colors will be changed based on the item's original appearance\.$", 'הצבע החדש תמיד מחושב מהצבע המקורי'),
+    (r"^Even if used multiple times, the colors will be changed based on the item's original appearance\.$", 'גם אחרי כמה צביעות, הצבע נקבע לפי המראה המקורי של הפריט'),
     (r'^Special effects and certain weapons will retain their original color even if a Palette is used\.$', 'אפקטים וחלק מכלי הנשק לא נצבעים'),
-    (r'^An item must have been equipped or been otherwise made untradable for a Palette to be used on it\.$', 'אפשר לצבוע רק פריט שכבר לבשתם'),
+    (r'^An item must have been equipped or been otherwise made untradable for a Palette to be used on it\.$', 'אפשר לצבוע רק פריט שכבר לבשתם, או שכבר לא עובר בטרייד מסיבה אחרת'),
     (r'^Outfit items that can be recolored with Palettes are marked with the Aurora Badge.+$', 'פריט שאפשר לצבוע מסומן בסמל {{Aurora}}'),
     (r'^Can be used at Henesys Skin-Care to change your skin color to a color of your choice\.$', 'בוחרים צבע עור ב-{{Henesys Skin-Care}}'),
     (r'^The (.+?) contains one random (?:festive )?equip item from the below list:$', 'בכל קופסה פריט אקראי אחד מהרשימה.'),
     (r"^The Mystery Style Coupons can be taken to .+$", 'הקופון משנה תספורת או פנים לסגנון אקראי מהרשימה, ב-{{Hair Salon}} או ב-{{Plastic Surgery}}.'),
     (r'^Exchange your Aurora Stamps for these (?:holiday|Turkey Day)-themed limited-time items in the Aurora Stamp Shop!$', 'פריטים לזמן מוגבל, תמורת {{Aurora Stamps}}.'),
-    (r'^Any unwanted items can be traded to other players or exchanged for Aurora Stamps .+$', 'פריט שלא רוצים: מוכרים, או מחליפים ב-{{Aurora Stamps}} בקליק ימני לפני שלובשים.'),
-    (r'^\[Update Dec 16\] The current run of the Mystery Fashion Crate has been extended until .+$', 'המכירה הוארכה בשבוע.'),
+    (r'^Any unwanted items can be traded to other players or exchanged for Aurora Stamps .+$', 'פריט שלא רוצים אפשר להעביר לשחקן אחר, או להחליף ב-{{Aurora Stamps}} בקליק ימני לפני שלובשים אותו.'),
+    (r'^\[Update Dec 16\] The current run of the Mystery Fashion Crate has been extended until .+$', 'המכירה הוארכה.'),
     (r'^If you receive items from Mystery Fashion Crates that you do not want, .+$', 'בגד שלא רוצים מהקופסאות מחליפים בבול אחד, בקליק ימני לפני שלובשים. תלבושת של {{Signature Style Collection}} שלא נפתחה שווה `2` בולים.'),
     (r'^When you collect enough stamps, double-click .+$', 'קליק כפול על הבולים בתיק פותח את החנות.'),
     (r'^New skin colors available .+$', None), (r'^Available in Classic World:$', None), (r'^Weapon Cover Restrictions:$', None), (r'^Check out the special outfits .+$', None),
@@ -171,7 +171,7 @@ def sale(body, year, maint):
         if li and ln.startswith('Duration:') and item:
             d = re.search(r'(\d+) days', ln)
             r = re.search(r'resulting item has a (\d+)-day', ln)
-            item['dur'] = (f'`{d[1]}` ימים' if d else 'לתמיד') + (f', והפריט עצמו `{r[1]}`' if r else '')
+            item['dur'] = (f'`{d[1]}` ימים' if d else 'לתמיד') + (f', והפריט עצמו `{r[1]}` ימים' if r else '')
             continue
         strong = li and re.match(r'^- \*+ ?[^*]+\*+ ?(?:\((\d+)-day duration\))?$', raw)
         if strong and item and item.get('pack') is not None:

@@ -203,6 +203,9 @@ for p in posts.values():
             if b['t'] == 'slower':
                 for r in b['rows']:
                     names |= {r[0], *r[1]}
+for p in posts.values():   # the banner of a post with no picture of its own (Idan 18/12)
+    if isinstance(p.get('banner'), dict) and p['banner'].get('pic') and not p['banner']['pic'].startswith('@'):
+        names.add(p['banner']['pic'])
 maps = {n: world['maps'][n] for n in sorted(names) if n in world['maps']}
 mobs, its = {}, {}
 for n in sorted(names | {m for v in maps.values() for m in v['mobs']}):
@@ -283,6 +286,16 @@ dump(SITE / 'catalog.json', {'maps': maps, 'mobs': mobs, 'items': its})
 
 # ---------- written ----------
 index = {'cats': CATS, 'posts': [], 'now': []}
+def rule_banner(p):
+    # a maintenance, read by rules: the wrench and how long the servers were down
+    for s in p.get('sections') or []:
+        for b in s.get('blocks') or []:
+            if b.get('t') == 'maint' and b.get('start') and b.get('end'):
+                h = round((datetime.fromisoformat(b['end'].replace('Z', '+00:00')) - datetime.fromisoformat(b['start'].replace('Z', '+00:00'))).total_seconds() / 3600)
+                return {'pic': '@k:maint', 'tag': 'רק החנות סגורה' if 'Cash Shop' in (p.get('title') or '') else f'סגור {h} שעות', 'dir': None}
+    return None
+
+
 def nexon_cover(r):
     # Nexon's own picture for the post, but not its generic 'news post' banner, which says nothing
     u = r.get('imageThumbnail')
@@ -294,8 +307,10 @@ for i in sorted(posts, key=lambda k: (posts[k]['date'], k), reverse=True):
     full = {kept[u]['to']: u for (k, _), u in used.items() if k == i and u and kept.get(u) and kept[u]['still']}
     p.update(id=i, url=f"https://www.nexon.com/maplestory/news/{raw[i]['category']}/{i}", full=full or None,
              cover=nexon_cover(raw[i]))   # Idan 18/12: a picture opens a post only when it says something
+    if not p['cover'] and not p.get('banner'):
+        p['banner'] = rule_banner(p)
     dump(SITE / f'posts/{i}.json', p)
-    index['posts'].append({k: p.get(k) for k in ('id', 'cat', 'date', 'title', 'line', 'cover', 'version', 'en')})
+    index['posts'].append({k: p.get(k) for k in ('id', 'cat', 'date', 'title', 'line', 'cover', 'banner', 'version', 'en')})
     for s in p['sections']:
         if s.get('when') and (p['cat'] in ('sale', 'events') or s.get('group') or s.get('now')):
             pic = s.get('thumb') or next((y.get('img') for b in s['blocks'] if b['t'] == 'sale' for y in b['items'] if y.get('img')), None) or next((b['days'][0][0][0] for b in s['blocks'] if b['t'] == 'days'), None)
@@ -310,7 +325,7 @@ for f in (ROOT / 'work').glob('*.txt'):
     if int(f.stem) not in work:
         f.unlink()
 for i in work:
-    t = f"{raw[i]['name']}\n{raw[i]['liveDate'][:10]}\nMAINTENANCES (UTC): {'; '.join(f'{iso(m["start"])} to {iso(m["end"])}' for m in sorted(maint.values(), key=lambda m: m['start'])[-6:] if not m['shop'])}\nPICTURES: {' '.join(sorted(pics[i]))}\n\n" + '\n'.join(parse.text(raw[i]['body'])) + '\n'
+    t = f"{raw[i]['name']}\n{raw[i]['liveDate'][:10]}\nMAINTENANCES (UTC): {'; '.join(f'{iso(m["start"])} to {iso(m["end"])}' for m in sorted(maint.values(), key=lambda m: m['start'])[-6:] if not m['shop'])}\nNEXON PICTURE: {'its own picture, no banner' if nexon_cover(raw[i]) else 'the generic banner, write a banner'}\nPICTURES: {' '.join(sorted(pics[i]))}\n\n" + '\n'.join(parse.text(raw[i]['body'])) + '\n'
     f = ROOT / f'work/{i}.txt'
     if not f.exists() or f.read_text(encoding='utf-8') != t:
         f.parent.mkdir(exist_ok=True)

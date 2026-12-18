@@ -12,7 +12,7 @@ HEB = re.compile(r'[֐-׿]')
 FILE = re.compile(r"^[\w.+'()%-]+\.(png|gif|jpe?g|webp)$", re.I)
 WHEN = re.compile(r'^20\d\d-\d\d-\d\dT\d\d:\d\dZ$')
 KINDS = {'easy', 'hard', 'new', 'fix', 'change', 'do', 'gift'}
-TOP = {'id', 'stamp', 'cat', 'date', 'version', 'title', 'line', 'short', 'fold', 'more', 'cover', 'sections'}
+TOP = {'id', 'stamp', 'cat', 'date', 'version', 'title', 'line', 'short', 'fold', 'more', 'cover', 'banner', 'sections'}
 SEC = {'id', 'title', 'sub', 'when', 'thumb', 'lead', 'group', 'now', 'chip', 'blocks'}
 
 
@@ -61,6 +61,14 @@ def check(c, files):
         say('date', 'YYYY-MM-DD')
     for x in rows(c.get('short'), 'short', None, 4):
         s(x, 'short', 90, True)
+    bn = c.get('banner')
+    if bn is not None:
+        if not isinstance(bn, dict) or set(bn) - {'pic', 'tag', 'dir'} or not isinstance(bn.get('pic'), str):
+            say('banner', '{"pic": <a game name>, "tag": <2-3 Hebrew words>, "dir": up|down|new|null}')
+        else:
+            s(bn.get('tag'), 'banner tag', 16, True)
+            if bn.get('dir') not in (None, 'up', 'down', 'new'):
+                say('banner', 'dir is up, down, new or null')
     if c.get('cover') is not None:
         say('cover', 'no cover: the post opens with Nexon\'s picture or none')
     seen = set()
@@ -155,7 +163,8 @@ def names(c, root):
     """a {Name} with no picture in the data"""
     w = json.loads((root / 'data/world.json').read_text(encoding='utf-8'))
     ok = set(w['maps']) | set(w['mobs']) | set(json.loads((root / 'data/items.json').read_text(encoding='utf-8')))
-    return [f'{{{n}}} is not in data/: write {{{{{n}}}}}' for n in sorted({n for t in texts(c) for n in re.findall(r'(?<!\{)\{([^{}]+)\}(?!\})', t)} - ok)]
+    bad = [f'banner picture {c["banner"]["pic"]} is not in data/' for _ in [0] if isinstance(c.get('banner'), dict) and isinstance(c['banner'].get('pic'), str) and c['banner']['pic'] not in ok]
+    return bad + [f'{{{n}}} is not in data/: write {{{{{n}}}}}' for n in sorted({n for t in texts(c) for n in re.findall(r'(?<!\{)\{([^{}]+)\}(?!\})', t)} - ok)]
 
 
 if __name__ == '__main__':
