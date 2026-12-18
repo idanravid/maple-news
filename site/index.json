@@ -36,8 +36,7 @@
    "cover": null,
    "banner": {
     "pic": "Steely Throwing Knives",
-    "name": "סטילי",
-    "tag": "נופלים פחות",
+    "tag": "סטילי נופלים פחות",
     "dir": "down"
    },
    "version": "3.1.0",
@@ -63,8 +62,7 @@
    "cover": null,
    "banner": {
     "pic": "@k:maint",
-    "name": "השרתים",
-    "tag": "סגורים 4 שעות",
+    "tag": "השרתים סגורים 4 שעות",
     "dir": null
    },
    "version": "3.0.0",
@@ -123,8 +121,7 @@
    "cover": null,
    "banner": {
     "pic": "Black Sack: Mushmom",
-    "name": "Black Sack",
-    "tag": "חוזר למשחק",
+    "tag": "Black Sack חוזר למשחק",
     "dir": "new"
    },
    "version": "2.1.0",
@@ -139,8 +136,7 @@
    "cover": null,
    "banner": {
     "pic": "@k:maint",
-    "name": "Cash Shop",
-    "tag": "סגור 3 שעות",
+    "tag": "ה-Cash Shop סגור 3 שעות",
     "dir": null
    },
    "version": null,
@@ -155,8 +151,7 @@
    "cover": null,
    "banner": {
     "pic": "@k:maint",
-    "name": "השרתים",
-    "tag": "סגורים 5 שעות",
+    "tag": "השרתים סגורים 5 שעות",
     "dir": null
    },
    "version": "2.0.0",
@@ -193,8 +188,7 @@
    "cover": null,
    "banner": {
     "pic": "Mysterious Meso Pouch",
-    "name": "מסוס",
-    "tag": "נגבה מסוחרי RMT",
+    "tag": "מסוס נגבים מסוחרי RMT",
     "dir": null
    },
    "version": null,
