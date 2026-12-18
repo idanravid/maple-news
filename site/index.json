@@ -33,7 +33,7 @@
    "date": "2026-12-17",
    "title": "תיקונים ואיזון אחרי העדכון הגדול",
    "line": "תשע מפות השתפרו, ו-Steelies נופלים פחות",
-   "cover": "@map:Monkey Swamp II",
+   "cover": null,
    "version": "3.1.0",
    "en": null
   },
@@ -53,7 +53,7 @@
    "date": "2026-12-09",
    "title": "עדכון לגרסה 3.0.0",
    "line": "השרתים היו סגורים",
-   "cover": "https://g.nexonstatic.com/media/zrifjpjb/wgc-3058-260325-generic-banners-for-classic-world-webposts-news-post-540x304.jpg",
+   "cover": null,
    "version": "3.0.0",
    "en": null
   },
@@ -103,7 +103,7 @@
    "date": "2026-11-24",
    "title": "תיקונים לעדכון של נובמבר",
    "line": "יותר מפלצות ב-Ant Tunnel, ו-Black Sack חוזר",
-   "cover": "@map:Ant Tunnel Park",
+   "cover": null,
    "version": "2.1.0",
    "en": null
   },
@@ -113,7 +113,7 @@
    "date": "2026-11-19",
    "title": "תחזוקת Cash Shop",
    "line": "המשחק עצמו נשאר פתוח",
-   "cover": "https://g.nexonstatic.com/media/sjefpkas/wgc-3058-260325-generic-banners-for-classic-world-webposts-news-post-540x304.jpg",
+   "cover": null,
    "version": null,
    "en": null
   },
@@ -123,7 +123,7 @@
    "date": "2026-11-18",
    "title": "עדכון לגרסה 2.0.0",
    "line": "השרתים היו סגורים",
-   "cover": "https://g.nexonstatic.com/media/sjefpkas/wgc-3058-260325-generic-banners-for-classic-world-webposts-news-post-540x304.jpg",
+   "cover": null,
    "version": "2.0.0",
    "en": null
   },
@@ -153,7 +153,7 @@
    "date": "2026-10-22",
    "title": "מערכת חובות נגד סחר בכסף אמיתי",
    "line": "מי שסחר במזו בכסף אמיתי יחזיר אותו",
-   "cover": "https://g.nexonstatic.com/media/qedhelhq/wgc-3058-260325-generic-banners-for-classic-world-webposts-news-post-540x304.jpg",
+   "cover": null,
    "version": null,
    "en": null
   }
