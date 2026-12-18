@@ -38,14 +38,13 @@ No HTML, no links, no direction characters.
 ## The file
 
 ```json
-{"id": 50498, "stamp": "<the stamp from todo.json>", "date": "2026-12-17", "version": "3.1.0", "title": "", "line": "", "short": ["", ""], "fold": false, "more": null, "cover": null, "sections": []}
+{"id": 50498, "stamp": "<the stamp from todo.json>", "date": "2026-12-17", "version": "3.1.0", "title": "", "line": "", "short": ["", ""], "fold": false, "more": null, "sections": []}
 ```
 
 - `date`: for a patch, the day it entered the game; for anything else, the post's own day. `version`: only when the post names one. `line`: one line under the title in the list.
 - `fold`: true when there are more than 8 sections; each then opens at a tap and needs `thumb` and `lead`.
 - `more`: the id of the full patch notes, for a preview of them, when that post is in `content/`. A sentence that only sends to another post is left out.
-- `version`, `line`, `fold`, `more` and `cover` may be left out.
-- `cover`: null for Nexon's own picture. For a patch that came inside a maintenance post, `@map:<a map it changed>`.
+- `version`, `line`, `fold` and `more` may be left out. There is no cover field: a post opens with Nexon's own picture, or with none when Nexon's is its generic banner.
 
 A section: `{"id": "pq", "title": "עד 40 אותיות", "sub": "The Road Home", "when": ["2026-12-09T19:00Z", "2027-01-05T23:59Z"], "thumb": "file.png", "lead": "", "group": "איוונטי החג", "now": true, "chip": ["⚔️", "פארטי קווסט"], "blocks": []}`. All but `id`, `title` and `blocks` may be left out. `group` opens a new heading over this section and the ones after it. `now` puts an event of a patch in the front page's list of what is on now (in a post of the kind `events`, a section with `when` is there by itself); one row for a festival with many parts is enough. `chip` (up to three sections) is a button to it at the top. An in-game event is "איוונט" (plural "איוונטים"), never "אירוע". A title starts with a Hebrew word, never with an English name: the English name goes in `sub` ("עיירת החג פתוחה" with `sub` "Happyville", not "Happyville פתוחה").
 

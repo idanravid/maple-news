@@ -61,8 +61,8 @@ def check(c, files):
         say('date', 'YYYY-MM-DD')
     for x in rows(c.get('short'), 'short', None, 4):
         s(x, 'short', 90, True)
-    if c.get('cover') is not None and not re.match(r'^@(map|mob|ui):.+', str(c['cover'])):
-        say('cover', '@map:<name> only')
+    if c.get('cover') is not None:
+        say('cover', 'no cover: the post opens with Nexon\'s picture or none')
     seen = set()
     for n, e in enumerate(rows(c.get('sections'), 'sections', None, 60)):
         w = f"section {n + 1} ({e.get('id') if isinstance(e, dict) else '?'})"

@@ -194,7 +194,6 @@ world = load(ROOT / 'data/world.json')
 items = load(ROOT / 'data/items.json')
 over = load(ROOT / 'data/pictures.json', {})
 names = set(re.findall(r'(?<!\{)\{([^{}"\\]+)\}(?!\})', json.dumps([p['sections'] for p in posts.values()] + [p.get('short') for p in posts.values()], ensure_ascii=False)))
-covers = load(ROOT / 'data/covers.json', {})
 for p in posts.values():
     for s in p['sections']:
         if str(s.get('thumb') or '').startswith(('@map:', '@mob:')):
@@ -204,9 +203,6 @@ for p in posts.values():
             if b['t'] == 'slower':
                 for r in b['rows']:
                     names |= {r[0], *r[1]}
-for c in [*covers.values(), *(p.get('cover') for p in posts.values())]:
-    if c and c.startswith('@'):
-        names.add(c.split(':', 1)[1])
 maps = {n: world['maps'][n] for n in sorted(names) if n in world['maps']}
 mobs, its = {}, {}
 for n in sorted(names | {m for v in maps.values() for m in v['mobs']}):
@@ -287,13 +283,17 @@ dump(SITE / 'catalog.json', {'maps': maps, 'mobs': mobs, 'items': its})
 
 # ---------- written ----------
 index = {'cats': CATS, 'posts': [], 'now': []}
+def nexon_cover(r):
+    # Nexon's own picture for the post, but not its generic 'news post' banner, which says nothing
+    u = r.get('imageThumbnail')
+    return None if not u or 'generic-banner' in u else CDN + u
+
+
 for i in sorted(posts, key=lambda k: (posts[k]['date'], k), reverse=True):
     p = walk(posts[i], lambda x, i=i: addr(used[(i, x)]) if isinstance(x, str) and used.get((i, x)) else x)
     full = {kept[u]['to']: u for (k, _), u in used.items() if k == i and u and kept.get(u) and kept[u]['still']}
     p.update(id=i, url=f"https://www.nexon.com/maplestory/news/{raw[i]['category']}/{i}", full=full or None,
-             cover=p.get('cover') or covers.get(str(i)) or (CDN + raw[i]['imageThumbnail'] if raw[i].get('imageThumbnail') else None))
-    if p['cover'] and p['cover'].startswith('@') and p['cover'].split(':', 1)[1] not in {**maps, **mobs}:
-        p['cover'] = CDN + raw[i]['imageThumbnail']
+             cover=nexon_cover(raw[i]))   # Idan 18/12: a picture opens a post only when it says something
     dump(SITE / f'posts/{i}.json', p)
     index['posts'].append({k: p.get(k) for k in ('id', 'cat', 'date', 'title', 'line', 'cover', 'version', 'en')})
     for s in p['sections']:
