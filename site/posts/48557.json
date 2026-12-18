@@ -24,5 +24,11 @@
  "id": 48557,
  "url": "https://www.nexon.com/maplestory/news/maintenance/48557",
  "full": null,
- "cover": null
+ "cover": null,
+ "banner": {
+  "pic": "@k:maint",
+  "name": "השרתים",
+  "tag": "סגורים 5 שעות",
+  "dir": null
+ }
 }

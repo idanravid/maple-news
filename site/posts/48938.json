@@ -24,5 +24,11 @@
  "id": 48938,
  "url": "https://www.nexon.com/maplestory/news/maintenance/48938",
  "full": null,
- "cover": null
+ "cover": null,
+ "banner": {
+  "pic": "@k:maint",
+  "name": "Cash Shop",
+  "tag": "סגור 3 שעות",
+  "dir": null
+ }
 }

@@ -32,8 +32,14 @@
    "cat": "game",
    "date": "2026-12-17",
    "title": "תיקונים ואיזון אחרי העדכון הגדול",
-   "line": "תשע מפות השתפרו, ו-Steelies נופלים פחות",
+   "line": "תשע מפות אימון השתפרו, ו-Steelies נופלים פחות",
    "cover": null,
+   "banner": {
+    "pic": "Steely Throwing Knives",
+    "name": "סטילי",
+    "tag": "נופלים פחות",
+    "dir": "down"
+   },
    "version": "3.1.0",
    "en": null
   },
@@ -44,6 +50,7 @@
    "title": "קופסת החג חדשה",
    "line": "ועוד: תספורות ופנים, רישיון חנות, מבצעי בולים",
    "cover": "https://g.nexonstatic.com/media/m4hhdzhs/540x304-december-16-cash-shop-update-maplestory-classic-world.jpg",
+   "banner": null,
    "version": null,
    "en": null
   },
@@ -54,6 +61,12 @@
    "title": "עדכון לגרסה 3.0.0",
    "line": "השרתים היו סגורים",
    "cover": null,
+   "banner": {
+    "pic": "@k:maint",
+    "name": "השרתים",
+    "tag": "סגורים 4 שעות",
+    "dir": null
+   },
    "version": "3.0.0",
    "en": null
   },
@@ -64,6 +77,7 @@
    "title": "העדכון הגדול של דצמבר",
    "line": "Hearth and Hollow: גילדות, בוס חדש ואיוונטי חג",
    "cover": "https://g.nexonstatic.com/media/2imfksls/v3patchnotes-540x304.jpg",
+   "banner": null,
    "version": "3.0.0",
    "en": null
   },
@@ -74,6 +88,7 @@
    "title": "תספורות ופנים",
    "line": "ועוד: רישיון חנות, מבצעי בולים, קופסת אופנה",
    "cover": "https://g.nexonstatic.com/media/izupib5b/540x304-december-9-cash-shop-update-maplestory-classic-world.jpg",
+   "banner": null,
    "version": null,
    "en": null
   },
@@ -84,6 +99,7 @@
    "title": "הצצה לעדכון דצמבר",
    "line": "מה מגיע ב-Hearth and Hollow",
    "cover": "https://g.nexonstatic.com/media/23embue5/261202-wgc-3816-mscw-novupdate-forgottenhollow-pq-540x304-fix.png",
+   "banner": null,
    "version": null,
    "en": null
   },
@@ -94,6 +110,7 @@
    "title": "קופסת אופנה חדשה",
    "line": "ועוד: מבצעי בולים, תספורות ופנים, רישיון חנות במבצע",
    "cover": "https://g.nexonstatic.com/media/rtrj1viv/news-post-540x304-december-2-cash-shop-update-maplestory-classic-world.jpg",
+   "banner": null,
    "version": null,
    "en": null
   },
@@ -101,9 +118,15 @@
    "id": 49052,
    "cat": "game",
    "date": "2026-11-24",
-   "title": "תיקונים לעדכון של נובמבר",
-   "line": "יותר מפלצות ב-Ant Tunnel, ו-Black Sack חוזר",
+   "title": "יותר מפלצות במפות, ו-Black Sack חוזר",
+   "line": "תרנגולי ההודו חלשים יותר ומופיעים לבד בעיירות",
    "cover": null,
+   "banner": {
+    "pic": "Black Sack: Mushmom",
+    "name": "Black Sack",
+    "tag": "חוזר למשחק",
+    "dir": "new"
+   },
    "version": "2.1.0",
    "en": null
   },
@@ -114,6 +137,12 @@
    "title": "תחזוקת Cash Shop",
    "line": "המשחק עצמו נשאר פתוח",
    "cover": null,
+   "banner": {
+    "pic": "@k:maint",
+    "name": "Cash Shop",
+    "tag": "סגור 3 שעות",
+    "dir": null
+   },
    "version": null,
    "en": null
   },
@@ -124,6 +153,12 @@
    "title": "עדכון לגרסה 2.0.0",
    "line": "השרתים היו סגורים",
    "cover": null,
+   "banner": {
+    "pic": "@k:maint",
+    "name": "השרתים",
+    "tag": "סגורים 5 שעות",
+    "dir": null
+   },
    "version": "2.0.0",
    "en": null
   },
@@ -134,6 +169,7 @@
    "title": "עולם חדש ו-14 ימים של מתנות",
    "line": "Zenith נפתח, ו-The New Journey Begins חוזר",
    "cover": "https://g.nexonstatic.com/media/4qnptvxp/zenith-540x304.jpg",
+   "banner": null,
    "version": null,
    "en": null
   },
@@ -144,6 +180,7 @@
    "title": "הצצה לעדכון נובמבר",
    "line": "מה מגיע ב-Forgotten Hollow",
    "cover": "https://g.nexonstatic.com/media/yqninpfx/261111-wgc-3642-mscw-novupdate-forgottenhollow-540x304.png",
+   "banner": null,
    "version": null,
    "en": null
   },
@@ -152,8 +189,14 @@
    "cat": "news",
    "date": "2026-10-22",
    "title": "מערכת חובות נגד סחר בכסף אמיתי",
-   "line": "מי שסחר במזו בכסף אמיתי יחזיר אותו",
+   "line": "חשבונות שסחרו בכסף אמיתי צריכים להחזיר מסוס",
    "cover": null,
+   "banner": {
+    "pic": "Mysterious Meso Pouch",
+    "name": "מסוס",
+    "tag": "נגבה מסוחרי RMT",
+    "dir": null
+   },
    "version": null,
    "en": null
   }
@@ -307,7 +350,7 @@
    "key": "The New Journey Begins",
    "post": 48552,
    "sec": "journey",
-   "title": "המסע החדש",
+   "title": "איוונט פרס יומי",
    "sub": "The New Journey Begins",
    "when": [
     "2026-11-18T18:37Z",
