@@ -35,6 +35,8 @@ def check(c, files):
             say(w, 'a hidden direction mark')
         if 'אירוע' in x:
             say(w, 'an in-game event is איוונט, not אירוע')
+        if re.search(r'(?<![א-ת])[בהמולכש]?מזו(?![א-ת])', x):
+            say(w, 'mesos are מסוס, not מזו')
         if he and not HEB.search(x):
             say(w, 'not in Hebrew')
 
