@@ -293,7 +293,7 @@ def rule_banner(p):
             if b.get('t') == 'maint' and b.get('start') and b.get('end'):
                 h = round((datetime.fromisoformat(b['end'].replace('Z', '+00:00')) - datetime.fromisoformat(b['start'].replace('Z', '+00:00'))).total_seconds() / 3600)
                 shop = 'Cash Shop' in (p.get('title') or '')
-                return {'pic': '@k:maint', 'name': 'Cash Shop' if shop else 'השרתים', 'tag': f'סגור {h} שעות' if shop else f'סגורים {h} שעות', 'dir': None}
+                return {'pic': '@k:maint', 'tag': f'ה-Cash Shop סגור {h} שעות' if shop else f'השרתים סגורים {h} שעות', 'dir': None}
     return None
 
 

@@ -65,11 +65,10 @@ def check(c, files):
         s(x, 'short', 90, True)
     bn = c.get('banner')
     if bn is not None:
-        if not isinstance(bn, dict) or set(bn) - {'pic', 'name', 'tag', 'dir'} or not isinstance(bn.get('pic'), str):
+        if not isinstance(bn, dict) or set(bn) - {'pic', 'tag', 'dir'} or not isinstance(bn.get('pic'), str):
             say('banner', '{"pic": <a game name>, "tag": <2-3 Hebrew words>, "dir": up|down|new|null}')
         else:
-            s(bn.get('tag'), 'banner tag', 16, True)
-            s(bn.get('name'), 'banner name', 22)
+            s(bn.get('tag'), 'banner tag', 26, True)
             if bn.get('dir') not in (None, 'up', 'down', 'new'):
                 say('banner', 'dir is up, down, new or null')
     if c.get('cover') is not None:
