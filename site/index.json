@@ -28,6 +28,17 @@
  ],
  "posts": [
   {
+   "id": 49640,
+   "cat": "sale",
+   "date": "2026-12-23",
+   "title": "קופסת אופנה חדשה",
+   "line": "ועוד: תספורות ופנים, קופסת החג, רישיון חנות",
+   "cover": "https://g.nexonstatic.com/media/ckagwaor/540x304-december-23-cash-shop-update-maplestory-classic-world.jpg",
+   "banner": null,
+   "version": null,
+   "en": null
+  },
+  {
    "id": 50498,
    "cat": "game",
    "date": "2026-12-17",
@@ -97,17 +108,6 @@
    "title": "הצצה לעדכון דצמבר",
    "line": "מה מגיע ב-Hearth and Hollow",
    "cover": "https://g.nexonstatic.com/media/23embue5/261202-wgc-3816-mscw-novupdate-forgottenhollow-pq-540x304-fix.png",
-   "banner": null,
-   "version": null,
-   "en": null
-  },
-  {
-   "id": 48936,
-   "cat": "sale",
-   "date": "2026-12-02",
-   "title": "קופסת אופנה חדשה",
-   "line": "ועוד: מבצעי בולים, תספורות ופנים, רישיון חנות במבצע",
-   "cover": "https://g.nexonstatic.com/media/rtrj1viv/news-post-540x304-december-2-cash-shop-update-maplestory-classic-world.jpg",
    "banner": null,
    "version": null,
    "en": null
@@ -197,8 +197,32 @@
  ],
  "now": [
   {
+   "key": "Mystery Fashion Crate Update",
+   "post": 49640,
+   "sec": "mystery-fashion-crate-update",
+   "title": "קופסת אופנה",
+   "sub": "Mystery Fashion Crate Update",
+   "when": [
+    "2026-12-23T08:00Z",
+    "2027-01-06T07:59Z"
+   ],
+   "pic": "https://g.nexonstatic.com/media/repja45x/mystery-fashion-crate-icon-global-maplestory-classic-world.png"
+  },
+  {
+   "key": "Mystery Styles Update",
+   "post": 49640,
+   "sec": "mystery-styles-update",
+   "title": "תספורות ופנים",
+   "sub": "Mystery Styles Update",
+   "when": [
+    "2026-12-23T08:00Z",
+    "2026-12-30T07:59Z"
+   ],
+   "pic": "https://g.nexonstatic.com/media/aeblkptt/mystery-hair-coupon-maplestory-classic-world.png"
+  },
+  {
    "key": "Holiday Mystery Fashion Crate",
-   "post": 49468,
+   "post": 49640,
    "sec": "holiday-mystery-fashion-crate",
    "title": "קופסת החג",
    "sub": "Holiday Mystery Fashion Crate",
@@ -209,20 +233,8 @@
    "pic": "https://g.nexonstatic.com/media/yiybrovn/holiday-mystery-fashion-crate-december-16-cash-shop-update-maplestory-classic-world.png"
   },
   {
-   "key": "Mystery Styles Update",
-   "post": 49468,
-   "sec": "mystery-styles-update",
-   "title": "תספורות ופנים",
-   "sub": "Mystery Styles Update",
-   "when": [
-    "2026-12-09T19:00Z",
-    "2026-12-23T07:59Z"
-   ],
-   "pic": "https://g.nexonstatic.com/media/aeblkptt/mystery-hair-coupon-maplestory-classic-world.png"
-  },
-  {
    "key": "Holiday Store Permit",
-   "post": 49468,
+   "post": 49640,
    "sec": "holiday-store-permit",
    "title": "רישיון חנות",
    "sub": "Holiday Store Permit",
@@ -234,7 +246,7 @@
   },
   {
    "key": "Aurora Stamp Deals",
-   "post": 49468,
+   "post": 49640,
    "sec": "aurora-stamp-deals",
    "title": "מבצעי בולים",
    "sub": "Aurora Stamp Deals",
@@ -245,20 +257,8 @@
    "pic": "https://g.nexonstatic.com/media/wx3f1jdj/green-christmas-recharger-chair-holiday-aurora-stamp-rewards-december-9-cash-shop-update-maplestory-classic-world.png"
   },
   {
-   "key": "Mystery Fashion Crate Update",
-   "post": 49468,
-   "sec": "mystery-fashion-crate-update",
-   "title": "קופסת אופנה",
-   "sub": "Mystery Fashion Crate Update",
-   "when": [
-    "2026-12-02T08:00Z",
-    "2026-12-23T07:59Z"
-   ],
-   "pic": "https://g.nexonstatic.com/media/repja45x/mystery-fashion-crate-icon-global-maplestory-classic-world.png"
-  },
-  {
    "key": "Aurora Stamp Shop Season 1",
-   "post": 49468,
+   "post": 49640,
    "sec": "aurora-stamp-shop-season-1",
    "title": "חנות הבולים",
    "sub": "Aurora Stamp Shop Season 1",
@@ -270,7 +270,7 @@
   },
   {
    "key": "Aurora Mystery Fashion Crate",
-   "post": 49468,
+   "post": 49640,
    "sec": "aurora-mystery-fashion-crate",
    "title": "קופסת Aurora",
    "sub": "Aurora Mystery Fashion Crate",
@@ -327,18 +327,6 @@
     "2026-12-09T15:00Z"
    ],
    "pic": "https://g.nexonstatic.com/media/chzn3tek/regular-store-permit-founders-access-cash-shop-maplestory-classic-world.png"
-  },
-  {
-   "key": "Black Friday Mystery Fashion Crate",
-   "post": 48936,
-   "sec": "black-friday-mystery-fashion-crate",
-   "title": "קופסת Black Friday",
-   "sub": "Black Friday Mystery Fashion Crate",
-   "when": [
-    "2026-11-25T08:00Z",
-    "2026-12-02T07:59Z"
-   ],
-   "pic": "https://g.nexonstatic.com/media/y4tfxrrx/black-friday-mystery-fashion-crate-icon-maplestory-classic-world.png"
   },
   {
    "key": "The New Journey Begins",
