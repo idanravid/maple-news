@@ -28,6 +28,17 @@
  ],
  "posts": [
   {
+   "id": 49982,
+   "cat": "sale",
+   "date": "2026-12-30",
+   "title": "תספורות ופנים",
+   "line": "ועוד: קופסת אופנה, חנות הבולים, קופסת Aurora",
+   "cover": "https://g.nexonstatic.com/media/ejvnaue2/news-post-540x304-december-30-cash-shop-update-maplestory-classic-world.jpg",
+   "banner": null,
+   "version": null,
+   "en": null
+  },
+  {
    "id": 49640,
    "cat": "sale",
    "date": "2026-12-23",
@@ -88,17 +99,6 @@
    "cover": "https://g.nexonstatic.com/media/2imfksls/v3patchnotes-540x304.jpg",
    "banner": null,
    "version": "3.0.0",
-   "en": null
-  },
-  {
-   "id": 49176,
-   "cat": "sale",
-   "date": "2026-12-09",
-   "title": "תספורות ופנים",
-   "line": "ועוד: רישיון חנות, מבצעי בולים, קופסת אופנה",
-   "cover": "https://g.nexonstatic.com/media/izupib5b/540x304-december-9-cash-shop-update-maplestory-classic-world.jpg",
-   "banner": null,
-   "version": null,
    "en": null
   },
   {
@@ -197,8 +197,20 @@
  ],
  "now": [
   {
+   "key": "Mystery Styles Update",
+   "post": 49982,
+   "sec": "mystery-styles-update",
+   "title": "תספורות ופנים",
+   "sub": "Mystery Styles Update",
+   "when": [
+    "2026-12-30T08:00Z",
+    "2027-01-13T07:59Z"
+   ],
+   "pic": "https://g.nexonstatic.com/media/aeblkptt/mystery-hair-coupon-maplestory-classic-world.png"
+  },
+  {
    "key": "Mystery Fashion Crate Update",
-   "post": 49640,
+   "post": 49982,
    "sec": "mystery-fashion-crate-update",
    "title": "קופסת אופנה",
    "sub": "Mystery Fashion Crate Update",
@@ -209,56 +221,8 @@
    "pic": "https://g.nexonstatic.com/media/repja45x/mystery-fashion-crate-icon-global-maplestory-classic-world.png"
   },
   {
-   "key": "Mystery Styles Update",
-   "post": 49640,
-   "sec": "mystery-styles-update",
-   "title": "תספורות ופנים",
-   "sub": "Mystery Styles Update",
-   "when": [
-    "2026-12-23T08:00Z",
-    "2026-12-30T07:59Z"
-   ],
-   "pic": "https://g.nexonstatic.com/media/aeblkptt/mystery-hair-coupon-maplestory-classic-world.png"
-  },
-  {
-   "key": "Holiday Mystery Fashion Crate",
-   "post": 49640,
-   "sec": "holiday-mystery-fashion-crate",
-   "title": "קופסת החג",
-   "sub": "Holiday Mystery Fashion Crate",
-   "when": [
-    "2026-12-16T08:00Z",
-    "2026-12-30T07:59Z"
-   ],
-   "pic": "https://g.nexonstatic.com/media/yiybrovn/holiday-mystery-fashion-crate-december-16-cash-shop-update-maplestory-classic-world.png"
-  },
-  {
-   "key": "Holiday Store Permit",
-   "post": 49640,
-   "sec": "holiday-store-permit",
-   "title": "רישיון חנות",
-   "sub": "Holiday Store Permit",
-   "when": [
-    "2026-12-09T19:00Z",
-    "2026-12-30T07:59Z"
-   ],
-   "pic": "https://g.nexonstatic.com/media/fltjusly/holiday-store-permit-december-16-cash-shop-update-maplestory-classic-world.png"
-  },
-  {
-   "key": "Aurora Stamp Deals",
-   "post": 49640,
-   "sec": "aurora-stamp-deals",
-   "title": "מבצעי בולים",
-   "sub": "Aurora Stamp Deals",
-   "when": [
-    "2026-12-09T19:00Z",
-    "2026-12-29T23:59Z"
-   ],
-   "pic": "https://g.nexonstatic.com/media/wx3f1jdj/green-christmas-recharger-chair-holiday-aurora-stamp-rewards-december-9-cash-shop-update-maplestory-classic-world.png"
-  },
-  {
    "key": "Aurora Stamp Shop Season 1",
-   "post": 49640,
+   "post": 49982,
    "sec": "aurora-stamp-shop-season-1",
    "title": "חנות הבולים",
    "sub": "Aurora Stamp Shop Season 1",
@@ -270,7 +234,7 @@
   },
   {
    "key": "Aurora Mystery Fashion Crate",
-   "post": 49640,
+   "post": 49982,
    "sec": "aurora-mystery-fashion-crate",
    "title": "קופסת Aurora",
    "sub": "Aurora Mystery Fashion Crate",
@@ -279,6 +243,42 @@
     "2027-01-13T07:59Z"
    ],
    "pic": "https://g.nexonstatic.com/media/2gtbora5/aurora-mystery-fashion-crate-icon-founders-access-cash-shop-maplestory-classic-world.png"
+  },
+  {
+   "key": "Holiday Mystery Fashion Crate",
+   "post": 49982,
+   "sec": "holiday-mystery-fashion-crate",
+   "title": "קופסת החג",
+   "sub": "Holiday Mystery Fashion Crate",
+   "when": [
+    "2026-12-16T08:00Z",
+    "2026-12-30T07:59Z"
+   ],
+   "pic": "https://g.nexonstatic.com/media/yiybrovn/holiday-mystery-fashion-crate-december-16-cash-shop-update-maplestory-classic-world.png"
+  },
+  {
+   "key": "Holiday Store Permit",
+   "post": 49982,
+   "sec": "holiday-store-permit",
+   "title": "רישיון חנות",
+   "sub": "Holiday Store Permit",
+   "when": [
+    "2026-12-09T19:00Z",
+    "2026-12-30T07:59Z"
+   ],
+   "pic": "https://g.nexonstatic.com/media/fltjusly/holiday-store-permit-december-16-cash-shop-update-maplestory-classic-world.png"
+  },
+  {
+   "key": "Aurora Stamp Deals",
+   "post": 49982,
+   "sec": "aurora-stamp-deals",
+   "title": "מבצעי בולים",
+   "sub": "Aurora Stamp Deals",
+   "when": [
+    "2026-12-09T19:00Z",
+    "2026-12-29T23:59Z"
+   ],
+   "pic": "https://g.nexonstatic.com/media/wx3f1jdj/green-christmas-recharger-chair-holiday-aurora-stamp-rewards-december-9-cash-shop-update-maplestory-classic-world.png"
   },
   {
    "key": "Happyville",
@@ -315,18 +315,6 @@
     "2027-01-19T23:59Z"
    ],
    "pic": "https://g.nexonstatic.com/media/xjxm4s43/winter-box.png"
-  },
-  {
-   "key": "Discounted Regular Store Permit",
-   "post": 49176,
-   "sec": "discounted-regular-store-permit",
-   "title": "רישיון חנות במבצע",
-   "sub": "Discounted Regular Store Permit",
-   "when": [
-    "2026-11-18T18:00Z",
-    "2026-12-09T15:00Z"
-   ],
-   "pic": "https://g.nexonstatic.com/media/chzn3tek/regular-store-permit-founders-access-cash-shop-maplestory-classic-world.png"
   },
   {
    "key": "The New Journey Begins",
