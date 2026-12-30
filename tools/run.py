@@ -319,11 +319,22 @@ for i in sorted(posts, key=lambda k: (posts[k]['date'], k), reverse=True):
             if not any(n['key'] == key for n in index['now']):
                 index['now'].append({'key': key, 'post': i, 'sec': s['id'], 'title': s['title'], 'sub': s.get('sub'), 'when': s['when'], 'pic': pic})
 dump(SITE / 'index.json', index)
+# messages of Nexon's Discord that have no post (tools/message.py): the bot reads their Hebrew in site/messages.json
+messages = {f'd{i}': m for i, m in (load(ROOT / 'data/messages.json', {}) or {}).items()}
+said = {}
+for i, m in messages.items():
+    c, st = load(CONTENT / f'{i}.json'), hashlib.sha256(m['text'].encode()).hexdigest()[:12]
+    if c and c.get('stamp') == st and not validate.message(c):
+        said[i[1:]] = {k: c[k] for k in ('cat', 'title', 'lines')}
+    else:
+        todo.append({'id': i, 'why': 'message', 'stamp': st})
+dump(SITE / 'messages.json', said)
 dump(ROOT / 'todo.json', todo)
 # the posts to translate, beside the code: the translator needs no network
-work = {t['id'] for t in todo if 'sentences' not in t}
+work = {t['id'] for t in todo if 'sentences' not in t and t['why'] != 'message'}
+tell = {t['id'] for t in todo if t['why'] == 'message'}
 for f in (ROOT / 'work').glob('*.txt'):
-    if int(f.stem) not in work:
+    if f.stem not in {str(x) for x in work | tell}:
         f.unlink()
 for i in work:
     t = f"{raw[i]['name']}\n{raw[i]['liveDate'][:10]}\nMAINTENANCES (UTC): {'; '.join(f'{iso(m["start"])} to {iso(m["end"])}' for m in sorted(maint.values(), key=lambda m: m['start'])[-6:] if not m['shop'])}\nNEXON PICTURE: {'its own picture, no banner' if nexon_cover(raw[i]) else 'the generic banner, write a banner'}\nPICTURES: {' '.join(sorted(pics[i]))}\n\n" + '\n'.join(parse.text(raw[i]['body'])) + '\n'
@@ -331,6 +342,10 @@ for i in work:
     if not f.exists() or f.read_text(encoding='utf-8') != t:
         f.parent.mkdir(exist_ok=True)
         f.write_text(t, encoding='utf-8', newline='\n')
+for i in tell:
+    f = ROOT / f'work/{i}.txt'
+    f.parent.mkdir(exist_ok=True)
+    f.write_text(f"{messages[i]['at']}\n\n{messages[i]['text']}\n", encoding='utf-8', newline='\n')
 # what this run saw: the guild's bot compares it with Nexon's list every few minutes and starts the next run when they differ
 sha = lambda t: hashlib.sha256(t.encode()).hexdigest()[:16]
 dump(SITE / 'seen.json', {'list': sha('\n'.join(f"{x['id']}|{x['name']}|{x['liveDate']}" for x in sorted(rows, key=lambda x: -x['id']))), 'since': SINCE, 'posts': {str(i): sha(raw[i]['body']) for i in sorted(show)}})

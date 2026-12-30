@@ -153,6 +153,24 @@ def check(c, files):
     return bad
 
 
+def message(c):
+    """a message of Nexon's Discord, for the guild's bot -> a list of what is wrong"""
+    if not isinstance(c, dict) or set(c) != {'id', 'stamp', 'cat', 'title', 'lines'}:
+        return ['a message is {id, stamp, cat, title, lines}']
+    bad = [] if c['cat'] in ('game', 'events', 'news', 'maint') else ['cat is game, events, news or maint']
+    ls = c['lines']
+    if not isinstance(ls, list) or not 1 <= len(ls) <= 7 or any(not isinstance(x, list) or len(x) != 2 or not all(isinstance(y, str) for y in x) for x in ls):
+        return bad + ['lines: 1 to 7 of ["emoji", "words"]']
+    for w, x, most in [('title', c['title'], 45)] + [(f'line {n + 1}', x[1], 220) for n, x in enumerate(ls)]:
+        if not isinstance(x, str) or not re.match(r'^[א-ת`"\'*]*[א-ת]', x) or len(x) > most:
+            bad.append(f'{w}: opens with a Hebrew word, {most} letters at most')
+        elif re.search(r'https?:|[<>@{}\n]|[\u200b\u200e\u200f\u202a-\u202e\u2066-\u2069\u061c]', re.sub(r'<t:\d+:[tTdDfFR]>', '', x)):
+            bad.append(f'{w}: no link, tag, mark or line break')
+        elif 'אירוע' in x or re.search(r'(?<![א-ת])[בהמולכש]?מזו(?![א-ת])', x):
+            bad.append(f'{w}: איוונט, not אירוע; מסוס, not מזו')
+    return bad + [f'line {n + 1}: the first part is one emoji' for n, x in enumerate(ls) if not 1 <= len(x[0]) <= 8 or re.search(r'[\w<>@:]', x[0])]
+
+
 def texts(x):
     if isinstance(x, list):
         return [t for y in x for t in texts(y)]
@@ -174,6 +192,14 @@ if __name__ == '__main__':
     i = sys.argv[1]
     root = Path(__file__).resolve().parents[1]
     w = root / f'work/{i}.txt'
+    if i.startswith('d'):
+        c = json.loads((root / f'content/{i}.json').read_text(encoding='utf-8'))
+        out = message(c)
+        if w.exists() and not out:
+            num = lambda t: set(re.findall(r'\d[\d,.:]*\d|\d', t))
+            print('numbers of the message that are not in the translation, are they needed?', ', '.join(sorted(num(w.read_text(encoding='utf-8').split('\n', 1)[1]) - num(c['title'] + ' '.join(x[1] for x in c['lines'])))) or 'none')
+        print('\n'.join(out) or 'fit to be shown')
+        sys.exit(bool(out))
     body = None if w.exists() else json.loads(subprocess.run(['curl', '-sf', f'https://g.nexonstatic.com/maplestory/cms/v1/news/{i}'], capture_output=True, check=True).stdout)['body']
     files = set(w.read_text(encoding='utf-8').split('PICTURES: ', 1)[1].split('\n', 1)[0].split()) if w.exists() else {u.split('/')[-1].split('?')[0] for u in re.findall(r'<img[^>]*src="([^"]*)"', body)}
     try:

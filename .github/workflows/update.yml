@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '3-59/5 * * * *'
   workflow_dispatch:
+    inputs:
+      message:
+        description: 'A message of Nexon''s that is only on its Discord, from the guild''s bot: {"id", "at", "text"}'
+        required: false
   push:
     branches: ['claude/**', main]
     paths: ['content/**', 'tools/**', 'data/**']
@@ -32,7 +36,7 @@ jobs:
         # only content/ is taken, and only files that are fit to be shown: whatever else a branch holds stays out
         run: |
           git fetch --quiet --depth 1 origin "refs/heads/$BRANCH"
-          git ls-tree --name-only FETCH_HEAD content/ | grep -E '^content/([0-9]+|say)\.json$' | while read -r f; do
+          git ls-tree --name-only FETCH_HEAD content/ | grep -E '^content/(d?[0-9]+|say)\.json$' | while read -r f; do
             git show "FETCH_HEAD:$f" > /tmp/new.json
             cmp -s /tmp/new.json "$f" && continue
             [ -f "$f" ] && cp "$f" /tmp/old.json || rm -f /tmp/old.json
@@ -42,6 +46,11 @@ jobs:
             else python tools/validate.py "$id" || BAD=1; fi
             if [ -n "$BAD" ]; then echo "::warning::$f is not taken"; [ -f /tmp/old.json ] && cp /tmp/old.json "$f" || rm -f "$f"; BAD=; fi
           done
+      - name: Take a message of Nexon's Discord
+        if: github.event_name == 'workflow_dispatch' && inputs.message
+        env:
+          MESSAGE: ${{ inputs.message }}
+        run: python tools/message.py
       - run: python tools/run.py
       - name: Keep it
         id: keep
